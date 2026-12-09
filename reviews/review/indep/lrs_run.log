@@ -1,0 +1,24 @@
+started Tue Dec  8 00:18:16 UTC 2026
+
+*lrs:lrslib v.7.1 2021.6.2(64bit,lrslong.h,hybrid arithmetic)
+*Input taken from  L9P.ine
+L9P
+*Output sent to file big/L9P.ext
+
+*lrs:overflow possible: restarting with 128 bit arithmetic
+
+*lrs:lrslib v.7.1 2021.6.2(128bit,lrslong.h,hybrid arithmetic)
+L9P
+*lrs:overflow possible: restarting with GMP arithmetic
+
+*lrs:lrslib v.7.1 2021.6.2(64bit,lrsgmp.h,hybrid arithmetic) gmp v.6.3
+L9P
+
+*Totals: vertices=1031456 rays=0 bases=1750826 integer_vertices=0 
+*Dictionary Cache: max size= 48 misses= 0/1750825   Tree Depth= 47
+*684.865u 1.558s 19624Kb 1 flts 0 swaps 72 blks-in 240560 blks-out 
+
+real	14m50.765s
+user	11m24.866s
+sys	0m1.560s
+exit=0

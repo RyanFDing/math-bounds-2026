@@ -1,0 +1,15 @@
+# GoS run state (start 2026-12-05 17:05 PST, budget to 20:05 PST)
+- 17:20 sources cloned to /tmp/geo-src/gos-live/{official,science}; PR heads fetched (pr/1..23).
+- score.py done: reproduces 6x48 board 0.462538660882663 (jrr) and lpcl 0.462049526402379. Official tolerance: improvement must appear in the 8th decimal (>=1e-8 used here).
+- sota.json written (min over board, PR heads 1-23, loopstudioapp/science). Notable: PR#14 beats board on 6x40 (0.424542296), 6x41 (0.429327052), 5x47 (0.528990641); 6x48 SOTA 0.462049526402379 (science lpcl).
+- Next: search.py (polish, hop, symmetric starts, neighbour starts), 15 min each on 6x48.
+- 17:25 (a) polish of incumbent: no gain (already SLP-converged, 3e-14). (b) hop 15 min seed 1: 6x48 -> 0.462046405576 (gap -3.12e-6 vs SOTA). RECORD saved records/6x48_0.462046405576.txt, confirmed by score.py after refetch.
+- Next: (c) sym 15 min, (d) nbr 15 min on 6x48, then continue hop on other cells.
+- 17:40 (c) sym 15 min seed 2: 6x48 -> 0.440958551845 (gap -2.1e-2 vs SOTA 0.462049526). score.py confirmed + independent numpy check. Record 6x48_0.440958551845.txt. Value ~ sqrt(7)/6.
+- Next: derive 6x44..6x47 by vector deletion from this packing, try 6x49 by addition; then (d) nbr, sym on other cells.
+- 17:47 derive.py: deletion from 6x48 record gives records for 6x47,46,45,44 (all 0.44095855184, greedy deletion never lowered it). 6x43 SOTA 0.44060 is already below, no gain.
+- Next: nbr/hop on 6x49 (add vector to 48), sym on 6x49/other cells, hop on 6x44-47 to go below 0.44096.
+- 18:00 (d) nbr 6x49 from 6x48 record: 0.462900140 (gap -2.78e-3), recorded. Next: sym on 6x49, 6x42-6x43, 6x40/41, 5x47.
+- 18:15 sym 6x49 hung inside slp (killed); added tmax=60s / LP time_limit. No 6x49 sym gain seen before hang (1241 trials).
+- 18:57 sym batch (420s each): 6x49 none, 6x43 none, 6x42 none (1e-12), 5x47 none, 6x40 none, 6x41 0.428957372 RECORD (vs 0.429327052 PR#14).
+- Next: continue sym on 6x41 and hop on 6x41/6x48/6x47-44, until 20:00.

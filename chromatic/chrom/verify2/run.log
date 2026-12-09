@@ -1,0 +1,25 @@
+PASS A1 G symmetric positive definite (exact LDL^T) | symmetric=True, min pivot=0.375000, all pivots>0=True
+PASS A2 |det sub| = 28812 | det=28812
+PASS A3 leading 9x9 block of G == covrad gram | exact equality of 81 entries
+PASS A4 Schur complement = s2*[[1,e/2],[e/2,1]] | s2=361/400 (0.902500), e=-1
+PASS A5 W integer, W^T G W = G, det=+-1 | integer=True, isometry=True, det=1
+PASS A6 W fixes span(b1..b8) setwise; W b9=b10; W b10 matches e | K-block zero below=True, det K-block=1, Wb9==b10:True, Wb10==[-1, -1]:True
+PASS B0 facet count, all integer, no symmetry key | 692 facets; max|h entry|=4; symmetry key absent
+  parsed 1031456 vertices in 1.7s
+PASS B1 int64 no-overflow bounds | max D=62380800, max|c|=114866305, slack bound 1.576e+13, norm bound 7.443e+12 (< 4.6e18)
+PASS B2 every listed vertex satisfies all 692 inequalities | 1031456 vertices; violating vertices=0
+PASS B3 vertices pairwise distinct | 1031456 distinct of 1031456
+  rank test: Hadamard bound for 9x9 minors of h-rows <= 1.445e+07 (float det abs error << 0.5)
+PASS B4 tight constraints have rank 9 at every vertex | 1031456/1031456 certified (exact fallback on 262); tight count min/max=9/17; non-simple=261180
+PASS B5 max_v c^T G9 c == R2_upper exactly | max=32730481/20793600 (=1.574065145); R2_upper=32730481/20793600; candidates checked exactly=152; vertices at max=152
+PASS B6 vertex count | 1031456 vertices, 692 facets (completeness not checked here: relies on PPL comparison)  [B time 35.4s]
+PASS C0 dcert gram/sub/index equal lattice file | 
+PASS C1 U_calc = 4(R2+s2/12); dcert U >= U_calc | U_calc=34294333/5198400 (6.597094); dcert U=34294333/5198400
+PASS C2 Lw > U | Lw=33/5=6.6, U=6.597094
+PASS C3 cutoff >= (sqrt Lw + sqrt U)^2  (exact: m>=0 and m^2>=4 Lw U) | cutoff=27, (sqrtLw+sqrtU)^2=26.394188
+  enumerated 331 points (<=cutoff, incl 0), 165 nonzero strict <cutoff up to sign, 0.1s
+PASS D0 enumeration (exact Fincke-Pohst with exact rational pruning) | 330 nonzero vectors with |v|^2<27 (165 up to sign); min |v|^2=3191/200=15.9550; time 0.1s
+PASS D1 every v (up to sign) has an entry | missing=0, extra entries (not in enumeration)=0, duplicates=0
+PASS D2 all certificates valid (mu>=0, h integer, t>0, (2t)^2 >= Lw w^T G w) | 165/165 valid; failures=[]; min (2t)^2/(w^T G w) = 185286826181607723/26469546597372532 = 7.000000 (Lw=6.6) at v=(1, -2, 0, 0, 2, 3, 2, 3, 0, 0)
+FAIL E PPL comparison | verify/ppl_L9.json does not exist (completeness of vertex list UNCONFIRMED)
+allok True time 35.60666513442993

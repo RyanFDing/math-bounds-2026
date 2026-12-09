@@ -1,0 +1,5 @@
+'VdW.W_11_3_n1217.no_mono_3AP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VdW.W_14_3_n2717.no_mono_3AP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VdW.W_15_3_n4091.no_mono_3AP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VdW.W_16_3_n4113.no_mono_3AP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VdW.W_17_3_n4222.no_mono_3AP' depends on axioms: [propext, Classical.choice, Quot.sound]

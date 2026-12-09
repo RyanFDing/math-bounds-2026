@@ -1,0 +1,9 @@
+{
+ "worker": 0,
+ "nworkers": 2,
+ "vertices_checked": 515728,
+ "rays": 5208378,
+ "neighbours_missing": 0,
+ "examples": [],
+ "seconds": 637.9000000000001
+}

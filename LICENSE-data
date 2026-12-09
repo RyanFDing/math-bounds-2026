@@ -1,0 +1,11 @@
+Data and certificates in this repository (colouring files, lattice and certificate
+JSON files, packing files, logs, reports) are licensed under the Creative Commons
+Attribution 4.0 International License (CC-BY-4.0).
+
+Copyright (c) 2026 AUTHOR TBD
+
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary: you may share and adapt the material for any purpose, including commercially,
+if you give appropriate credit, link to the license and indicate if changes were made.
+
+Code (Python, C, shell, Lean) is under the MIT License, see the file LICENSE.

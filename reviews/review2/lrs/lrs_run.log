@@ -1,0 +1,14 @@
+
+*lrs:lrslib v.7.1 2021.6.2(64bit,lrslong.h,hybrid arithmetic)
+*Input taken from  lrs/L10P.ine
+L10P
+*Output sent to file big/L10P.ext
+
+*lrs:overflow possible: restarting with 128 bit arithmetic
+
+*lrs:lrslib v.7.1 2021.6.2(128bit,lrslong.h,hybrid arithmetic)
+L10P
+*lrs:overflow possible: restarting with GMP arithmetic
+
+*lrs:lrslib v.7.1 2021.6.2(64bit,lrsgmp.h,hybrid arithmetic) gmp v.6.3
+L10P

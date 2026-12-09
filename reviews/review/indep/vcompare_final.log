@@ -1,0 +1,6 @@
+big/lrs_canon.txt 1031456
+exact max |x|^2 over big/lrs_canon.txt = 32730481/20793600 1.574065145044629
+top 5 norms with multiplicities: [('32730481/20793600', 152), ('32380681/20793600', 822), ('10740727/6931200', 96), ('128740249/83174400', 384), ('171555307/110899200', 288)]
+closed under -I: True
+big/dh9_s101.json : deep-hole-derived vertices 4833 missing from list: 0
+big/test9.json : deep-hole-derived vertices 1210 missing from list: 0

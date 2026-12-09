@@ -1,0 +1,8 @@
+[     0s] start best=0.440604130371 gap=-3.331e-16
+[    62s] sym trial 19 last 0.5510 (3, 14, 1) best=0.440604130371 gap=-3.331e-16
+[   123s] sym trial 407 last 0.5466 (5, 8, 3) best=0.440604130371 gap=-3.331e-16
+[   184s] sym trial 796 last 0.5090 (8, 5, 3) best=0.440604130371 gap=-3.331e-16
+[   244s] sym trial 856 last 0.4722 (6, 7, 1) best=0.440604130371 gap=-3.331e-16
+[   304s] sym trial 1245 last 0.7071 (8, 5, 3) best=0.440604130371 gap=-3.331e-16
+[   364s] sym trial 1622 last 1.0000 (8, 5, 3) best=0.440604130371 gap=-3.331e-16
+[   420s] done trials=1965 best=0.440604130371 gap=-3.331e-16

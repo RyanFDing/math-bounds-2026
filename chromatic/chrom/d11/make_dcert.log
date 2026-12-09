@@ -1,0 +1,9 @@
+[    0.0s] LLL done; reduced diagonal: [3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 1.3295833333333333, 1.3295833333333333, 0.7902388002748842]
+[    0.0s] enumeration bound B=3.000000: 418 vectors, 206/2047 classes of L/2L covered
+[    0.1s] enumeration bound B=3.750000: 1300 vectors, 624/2047 classes of L/2L covered
+[    0.2s] enumeration bound B=4.687500: 3316 vectors, 985/2047 classes of L/2L covered
+[    0.7s] enumeration bound B=5.859375: 10438 vectors, 1920/2047 classes of L/2L covered
+[    2.3s] enumeration bound B=7.324219: 39802 vectors, 2047/2047 classes of L/2L covered
+H size 3730
+G10 vectors (up to sign) with |v|^2 < cutoff: 253
+certified D^2 lower bound min over v: (7.0, [-4, 1, -3, -1, -2, -3, -4, -6, 0, 0, 0])

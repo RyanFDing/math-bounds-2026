@@ -1,0 +1,9 @@
+{
+ "n": 10,
+ "n_vertices": 12210822,
+ "R2_upper": "157285879/91411200",
+ "R2_float": 1.720641223394945,
+ "vertices_at_max_among_candidates": 102,
+ "levels": 17,
+ "seconds": 2811.3
+}

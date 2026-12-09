@@ -1,0 +1,14 @@
+level 1: expanded 1, new 11, total 12, rays 11, max tight 12, 0s
+level 2: expanded 11, new 78, total 90, rays 134, max tight 13, 0s
+level 3: expanded 78, new 605, total 695, rays 1168, max tight 16, 0s
+level 4: expanded 605, new 3218, total 3913, rays 8060, max tight 18, 0s
+level 5: expanded 3218, new 18997, total 22910, rays 47155, max tight 18, 3s
+level 6: expanded 18997, new 88620, total 111530, rays 260183, max tight 18, 13s
+level 7: expanded 88620, new 310191, total 421721, rays 1136410, max tight 19, 58s
+level 8: expanded 310191, new 873780, total 1295501, rays 3846538, max tight 19, 201s
+level 9: expanded 873780, new 1802242, total 3097743, rays 10337787, max tight 19, 1054s
+level 10: expanded 1802242, new 2704745, total 5802488, rays 20730860, max tight 19, 2435s
+level 11: expanded 2704745, new 2868699, total 8671187, rays 30533552, max tight 19, 3903s
+level 12: expanded 2868699, new 2118067, total 10789254, rays 31914280, max tight 19, 5492s
+level 13: expanded 2118067, new 1076654, total 11865908, rays 23296759, max tight 19, 6599s
+level 14: expanded 1076654, new 311975, total 12177883, rays 11704979, max tight 18, 7121s

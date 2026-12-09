@@ -1,0 +1,16 @@
+PASS L1 G symmetric, positive definite (Sylvester minors) | min leading minor 3, det G = 2565108243/163840000
+PASS L2 |det sub| = 28812 | det = 28812
+PASS L3 Schur complement = s2*[[1,e/2],[e/2,1]], s2=361/400, e=+-1 | Schur=[[Fraction(361, 400), Fraction(-361, 800)], [Fraction(-361, 800), Fraction(361, 400)]], e=-1
+PASS L3b the three edge directions are b9, b10, b9+b10 (e=-1); their layer norms = s2 = layer minimum | 6 minimal layer vectors [(-1, -1), (-1, 0), (0, -1), (0, 1), (1, 0), (1, 1)]
+PASS L4 W integer, det +-1, W^T G W = G | det W = 1
+PASS L4b W(K)=K (columns 1-8 stay in K, K-block unimodular); W b9 = b10; W b10 = -b9-b10 (= w^2 b9 up to K) | W b10 = [0, 0, 0, 0, 0, 0, 0, 0, -1, -1]
+PASS L4c W b10 has zero K-part or K-part in K (integer) -> W(M_b10) = M_{b9+b10} | K-part [0, 0, 0, 0, 0, 0, 0, 0]
+PASS L4d covrad Gram == leading 9x9 block of G | 
+PASS L5 U = 4(R2 + s2/12) == dcert U; Lw > U; cutoff >= (sqrt Lw + sqrt U)^2 | R2=32730481/20793600=1.5740651450 U=34294333/5198400=6.5970939135 Lw=33/5 margin Lw-U=0.00290609 cutoff=27 ((sqrtLw+sqrtU)^2=26.394188)
+dual-box bounds [4, 4, 3, 3, 3, 3, 4, 4, 2, 2] box size 393824025.0
+enumeration 330 vectors in 22s
+PASS L6 own enumeration (dual box, exact filter): #nonzero v in G10 with |v|^2 < 27 | 330 vectors, 165 up to sign, min |v|^2 = 3191/200 = 15.9550
+PASS L7a certificate set == enumeration up to sign; no duplicates; every cert v lies in G10 | 165 certs
+PASS L7b every certificate valid exactly (mu>=0, h integer, t>0, (2t)^2 >= Lw |w|^2) | min certified D^2 = 7.000000000 at v = [-1, 2, 0, 0, -2, -3, -2, -3, 0, 0]
+PASS L8 L9 vertex file: count and exact max |x|^2 == R2_upper | 1031456 vertices, max = 32730481/20793600, attained 152 times
+ALL PASS

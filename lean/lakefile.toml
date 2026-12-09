@@ -1,0 +1,5 @@
+name = "vdw"
+defaultTargets = ["VdW"]
+[[lean_lib]]
+name = "VdW"
+globs = ["VdW.Basic", "VdW.Data.+"]

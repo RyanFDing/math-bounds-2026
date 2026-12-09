@@ -1,0 +1,73 @@
+{
+ "facets": "prestige-geo/chrom/covrad/outL10_21609/L10_21609.facets.json",
+ "vertex_file": "review2/big/bfs/vertices.txt",
+ "nread": 1295501,
+ "seed": 3,
+ "sample_classes": {
+  "top": 288,
+  "hi": 1666,
+  "deg": 1834,
+  "simp": 500
+ },
+ "tight_hist_read": {
+  "10": 840242,
+  "11": 336391,
+  "12": 89288,
+  "13": 19032,
+  "14": 2573,
+  "15": 506,
+  "16": 5515,
+  "17": 1666,
+  "18": 278,
+  "19": 10
+ },
+ "sampled": 4288,
+ "sampled_by_tightcount": {
+  "10": {
+   "vertices": 500,
+   "rays": 5000
+  },
+  "11": {
+   "vertices": 1369,
+   "rays": 17495
+  },
+  "12": {
+   "vertices": 368,
+   "rays": 6281
+  },
+  "13": {
+   "vertices": 86,
+   "rays": 1662
+  },
+  "14": {
+   "vertices": 11,
+   "rays": 295
+  },
+  "15": {
+   "vertices": 114,
+   "rays": 3483
+  },
+  "16": {
+   "vertices": 1169,
+   "rays": 152252
+  },
+  "17": {
+   "vertices": 383,
+   "rays": 58227
+  },
+  "18": {
+   "vertices": 278,
+   "rays": 44141
+  },
+  "19": {
+   "vertices": 10,
+   "rays": 2570
+  }
+ },
+ "rays_total": 291406,
+ "ppl_vs_own_mismatches": 0,
+ "mismatch_examples": [],
+ "non_extreme_rays": 0,
+ "distinct_endpoints": 271941,
+ "seconds": 481.8
+}

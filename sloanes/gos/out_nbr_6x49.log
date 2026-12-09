@@ -1,0 +1,12 @@
+[     0s] start best=0.465679270310 gap=+3.331e-16
+[    19s] improved @trial 1 best=0.464404644451 gap=-1.275e-03
+[    44s] improved @trial 2 best=0.463077056074 gap=-2.602e-03
+[   134s] trial 6 last 0.46403312 best=0.463077056074 gap=-2.602e-03
+[   222s] improved @trial 10 best=0.462947713590 gap=-2.732e-03
+[   269s] trial 12 last 0.46351654 best=0.462947713590 gap=-2.732e-03
+[   366s] improved @trial 16 best=0.462941222439 gap=-2.738e-03
+[   409s] improved @trial 18 best=0.462921930970 gap=-2.757e-03
+[   409s] trial 18 last 0.46292193 best=0.462921930970 gap=-2.757e-03
+[   549s] trial 24 last 0.46370449 best=0.462921930970 gap=-2.757e-03
+[   617s] improved @trial 27 best=0.462900140288 gap=-2.779e-03
+[   617s] done trials=27 best=0.462900140288 gap=-2.779e-03

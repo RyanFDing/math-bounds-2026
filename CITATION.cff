@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Improved bounds for van der Waerden numbers W(r,3), the chromatic number of R^10 and Game of Sloanes packings: certificates and checkers"
+type: software
+authors:
+  - name: "AUTHOR TBD"
+license: MIT
+version: "0.1.0-staging"
+date-released: "2026-12-08"
+keywords:
+  - van der Waerden numbers
+  - chromatic number of the plane and space
+  - Hadwiger-Nelson problem
+  - complex line packings
+  - Lean 4
+  - computer-assisted proof
+abstract: "Machine-checkable certificates and independent checkers for new lower bounds on W(r,3) (r = 11, 14, 15, 16, 17, 23, 24), the upper bounds chi(R^10) <= 28812 and <= 21609, and a 48-vector packing in C^6 with coherence sqrt(7)/6. Search, code and proofs were produced by AI agents (Anthropic Claude models) directed by the author."

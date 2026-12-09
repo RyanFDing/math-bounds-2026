@@ -1,0 +1,73 @@
+[    0.1s] LLL done; reduced diagonal: [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+[    0.1s] enumeration bound B=2.000000: 144 vectors, 72/511 classes of L/2L covered
+[    0.1s] enumeration bound B=2.500000: 144 vectors, 72/511 classes of L/2L covered
+[    0.1s] enumeration bound B=3.125000: 144 vectors, 72/511 classes of L/2L covered
+[    0.1s] enumeration bound B=3.906250: 144 vectors, 72/511 classes of L/2L covered
+[    0.1s] enumeration bound B=4.882812: 2178 vectors, 325/511 classes of L/2L covered
+[    0.4s] enumeration bound B=6.103516: 9570 vectors, 493/511 classes of L/2L covered
+[    0.7s] enumeration bound B=7.629395: 9570 vectors, 493/511 classes of L/2L covered
+[    1.5s] enumeration bound B=9.536743: 32178 vectors, 511/511 classes of L/2L covered
+[    1.5s] relevant vectors: 144 ; min norm 2 ; class-size histogram {8: 252, 2: 72, 18: 1, 128: 18, 32: 168}
+[    1.5s] Normaliz: 530 extreme rays, 144 irredundant facets (of 144 inequalities) in 0.0s
+[    1.5s] R2_upper = 9/4 = 2.250000000000
+[    1.5s] non-simple vertices: 530 ; tight counts min 16 max 36
+[    1.5s] wrote out/D9.covrad.json
+{
+ "name": "D9",
+ "n": 9,
+ "gram_common_denominator": "1",
+ "all_classes_covered": true,
+ "enumeration_bound": "78125/8192",
+ "max_over_classes_of_min_norm": "8",
+ "min_norm": "2",
+ "class_size_histogram": {
+  "2": 72,
+  "8": 252,
+  "18": 1,
+  "32": 168,
+  "128": 18
+ },
+ "n_enumerated": 32178,
+ "time_relevant_s": 1.43,
+ "n_inequalities": 144,
+ "n_facets": 144,
+ "n_vertices": 530,
+ "time_normaliz_s": 0.04,
+ "norm_arithmetic": "int64 (overflow-safe bound checked)",
+ "R2_upper": "9/4",
+ "R2_upper_float": 2.25,
+ "vertex_max": [
+  "-1/2",
+  "-1",
+  "-3/2",
+  "-2",
+  "-5/2",
+  "-3",
+  "-7/2",
+  "-9/4",
+  "-7/4"
+ ],
+ "time_norms_s": 0.0,
+ "n_distinct_vertex_norms": 2,
+ "top_vertex_norms": [
+  [
+   "9/4",
+   512
+  ],
+  [
+   "1",
+   18
+  ]
+ ],
+ "tight_count_arithmetic": "exact int64; all vertices verified feasible",
+ "n_nonsimple_vertices": 530,
+ "min_tight": 16,
+ "max_tight": 36,
+ "time_tight_s": 0.0,
+ "R2_is_exact": true,
+ "irredundant_facets_normaliz": 144,
+ "statement": "R^2 <= R2_upper is certified by: every facet vector h is an integer vector (a lattice vector), so the polytope P={c: 2cGh<=hGh} contains the Voronoi cell; Normaliz (exact arithmetic) computed all vertices of P; the maximum of cGc over them was taken exactly. R^2 = R2_upper exactly, because all classes of L/2L were enumerated exactly, so the facet set contains all Voronoi-relevant vectors and P is the Voronoi cell.",
+ "time_total_s": 1.52,
+ "vertices_file": "D9.vertices.txt.xz",
+ "time_write_vertices_s": 0.0
+}

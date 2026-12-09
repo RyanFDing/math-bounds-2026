@@ -1,0 +1,32 @@
+pass1: 12210822 vertices hashed, 0 duplicate (reduced) entries, 22.6s
+progress idx=399997 checked=100000 edges=1261835 missing=0 elapsed=86s
+progress idx=799997 checked=200000 edges=2474896 missing=0 elapsed=172s
+progress idx=1199997 checked=300000 edges=3638574 missing=0 elapsed=264s
+progress idx=1599997 checked=400000 edges=4809730 missing=0 elapsed=349s
+progress idx=1999997 checked=500000 edges=5975003 missing=0 elapsed=436s
+progress idx=2399997 checked=600000 edges=7122348 missing=0 elapsed=527s
+progress idx=2799997 checked=700000 edges=8257478 missing=0 elapsed=616s
+progress idx=3199997 checked=800000 edges=9396132 missing=0 elapsed=704s
+progress idx=3599997 checked=900000 edges=10542348 missing=0 elapsed=790s
+progress idx=3999997 checked=1000000 edges=11681556 missing=0 elapsed=877s
+progress idx=4399997 checked=1100000 edges=12813579 missing=0 elapsed=971s
+progress idx=4799997 checked=1200000 edges=13931877 missing=0 elapsed=1057s
+progress idx=5199997 checked=1300000 edges=15051449 missing=0 elapsed=1142s
+progress idx=5599997 checked=1400000 edges=16161868 missing=0 elapsed=1222s
+progress idx=5999997 checked=1500000 edges=17286731 missing=0 elapsed=1310s
+progress idx=6399997 checked=1600000 edges=18414390 missing=0 elapsed=1402s
+progress idx=6799997 checked=1700000 edges=19532960 missing=0 elapsed=1490s
+progress idx=7199997 checked=1800000 edges=20650257 missing=0 elapsed=1588s
+progress idx=7599997 checked=1900000 edges=21758575 missing=0 elapsed=1673s
+progress idx=7999997 checked=2000000 edges=22860227 missing=0 elapsed=1770s
+progress idx=8399997 checked=2100000 edges=23960049 missing=0 elapsed=1855s
+progress idx=8799997 checked=2200000 edges=25060708 missing=0 elapsed=1944s
+progress idx=9199997 checked=2300000 edges=26172154 missing=0 elapsed=2035s
+progress idx=9599997 checked=2400000 edges=27276548 missing=0 elapsed=2127s
+progress idx=9999997 checked=2500000 edges=28376261 missing=0 elapsed=2220s
+progress idx=10399997 checked=2600000 edges=29466888 missing=0 elapsed=2311s
+progress idx=10799997 checked=2700000 edges=30553552 missing=0 elapsed=2389s
+progress idx=11199997 checked=2800000 edges=31653921 missing=0 elapsed=2477s
+progress idx=11599997 checked=2900000 edges=32737516 missing=0 elapsed=2566s
+progress idx=11999997 checked=3000000 edges=33811981 missing=0 elapsed=2648s
+{"covrad": "covrad/outL10_21609/L10_21609.covrad.json", "vertices_file": "covrad/outL10_21609/bfs/vertices.txt", "start_line": 0, "worker": 0, "nworkers": 4, "n": 10, "nfacets": 1614, "list_size": 12210822, "duplicates_in_list": 0, "vertices_checked": 3052706, "directed_edges_checked": 34369824, "endpoints_missing": 0, "infeasible_listed_points": 0, "non_vertex_or_nonpointed": 0, "unbounded_rays": 0, "fast_vertices": 3052706, "slow_vertices": 0, "fast_edges": 34369824, "slow_edges": 0, "last_idx": 12210822, "hash": "2 x universal 64-bit multiply-sum + splitmix64 finaliser (128 bits)", "sec_pass1": 22.6, "sec_pass2": 2688.8, "sec_per_vertex": 0.00088, "ok": true}

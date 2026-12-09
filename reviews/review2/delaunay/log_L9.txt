@@ -1,0 +1,39 @@
+short vectors |v|^2 <= 33/5 : 4300 0.1s
+group order 2
+start cell: 11 points, r2 = 10139227/6931200
+level 1: processed 1, new 11, classes 12, vol so far 8 / 362880, vor-vertices so far 22, 1s
+level 2: processed 11, new 499, classes 511, vol so far 1618 / 362880, vor-vertices so far 290, 2s
+level 3: processed 499, new 11285, classes 11796, vol so far 40566 / 362880, vor-vertices so far 11864, 42s
+level 4: processed 11285, new 22819, classes 34615, vol so far 152666 / 362880, vor-vertices so far 247494, 351s
+level 5: processed 22819, new 14219, classes 48834, vol so far 285330 / 362880, vor-vertices so far 723974, 933s
+level 6: processed 14219, new 612, classes 49446, vol so far 360120 / 362880, vor-vertices so far 1019060, 1286s
+level 7: processed 612, new 0, classes 49446, vol so far 362880 / 362880, vor-vertices so far 1031456, 1300s
+{
+ "lattice": "../../prestige-geo/chrom/covrad/outL9/lattice_L9.covrad.json",
+ "n": 9,
+ "Nmax": "33/5",
+ "short_vectors": 4300,
+ "group_order": 2,
+ "orbits": 49446,
+ "classes_mod_L": 98892,
+ "facet_flips": 562209,
+ "vor0_vertices": 1031456,
+ "volume_sum_normalised": 362880,
+ "n_factorial": 362880,
+ "volume_identity_ok": true,
+ "max_r2": "32730481/20793600",
+ "max_r2_float": 1.5740651450446292,
+ "orbits_attaining_max": 4,
+ "cells_by_size": {
+  "10": 32107,
+  "11": 14380,
+  "12": 2591,
+  "13": 196,
+  "14": 36,
+  "15": 3,
+  "17": 110,
+  "18": 18,
+  "19": 5
+ },
+ "seconds": 1299.9
+}

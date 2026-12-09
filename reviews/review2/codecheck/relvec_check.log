@@ -1,0 +1,3 @@
+B=7 (7.0000): 7956 vectors, 1023/1023 classes hit, max class minimum 6.0000
+relevant vectors: 1614; H size 1614; H == relevant: True; H - rel: 0; rel - H: 0
+min norm in H: 1483/800; max norm in H: 5.936250; 2.9s

@@ -1,0 +1,77 @@
+level 1: expanded 1, new 11, total 12, rays 11, max tight 12, 0s
+level 2: expanded 11, new 78, total 90, rays 134, max tight 13, 0s
+level 3: expanded 78, new 605, total 695, rays 1168, max tight 16, 0s
+level 4: expanded 605, new 3218, total 3913, rays 8060, max tight 18, 0s
+level 5: expanded 3218, new 18997, total 22910, rays 47155, max tight 18, 2s
+level 6: expanded 18997, new 88620, total 111530, rays 260183, max tight 18, 10s
+level 7: expanded 88620, new 310191, total 421721, rays 1136410, max tight 19, 38s
+level 8: expanded 310191, new 873780, total 1295501, rays 3846538, max tight 19, 130s
+level 9: expanded 873780, new 1802242, total 3097743, rays 10337787, max tight 19, 388s
+level 10: expanded 1802242, new 2704745, total 5802488, rays 20730860, max tight 19, 855s
+level 11: expanded 2704745, new 2868699, total 8671187, rays 30533552, max tight 19, 1532s
+level 12: expanded 2868699, new 2118067, total 10789254, rays 31914280, max tight 19, 2157s
+resuming at level 12 total 10789254
+resuming at level 12 total 10789254
+level 13: expanded 2118067, new 1076654, total 11865908, rays 23296759, max tight 19, 3028s
+level 13: expanded 2118067, new 1076654, total 11865908, rays 23296759, max tight 19, 3027s
+level 14: expanded 1076654, new 311975, total 12177883, rays 11704979, max tight 18, 3466s
+Traceback (most recent call last):
+  File "/home/user/idea-loop/prestige-geo/chrom/verify/bfs_vertices.py", line 147, in <module>
+    if __name__ == "__main__": main()
+                               ~~~~^^
+  File "/home/user/idea-loop/prestige-geo/chrom/verify/bfs_vertices.py", line 118, in main
+    for line in open(f"{OUT}/cand_{lvl}_{k}.txt"):
+                ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'covrad/outL10_21609/bfs/cand_13_0.txt'
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 48, in mapstar
+    return list(map(*args))
+  File "/home/user/idea-loop/prestige-geo/chrom/verify/bfs_vertices.py", line 75, in work
+    nb, nt, nr = neighbours(t); nv += 1; rays += nr; maxtight = max(maxtight, nt)
+                 ~~~~~~~~~~^^^
+  File "/home/user/idea-loop/prestige-geo/chrom/verify/bfs_vertices.py", line 39, in neighbours
+    B = Bvec(D, c)
+  File "/home/user/idea-loop/prestige-geo/chrom/verify/bfs_vertices.py", line 35, in Bvec
+    return D*HH - 2*(GH @ np.array(c, dtype=np.int64))
+                     ~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 9 is different from 10)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/idea-loop/prestige-geo/chrom/verify/bfs_vertices.py", line 147, in <module>
+    if __name__ == "__main__": main()
+                               ~~~~^^
+  File "/home/user/idea-loop/prestige-geo/chrom/verify/bfs_vertices.py", line 108, in main
+    res = pool.map(work, [(lvl, k) for k in range(W)])
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 774, in get
+    raise self._value
+ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 9 is different from 10)
+=== clean restart Tue Dec  8 02:45:21 UTC 2026 (previous run corrupted by two concurrent instances after resume) ===
+level 1: expanded 1, new 11, total 12, rays 11, max tight 12, 0s
+level 2: expanded 11, new 78, total 90, rays 134, max tight 13, 0s
+level 3: expanded 78, new 605, total 695, rays 1168, max tight 16, 0s
+level 4: expanded 605, new 3218, total 3913, rays 8060, max tight 18, 0s
+level 5: expanded 3218, new 18997, total 22910, rays 47155, max tight 18, 1s
+level 6: expanded 18997, new 88620, total 111530, rays 260183, max tight 18, 6s
+level 7: expanded 88620, new 310191, total 421721, rays 1136410, max tight 19, 28s
+level 8: expanded 310191, new 873780, total 1295501, rays 3846538, max tight 19, 102s
+level 9: expanded 873780, new 1802242, total 3097743, rays 10337787, max tight 19, 307s
+level 10: expanded 1802242, new 2704745, total 5802488, rays 20730860, max tight 19, 729s
+level 11: expanded 2704745, new 2868699, total 8671187, rays 30533552, max tight 19, 1377s
+level 12: expanded 2868699, new 2118067, total 10789254, rays 31914280, max tight 19, 2013s
+level 13: expanded 2118067, new 1076654, total 11865908, rays 23296759, max tight 19, 2488s
+level 14: expanded 1076654, new 311975, total 12177883, rays 11704979, max tight 18, 2725s
+level 15: expanded 311975, new 32366, total 12210249, rays 3330758, max tight 16, 2796s
+level 16: expanded 32366, new 573, total 12210822, rays 340148, max tight 14, 2811s
+level 17: expanded 573, new 0, total 12210822, rays 5886, max tight 12, 2811s
+DONE 12210822 vertices; R2 = 157285879/91411200 1.720641223394945

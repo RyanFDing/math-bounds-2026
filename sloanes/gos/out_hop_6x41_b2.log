@@ -1,0 +1,8 @@
+[     0s] start best=0.428957372233 gap=-3.697e-04
+[   124s] trial 7 last 0.42897216 best=0.428957372233 gap=-3.697e-04
+[   232s] improved @trial 18 best=0.428955108133 gap=-3.719e-04
+[   245s] improved @trial 20 best=0.428954265330 gap=-3.728e-04
+[   245s] trial 20 last 0.42895427 best=0.428954265330 gap=-3.728e-04
+[   388s] trial 30 last 0.42902535 best=0.428954265330 gap=-3.728e-04
+[   523s] trial 36 last 0.42926682 best=0.428954265330 gap=-3.728e-04
+[   523s] done trials=36 best=0.428954265330 gap=-3.728e-04

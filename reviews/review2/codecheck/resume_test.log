@@ -1,0 +1,20 @@
+level 6: expanded 625, new 0, total 19440, rays 5120, max tight 14, 25s
+DONE 19440 vertices; R2 = 1 1.0
+19440
+level 1: expanded 1, new 128, total 129, rays 128, max tight 14, 0s
+level 2: expanded 128, new 2696, total 2825, rays 8704, max tight 14, 1s
+level 3: expanded 2696, new 9758, total 12583, rays 108928, max tight 14, 7s
+exit 1
+resuming at level 3 total 12583
+level 4: expanded 9758, new 0, total 12583, rays 200704, max tight 14, 19s
+DONE 12583 vertices; R2 = 1 1.0
+18815
+{
+ "n": 8,
+ "n_vertices": 12583,
+ "R2_upper": "1/1",
+ "R2_float": 1.0,
+ "vertices_at_max_among_candidates": 1815,
+ "levels": 4,
+ "seconds": 19.700000000000003
+}{"covrad": "covrad/out/E8.covrad.json", "vertices_file": "../../review2/big/resume_test/crash/vertices.txt", "start_line": 0, "worker": 0, "nworkers": 1, "n": 8, "nfacets": 240, "list_size": 18815, "duplicates_in_list": 0, "vertices_checked": 18815, "directed_edges_checked": 409600, "endpoints_missing": 4992, "infeasible_listed_points": 0, "non_vertex_or_nonpointed": 0, "unbounded_rays": 0, "fast_vertices": 18815, "slow_vertices": 0, "fast_edges": 409600, "slow_edges": 0, "last_idx": 18815, "hash": "2 x universal 64-bit multiply-sum + splitmix64 finaliser (128 bits)", "sec_pass1": 0.1, "sec_pass2": 31.700000000000003, "sec_per_vertex": 0.00168, "ok": false}

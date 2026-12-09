@@ -1,0 +1,19 @@
+PASS B0a dcert gram == lattice gram | 
+PASS B0b dcert sub == lattice sub | 
+PASS B0c covrad gram == lattice gram (R2 belongs to this lattice) | 
+PASS B0d facets gram == lattice gram, facets lists equal | 
+PASS B0e dcert index == lattice index == 21609 | 
+PASS B1 Gram symmetric and positive definite (Sylvester, exact) | symmetric=True; leading minors min=3; det G=5508110403/163840000
+PASS B2 |det sub| = 21609 | det sub = 21609
+PASS B3a covrad R2_upper == 157285879/91411200 (the value reviewed) | 157285879/91411200
+PASS B3b U = 69/10, Lw = 139/20, cutoff = 28 in dcert | ('69/10', '139/20', '28')
+PASS B3c U >= 4*R2 (diam^2 = 4R^2 <= U) | 4*R2 = 157285879/22852800 = 6.882564894; U-4R2 = 0.0174351
+PASS B3d Lw > U | Lw-U = 1/20
+PASS B3e cutoff >= (sqrt Lw + sqrt U)^2 (exact by squaring: m=cutoff-Lw-U>=0, m^2>=4LwU) | m=283/20, m^2=80089/400, 4LwU=9591/50; float (sqrtLw+sqrtU)^2=27.699910
+PASS B4a enumeration: Fincke-Pohst (exact) == box brute force (exact int64) | FP 378 vectors (0.0s); box 378 vectors, box bounds [3, 3, 2, 2, 2, 2, 3, 3, 1, 1], 13505625 points (2.3s)
+PASS B4b enumeration symmetric under x -> -x | 
+PASS B4c count up to sign | 378 nonzero vectors, 189 up to sign; min |v|^2 = 13347/800 = 16.683750; max |v|^2 = 27.933750
+PASS B5a every enumerated v (up to sign) has a certificate; no extras/dups; each cert v in G10 | certs=189, missing=0, extra=0, duplicates=0, cert v not in G10=0
+PASS B5b every certificate valid exactly (mu>=0, h integer, t>0, (2t)^2 >= Lw w.w) | 189/189 valid, fails=[]; min certified D^2 lower bound = 7 = 7.000000000; #at min = 120; h used=381, h not in facet list=0
+certified D^2 lower bounds, smallest values: [(7.0, 120), (7.044681790499391, 3), (7.098588685832556, 3), (7.415, 3), (8.199495022248652, 3), (8.222234649868913, 9), (8.330492687918998, 3), (8.908758459918785, 3)]
+RESULT: ALL PASS (2.5s)

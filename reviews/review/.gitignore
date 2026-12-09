@@ -1,0 +1,4 @@
+__pycache__/
+*.so
+indep/big/
+reruns/vertices_drop1pct.txt.xz

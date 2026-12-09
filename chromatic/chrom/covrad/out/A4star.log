@@ -1,0 +1,55 @@
+[    0.1s] LLL done; reduced diagonal: [0.8, 0.8, 0.8, 0.8]
+[    0.1s] enumeration bound B=0.800000: 10 vectors, 5/15 classes of L/2L covered
+[    0.1s] enumeration bound B=1.000000: 10 vectors, 5/15 classes of L/2L covered
+[    0.1s] enumeration bound B=1.250000: 30 vectors, 15/15 classes of L/2L covered
+[    0.1s] relevant vectors: 30 ; min norm 4/5 ; class-size histogram {2: 15}
+[    0.1s] Normaliz: 120 extreme rays, 30 irredundant facets (of 30 inequalities) in 0.1s
+[    0.1s] R2_upper = 2/5 = 0.400000000000
+[    0.1s] non-simple vertices: 0 ; tight counts min 4 max 4
+[    0.1s] wrote out/A4star.covrad.json
+{
+ "name": "A4star",
+ "n": 4,
+ "gram_common_denominator": "5",
+ "all_classes_covered": true,
+ "enumeration_bound": "5/4",
+ "max_over_classes_of_min_norm": "6/5",
+ "min_norm": "4/5",
+ "class_size_histogram": {
+  "2": 15
+ },
+ "n_enumerated": 30,
+ "time_relevant_s": 0.01,
+ "n_inequalities": 30,
+ "n_facets": 30,
+ "n_vertices": 120,
+ "time_normaliz_s": 0.06,
+ "norm_arithmetic": "int64 (overflow-safe bound checked)",
+ "R2_upper": "2/5",
+ "R2_upper_float": 0.4,
+ "vertex_max": [
+  "-4/5",
+  "1/5",
+  "1/5",
+  "1/5"
+ ],
+ "time_norms_s": 0.0,
+ "n_distinct_vertex_norms": 1,
+ "top_vertex_norms": [
+  [
+   "2/5",
+   120
+  ]
+ ],
+ "tight_count_arithmetic": "exact int64; all vertices verified feasible",
+ "n_nonsimple_vertices": 0,
+ "min_tight": 4,
+ "max_tight": 4,
+ "time_tight_s": 0.0,
+ "R2_is_exact": true,
+ "irredundant_facets_normaliz": 30,
+ "statement": "R^2 <= R2_upper is certified by: every facet vector h is an integer vector (a lattice vector), so the polytope P={c: 2cGh<=hGh} contains the Voronoi cell; Normaliz (exact arithmetic) computed all vertices of P; the maximum of cGc over them was taken exactly. R^2 = R2_upper exactly, because all classes of L/2L were enumerated exactly, so the facet set contains all Voronoi-relevant vectors and P is the Voronoi cell.",
+ "time_total_s": 0.14,
+ "vertices_file": "A4star.vertices.txt.xz",
+ "time_write_vertices_s": 0.0
+}

@@ -1,0 +1,22 @@
+{
+ "lattice": "../../prestige-geo/chrom/covrad/out/E8.covrad.json",
+ "n": 8,
+ "Nmax": "21/5",
+ "short_vectors": 2400,
+ "group_order": 2,
+ "orbits": 1095,
+ "classes_mod_L": 2055,
+ "facet_flips": 43200,
+ "vor0_vertices": 19440,
+ "volume_sum_normalised": 40320,
+ "n_factorial": 40320,
+ "volume_identity_ok": true,
+ "max_r2": "1",
+ "max_r2_float": 1.0,
+ "orbits_attaining_max": 135,
+ "cells_by_size": {
+  "9": 960,
+  "16": 135
+ },
+ "seconds": 61.7
+}

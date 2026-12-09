@@ -1,0 +1,8 @@
+# verify3: independent verifier for chi(R^11) <= 115248 (written by an Opus subagent, effort high, from SPEC11.md / FORMATS.md / SPEC.md only)
+
+This file was written by the lead from the agent's logs and final report (the agent was not allowed to write REPORT.md).
+
+- `verify_claim11.py claim_115248.json` (run from prestige-geo/): exact checks S1 (Gram PD, leading block = base Gram, Schur complement t2 = 19/40 > 0, |det sub| = 115248), S2 (base covrad Gram = base Gram; R2_upper = 24660631/15595200; the 10-dim vertex-list check is delegated to chrom/verify2/verify_direct.py + complete_check2.py), S3 (U11 = 26512561/3898800 ~ 6.800185 <= U = 69/10 < Lw = 139/20; cutoff 28 >= (sqrt Lw + sqrt U)^2 ~ 27.70, exact), S4 (dcert Gram/sub = lattice file), S5 (253 certificates valid, each v in G11; min certified D^2 = 7), S6 (own exact enumeration after python-flint LLL: 506 vectors = 253 +- pairs with v.v < 28, 0 missing; independent float count also 253). Shortest nonzero vector of G11: v.v ~ 12.644.
+- Result on the real files: OVERALL PASS (given the delegated 10-dim check). Log: tests/real_run.log.
+- Negative tests on the real files (tests/negtests.py): 26/26 behaved as expected (unmodified copy passes; corrupted mu, deleted certificate, changed U/Lw/cutoff, Gram entries, sub, colours all FAIL). Log: tests/real_negtests.log. Toy positive/negative tests: tests/run_toy_tests.sh.
+- Agent's remarks: FORMATS.md names the facet key `facets`, while the covrad files and both verify2 checkers use `facet_vectors` (naming inconsistency in FORMATS.md, not a mathematical issue). It ran verify_direct.py / complete_check2.py only on toy data.

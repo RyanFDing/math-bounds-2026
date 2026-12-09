@@ -1,0 +1,7 @@
+[    0.0s] LLL done; reduced diagonal: [3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 1.85375, 1.85375]
+[    0.0s] enumeration bound B=3.000000: 276 vectors, 138/1023 classes of L/2L covered
+[    0.0s] enumeration bound B=3.750000: 390 vectors, 195/1023 classes of L/2L covered
+[    0.1s] enumeration bound B=4.687500: 804 vectors, 402/1023 classes of L/2L covered
+[    0.1s] enumeration bound B=5.859375: 2400 vectors, 852/1023 classes of L/2L covered
+[    0.4s] enumeration bound B=7.324219: 9204 vectors, 1023/1023 classes of L/2L covered
+relevant 1614 all classes True

@@ -1,0 +1,7 @@
+[    0.1s] LLL done; reduced diagonal: [3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 1.3295833333333333, 1.3295833333333333]
+[    0.1s] enumeration bound B=3.000000: 330 vectors, 165/1023 classes of L/2L covered
+[    0.1s] enumeration bound B=3.750000: 672 vectors, 336/1023 classes of L/2L covered
+[    0.1s] enumeration bound B=4.687500: 1284 vectors, 489/1023 classes of L/2L covered
+[    0.3s] enumeration bound B=5.859375: 3726 vectors, 894/1023 classes of L/2L covered
+[    0.8s] enumeration bound B=7.324219: 13386 vectors, 1023/1023 classes of L/2L covered
+[    0.8s] relevant vectors: 1626 ; min norm 3191/2400 ; class-size histogram {2: 813, 16: 129, 4: 81}

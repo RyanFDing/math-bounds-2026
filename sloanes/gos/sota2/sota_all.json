@@ -1,0 +1,3152 @@
+{
+ "2x4": {
+  "board_best": 0.57735027,
+  "lower": 0.57735027,
+  "creator": "etf",
+  "sota": 0.577350269189626,
+  "sota_src": "board:CurrentBestPackings/2x4_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x5": {
+  "board_best": 0.70710678,
+  "lower": 0.70710678,
+  "creator": "AUTO",
+  "sota": 0.7071067811865477,
+  "sota_src": "board:CurrentBestPackings/2x5_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x6": {
+  "board_best": 0.70710678,
+  "lower": 0.70710678,
+  "creator": "orth",
+  "sota": 0.7071067811865479,
+  "sota_src": "board:CurrentBestPackings/2x6_orth.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x7": {
+  "board_best": 0.77786191,
+  "lower": 0.73029674,
+  "creator": "njas",
+  "sota": 0.7778619134770203,
+  "sota_src": "board:CurrentBestPackings/2x7_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x8": {
+  "board_best": 0.79410449,
+  "lower": 0.75,
+  "creator": "njas",
+  "sota": 0.7941044877985023,
+  "sota_src": "board:CurrentBestPackings/2x8_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x9": {
+  "board_best": 0.81649658,
+  "lower": 0.77777778,
+  "creator": "njas",
+  "sota": 0.8164965809426449,
+  "sota_src": "board:CurrentBestPackings/2x9_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x10": {
+  "board_best": 0.83797205,
+  "lower": 0.8,
+  "creator": "njas",
+  "sota": 0.83797205365283,
+  "sota_src": "board:CurrentBestPackings/2x10_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x11": {
+  "board_best": 0.85065081,
+  "lower": 0.81818182,
+  "creator": "njas",
+  "sota": 0.8506508083601324,
+  "sota_src": "board:CurrentBestPackings/2x11_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x12": {
+  "board_best": 0.85065081,
+  "lower": 0.83333333,
+  "creator": "njas",
+  "sota": 0.8506508083520928,
+  "sota_src": "board:CurrentBestPackings/2x12_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x13": {
+  "board_best": 0.87824726,
+  "lower": 0.84615385,
+  "creator": "njas",
+  "sota": 0.8782472564329574,
+  "sota_src": "board:CurrentBestPackings/2x13_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x14": {
+  "board_best": 0.88429359,
+  "lower": 0.85714286,
+  "creator": "njas",
+  "sota": 0.8842935882648313,
+  "sota_src": "board:CurrentBestPackings/2x14_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x15": {
+  "board_best": 0.89235808,
+  "lower": 0.86666667,
+  "creator": "njas",
+  "sota": 0.8923580848288055,
+  "sota_src": "board:CurrentBestPackings/2x15_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x16": {
+  "board_best": 0.89785706,
+  "lower": 0.875,
+  "creator": "njas",
+  "sota": 0.8978570645135678,
+  "sota_src": "board:CurrentBestPackings/2x16_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x17": {
+  "board_best": 0.90224565,
+  "lower": 0.88235294,
+  "creator": "njas",
+  "sota": 0.9022456470168583,
+  "sota_src": "board:CurrentBestPackings/2x17_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x18": {
+  "board_best": 0.90793607,
+  "lower": 0.88888889,
+  "creator": "njas",
+  "sota": 0.9079360749434662,
+  "sota_src": "board:CurrentBestPackings/2x18_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x19": {
+  "board_best": 0.91463569,
+  "lower": 0.89473684,
+  "creator": "njas",
+  "sota": 0.914635689136813,
+  "sota_src": "board:CurrentBestPackings/2x19_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x20": {
+  "board_best": 0.9155537,
+  "lower": 0.9,
+  "creator": "njas",
+  "sota": 0.91555369537018,
+  "sota_src": "board:CurrentBestPackings/2x20_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x21": {
+  "board_best": 0.92181843,
+  "lower": 0.9047619,
+  "creator": "njas",
+  "sota": 0.9218184288039796,
+  "sota_src": "board:CurrentBestPackings/2x21_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x22": {
+  "board_best": 0.9247449,
+  "lower": 0.90909091,
+  "creator": "njas",
+  "sota": 0.9247448996125959,
+  "sota_src": "board:CurrentBestPackings/2x22_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x23": {
+  "board_best": 0.92812903,
+  "lower": 0.91304348,
+  "creator": "njas",
+  "sota": 0.9281290279599024,
+  "sota_src": "board:CurrentBestPackings/2x23_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x24": {
+  "board_best": 0.92819138,
+  "lower": 0.91666667,
+  "creator": "njas",
+  "sota": 0.9281913780796335,
+  "sota_src": "board:CurrentBestPackings/2x24_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x25": {
+  "board_best": 0.93471884,
+  "lower": 0.92,
+  "creator": "njas",
+  "sota": 0.9347188424263791,
+  "sota_src": "board:CurrentBestPackings/2x25_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x26": {
+  "board_best": 0.93655704,
+  "lower": 0.92307692,
+  "creator": "njas",
+  "sota": 0.936557039713878,
+  "sota_src": "board:CurrentBestPackings/2x26_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x27": {
+  "board_best": 0.93765378,
+  "lower": 0.92592593,
+  "creator": "njas",
+  "sota": 0.9376537769421412,
+  "sota_src": "board:CurrentBestPackings/2x27_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x28": {
+  "board_best": 0.94160243,
+  "lower": 0.92857143,
+  "creator": "njas",
+  "sota": 0.9416024273794972,
+  "sota_src": "board:CurrentBestPackings/2x28_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x29": {
+  "board_best": 0.94347269,
+  "lower": 0.93103448,
+  "creator": "njas",
+  "sota": 0.9434726853970631,
+  "sota_src": "board:CurrentBestPackings/2x29_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x30": {
+  "board_best": 0.94380927,
+  "lower": 0.93333333,
+  "creator": "njas",
+  "sota": 0.9438092697080289,
+  "sota_src": "board:CurrentBestPackings/2x30_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x31": {
+  "board_best": 0.94633995,
+  "lower": 0.93548387,
+  "creator": "njas",
+  "sota": 0.9463399530221092,
+  "sota_src": "board:CurrentBestPackings/2x31_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x32": {
+  "board_best": 0.94699963,
+  "lower": 0.9375,
+  "creator": "njas",
+  "sota": 0.9469996343658477,
+  "sota_src": "board:CurrentBestPackings/2x32_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x33": {
+  "board_best": 0.95036772,
+  "lower": 0.93939394,
+  "creator": "njas",
+  "sota": 0.9503677218982365,
+  "sota_src": "board:CurrentBestPackings/2x33_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x34": {
+  "board_best": 0.95157352,
+  "lower": 0.94117647,
+  "creator": "njas",
+  "sota": 0.9515735224658182,
+  "sota_src": "board:CurrentBestPackings/2x34_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x35": {
+  "board_best": 0.95287401,
+  "lower": 0.94285714,
+  "creator": "njas",
+  "sota": 0.9528740136246444,
+  "sota_src": "board:CurrentBestPackings/2x35_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x36": {
+  "board_best": 0.95321776,
+  "lower": 0.94444444,
+  "creator": "njas",
+  "sota": 0.9532177572337559,
+  "sota_src": "board:CurrentBestPackings/2x36_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x37": {
+  "board_best": 0.95522052,
+  "lower": 0.94594595,
+  "creator": "njas",
+  "sota": 0.9552205191365256,
+  "sota_src": "board:CurrentBestPackings/2x37_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x38": {
+  "board_best": 0.95566293,
+  "lower": 0.94736842,
+  "creator": "njas",
+  "sota": 0.9556629268382671,
+  "sota_src": "board:CurrentBestPackings/2x38_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x39": {
+  "board_best": 0.9575989,
+  "lower": 0.94871795,
+  "creator": "njas",
+  "sota": 0.9575989041726455,
+  "sota_src": "board:CurrentBestPackings/2x39_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x40": {
+  "board_best": 0.95842633,
+  "lower": 0.95,
+  "creator": "njas",
+  "sota": 0.958426333266656,
+  "sota_src": "board:CurrentBestPackings/2x40_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x41": {
+  "board_best": 0.95948849,
+  "lower": 0.95121951,
+  "creator": "njas",
+  "sota": 0.9594884947522065,
+  "sota_src": "board:CurrentBestPackings/2x41_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x42": {
+  "board_best": 0.96003426,
+  "lower": 0.95238095,
+  "creator": "njas",
+  "sota": 0.9600342576510547,
+  "sota_src": "board:CurrentBestPackings/2x42_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x43": {
+  "board_best": 0.96104341,
+  "lower": 0.95348837,
+  "creator": "njas",
+  "sota": 0.961043408373474,
+  "sota_src": "board:CurrentBestPackings/2x43_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x44": {
+  "board_best": 0.96130156,
+  "lower": 0.95454545,
+  "creator": "njas",
+  "sota": 0.9613015599644796,
+  "sota_src": "board:CurrentBestPackings/2x44_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x45": {
+  "board_best": 0.96287317,
+  "lower": 0.95555556,
+  "creator": "njas",
+  "sota": 0.9628731677115431,
+  "sota_src": "board:CurrentBestPackings/2x45_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x46": {
+  "board_best": 0.96372563,
+  "lower": 0.95652174,
+  "creator": "njas",
+  "sota": 0.9637256266615921,
+  "sota_src": "board:CurrentBestPackings/2x46_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x47": {
+  "board_best": 0.96413753,
+  "lower": 0.95744681,
+  "creator": "njas",
+  "sota": 0.9641375322997225,
+  "sota_src": "board:CurrentBestPackings/2x47_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x48": {
+  "board_best": 0.96418159,
+  "lower": 0.95833333,
+  "creator": "njas",
+  "sota": 0.9641815946978669,
+  "sota_src": "board:CurrentBestPackings/2x48_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x49": {
+  "board_best": 0.9660982,
+  "lower": 0.95918367,
+  "creator": "njas",
+  "sota": 0.9660982038936237,
+  "sota_src": "board:CurrentBestPackings/2x49_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x50": {
+  "sota": 0.9664815593578726,
+  "sota_src": "pr/1:Packings/2x50_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x51": {
+  "sota": 0.9673376776060659,
+  "sota_src": "pr/1:Packings/2x51_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x52": {
+  "sota": 0.9677207006224381,
+  "sota_src": "pr/1:Packings/2x52_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x53": {
+  "sota": 0.9685529939195555,
+  "sota_src": "pr/1:Packings/2x53_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x54": {
+  "sota": 0.9687632080027044,
+  "sota_src": "pr/1:Packings/2x54_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x55": {
+  "sota": 0.9697383787999677,
+  "sota_src": "pr/1:Packings/2x55_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x56": {
+  "sota": 0.9699823654259307,
+  "sota_src": "pr/1:Packings/2x56_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x57": {
+  "sota": 0.9706605322308909,
+  "sota_src": "pr/1:Packings/2x57_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x58": {
+  "sota": 0.9712249341176613,
+  "sota_src": "pr/1:Packings/2x58_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x59": {
+  "sota": 0.9715595033854322,
+  "sota_src": "pr/1:Packings/2x59_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x60": {
+  "sota": 0.9719757115560201,
+  "sota_src": "pr/1:Packings/2x60_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x61": {
+  "sota": 0.972627483512875,
+  "sota_src": "pr/1:Packings/2x61_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x62": {
+  "sota": 0.9730099821334115,
+  "sota_src": "pr/1:Packings/2x62_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x63": {
+  "sota": 0.9734054090868465,
+  "sota_src": "pr/1:Packings/2x63_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x64": {
+  "sota": 0.9739066093883764,
+  "sota_src": "pr/1:Packings/2x64_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x65": {
+  "sota": 0.9742328029401621,
+  "sota_src": "pr/1:Packings/2x65_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x66": {
+  "sota": 0.9744731339262186,
+  "sota_src": "pr/1:Packings/2x66_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x67": {
+  "sota": 0.9749867250038052,
+  "sota_src": "pr/1:Packings/2x67_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x68": {
+  "sota": 0.9754119441355599,
+  "sota_src": "pr/1:Packings/2x68_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x69": {
+  "sota": 0.9756617001701101,
+  "sota_src": "pr/1:Packings/2x69_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x70": {
+  "sota": 0.9759720889688572,
+  "sota_src": "pr/1:Packings/2x70_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x71": {
+  "sota": 0.9763187842052831,
+  "sota_src": "pr/1:Packings/2x71_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x72": {
+  "sota": 0.9764346587251886,
+  "sota_src": "pr/1:Packings/2x72_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x73": {
+  "sota": 0.9771314212159755,
+  "sota_src": "pr/1:Packings/2x73_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x74": {
+  "sota": 0.9773772617340288,
+  "sota_src": "pr/1:Packings/2x74_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x75": {
+  "sota": 0.9775967739149473,
+  "sota_src": "pr/1:Packings/2x75_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x76": {
+  "sota": 0.9779143963381776,
+  "sota_src": "pr/1:Packings/2x76_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x77": {
+  "sota": 0.9781452716258379,
+  "sota_src": "pr/1:Packings/2x77_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x78": {
+  "sota": 0.9782725690783803,
+  "sota_src": "pr/1:Packings/2x78_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x79": {
+  "sota": 0.9788245525923512,
+  "sota_src": "pr/1:Packings/2x79_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x80": {
+  "sota": 0.9789510612751342,
+  "sota_src": "pr/1:Packings/2x80_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x81": {
+  "sota": 0.9793153715204087,
+  "sota_src": "pr/1:Packings/2x81_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x82": {
+  "sota": 0.9795847110938397,
+  "sota_src": "pr/1:Packings/2x82_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x83": {
+  "sota": 0.9797800472471886,
+  "sota_src": "pr/1:Packings/2x83_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x84": {
+  "sota": 0.9798346031191772,
+  "sota_src": "pr/1:Packings/2x84_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x85": {
+  "sota": 0.9803071014735272,
+  "sota_src": "pr/1:Packings/2x85_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x86": {
+  "sota": 0.9804872839211061,
+  "sota_src": "pr/1:Packings/2x86_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x87": {
+  "sota": 0.9807057655849251,
+  "sota_src": "pr/1:Packings/2x87_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x88": {
+  "sota": 0.9808399238984179,
+  "sota_src": "pr/1:Packings/2x88_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x89": {
+  "sota": 0.9810962558145524,
+  "sota_src": "pr/1:Packings/2x89_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x90": {
+  "sota": 0.9813698292179207,
+  "sota_src": "pr/1:Packings/2x90_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x91": {
+  "sota": 0.9815408359355454,
+  "sota_src": "pr/1:Packings/2x91_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x92": {
+  "sota": 0.9815812285095115,
+  "sota_src": "pr/1:Packings/2x92_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x93": {
+  "sota": 0.9819415797252441,
+  "sota_src": "pr/1:Packings/2x93_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x94": {
+  "sota": 0.9820843807374028,
+  "sota_src": "pr/1:Packings/2x94_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x95": {
+  "sota": 0.9822961614173401,
+  "sota_src": "pr/1:Packings/2x95_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x96": {
+  "sota": 0.9824168344759706,
+  "sota_src": "pr/1:Packings/2x96_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x97": {
+  "sota": 0.9826117923938451,
+  "sota_src": "pr/1:Packings/2x97_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x98": {
+  "sota": 0.982659653970092,
+  "sota_src": "pr/1:Packings/2x98_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x99": {
+  "sota": 0.9830379858631018,
+  "sota_src": "pr/1:Packings/2x99_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x100": {
+  "sota": 0.9832052504192526,
+  "sota_src": "pr/1:Packings/2x100_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x101": {
+  "sota": 0.9833681322681521,
+  "sota_src": "pr/1:Packings/2x101_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x102": {
+  "sota": 0.9834836267501108,
+  "sota_src": "pr/1:Packings/2x102_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x103": {
+  "sota": 0.9836685730116935,
+  "sota_src": "pr/1:Packings/2x103_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x104": {
+  "sota": 0.9837965696878224,
+  "sota_src": "pr/1:Packings/2x104_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x105": {
+  "sota": 0.9839803091889548,
+  "sota_src": "pr/1:Packings/2x105_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x106": {
+  "sota": 0.9841346489895404,
+  "sota_src": "pr/1:Packings/2x106_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x107": {
+  "sota": 0.9842555060053214,
+  "sota_src": "pr/1:Packings/2x107_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x108": {
+  "sota": 0.9843429326938318,
+  "sota_src": "pr/1:Packings/2x108_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x109": {
+  "sota": 0.9845806431291662,
+  "sota_src": "pr/1:Packings/2x109_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x110": {
+  "sota": 0.9846385861987382,
+  "sota_src": "pr/1:Packings/2x110_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x111": {
+  "sota": 0.9848342954100439,
+  "sota_src": "pr/1:Packings/2x111_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x112": {
+  "sota": 0.9849720236279483,
+  "sota_src": "pr/1:Packings/2x112_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x113": {
+  "sota": 0.9851009209986543,
+  "sota_src": "pr/1:Packings/2x113_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x114": {
+  "sota": 0.9851917187461112,
+  "sota_src": "pr/1:Packings/2x114_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x115": {
+  "sota": 0.9853722385072459,
+  "sota_src": "pr/1:Packings/2x115_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x116": {
+  "sota": 0.9854823735399562,
+  "sota_src": "pr/1:Packings/2x116_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x117": {
+  "sota": 0.9856132088996487,
+  "sota_src": "pr/1:Packings/2x117_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x118": {
+  "sota": 0.9857191244635517,
+  "sota_src": "pr/1:Packings/2x118_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x119": {
+  "sota": 0.9858124334610257,
+  "sota_src": "pr/1:Packings/2x119_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x120": {
+  "sota": 0.985814969288837,
+  "sota_src": "pr/1:Packings/2x120_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x121": {
+  "sota": 0.9860894164803232,
+  "sota_src": "pr/1:Packings/2x121_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x122": {
+  "sota": 0.9861845424014969,
+  "sota_src": "pr/1:Packings/2x122_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x123": {
+  "sota": 0.986276397753281,
+  "sota_src": "pr/1:Packings/2x123_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x124": {
+  "sota": 0.9863555146194855,
+  "sota_src": "pr/1:Packings/2x124_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x125": {
+  "sota": 0.9865082117841906,
+  "sota_src": "pr/1:Packings/2x125_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x126": {
+  "sota": 0.9865983947028838,
+  "sota_src": "pr/1:Packings/2x126_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x127": {
+  "sota": 0.986728408203893,
+  "sota_src": "pr/1:Packings/2x127_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x128": {
+  "sota": 0.9868063500229182,
+  "sota_src": "pr/1:Packings/2x128_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x129": {
+  "sota": 0.9869071793122975,
+  "sota_src": "pr/1:Packings/2x129_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "2x130": {
+  "sota": 0.9869818411064628,
+  "sota_src": "pr/1:Packings/2x130_njas.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x5": {
+  "board_best": 0.43425855,
+  "lower": 0.41406779,
+  "creator": "dgm",
+  "sota": 0.43425854591066543,
+  "sota_src": "board:CurrentBestPackings/3x5_dgm.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x6": {
+  "board_best": 0.4472136,
+  "lower": 0.4472136,
+  "creator": "etf",
+  "sota": 0.44721359549995826,
+  "sota_src": "board:CurrentBestPackings/3x6_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x7": {
+  "board_best": 0.47140452,
+  "lower": 0.47140452,
+  "creator": "etf",
+  "sota": 0.4714045207910324,
+  "sota_src": "board:CurrentBestPackings/3x7_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x8": {
+  "board_best": 0.5,
+  "lower": 0.48795004,
+  "creator": "AUTO",
+  "sota": 0.500000000000001,
+  "sota_src": "board:CurrentBestPackings/3x8_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x9": {
+  "board_best": 0.5,
+  "lower": 0.5,
+  "creator": "etf",
+  "sota": 0.500000000000001,
+  "sota_src": "board:CurrentBestPackings/3x9_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x10": {
+  "board_best": 0.57735027,
+  "lower": 0.57735027,
+  "creator": "AUTO",
+  "sota": 0.5773502691896264,
+  "sota_src": "board:CurrentBestPackings/3x10_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x11": {
+  "board_best": 0.57735027,
+  "lower": 0.57735027,
+  "creator": "AUTO",
+  "sota": 0.5773502691896264,
+  "sota_src": "board:CurrentBestPackings/3x11_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x12": {
+  "board_best": 0.57735027,
+  "lower": 0.57735027,
+  "creator": "orth",
+  "sota": 0.5773502691896264,
+  "sota_src": "board:CurrentBestPackings/3x12_orth.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x13": {
+  "board_best": 0.62214387,
+  "lower": 0.59160798,
+  "creator": "dgm",
+  "sota": 0.622143873000003,
+  "sota_src": "board:CurrentBestPackings/3x13_dgm.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x14": {
+  "board_best": 0.63763052,
+  "lower": 0.60302269,
+  "creator": "dgm",
+  "sota": 0.6376305149418612,
+  "sota_src": "pr/12:SubmittedPackings/3x14_ral.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x15": {
+  "board_best": 0.6403882,
+  "lower": 0.61237244,
+  "creator": "JJ",
+  "sota": 0.6403882032022079,
+  "sota_src": "board:CurrentBestPackings/3x15_JJ.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x16": {
+  "board_best": 0.64775448,
+  "lower": 0.62017367,
+  "creator": "hlc",
+  "sota": 0.6477544759252677,
+  "sota_src": "board:CurrentBestPackings/3x16_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x17": {
+  "board_best": 0.65436636,
+  "lower": 0.62678317,
+  "creator": "JJ",
+  "sota": 0.6543663547588844,
+  "sota_src": "pr/1:Packings/3x17_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x18": {
+  "board_best": 0.66295789,
+  "lower": 0.63245553,
+  "creator": "hlc",
+  "sota": 0.6629578854842125,
+  "sota_src": "board:CurrentBestPackings/3x18_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x19": {
+  "board_best": 0.67647322,
+  "lower": 0.63737744,
+  "creator": "hlc",
+  "sota": 0.6764732189318233,
+  "sota_src": "pr/1:Packings/3x19_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x20": {
+  "board_best": 0.68646389,
+  "lower": 0.64168895,
+  "creator": "hlc",
+  "sota": 0.6864638935872616,
+  "sota_src": "board:CurrentBestPackings/3x20_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x21": {
+  "board_best": 0.6879717,
+  "lower": 0.64549722,
+  "creator": "hlc",
+  "sota": 0.6879716986651621,
+  "sota_src": "board:CurrentBestPackings/3x21_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x22": {
+  "board_best": 0.70342497,
+  "lower": 0.64888568,
+  "creator": "bmem",
+  "sota": 0.7034190754376977,
+  "sota_src": "pr/18:SubmittedPackings/3x22_owhs.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x23": {
+  "board_best": 0.70936761,
+  "lower": 0.65192024,
+  "creator": "jrr",
+  "sota": 0.7093676138154504,
+  "sota_src": "board:CurrentBestPackings/3x23_jrr.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x24": {
+  "board_best": 0.71909565,
+  "lower": 0.65465367,
+  "creator": "hlc",
+  "sota": 0.7190647707373807,
+  "sota_src": "pr/20:SubmittedPackings/3x24_bmea.txt",
+  "meadows": 0.7190647707373807,
+  "meadows_src": "meadows:3x24.txt"
+ },
+ "3x25": {
+  "board_best": 0.72545783,
+  "lower": 0.65712874,
+  "creator": "bmem",
+  "sota": 0.7252679540620355,
+  "sota_src": "pr/24:SubmittedPackings/3x25_kfr.txt",
+  "meadows": 0.7252682867483635,
+  "meadows_src": "meadows:3x25.txt"
+ },
+ "3x26": {
+  "board_best": 0.72912181,
+  "lower": 0.65938047,
+  "creator": "bmem",
+  "sota": 0.7290570691001694,
+  "sota_src": "pr/18:SubmittedPackings/3x26_owhs.txt",
+  "meadows": 0.7290571497466002,
+  "meadows_src": "meadows:3x26.txt"
+ },
+ "3x27": {
+  "board_best": 0.73395441,
+  "lower": 0.66143783,
+  "creator": "bmem",
+  "sota": 0.7326684680750665,
+  "sota_src": "pr/18:SubmittedPackings/3x27_owhs.txt",
+  "meadows": 0.7326684680751064,
+  "meadows_src": "meadows:3x27.txt"
+ },
+ "3x28": {
+  "board_best": 0.73682183,
+  "lower": 0.66332496,
+  "creator": "hlc",
+  "sota": 0.7368218291644781,
+  "sota_src": "board:CurrentBestPackings/3x28_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x29": {
+  "board_best": 0.7407502,
+  "lower": 0.66506217,
+  "creator": "bmem",
+  "sota": 0.7407491523890395,
+  "sota_src": "pr/20:SubmittedPackings/3x29_bmea.txt",
+  "meadows": 0.7407491523890395,
+  "meadows_src": "meadows:3x29.txt"
+ },
+ "3x30": {
+  "board_best": 0.74394268,
+  "lower": 0.66666667,
+  "creator": "bmem",
+  "sota": 0.7439421001044764,
+  "sota_src": "pr/14:SubmittedPackings/3x30_sol.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x31": {
+  "board_best": 0.74532208,
+  "lower": 0.6681531,
+  "creator": "hlc",
+  "sota": 0.7453220774670716,
+  "sota_src": "pr/1:Packings/3x31_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x32": {
+  "board_best": 0.74797328,
+  "lower": 0.66953406,
+  "creator": "bmem",
+  "sota": 0.7479719271068879,
+  "sota_src": "pr/18:SubmittedPackings/3x32_owhs.txt",
+  "meadows": 0.7479719271069158,
+  "meadows_src": "meadows:3x32.txt"
+ },
+ "3x33": {
+  "board_best": 0.75301857,
+  "lower": 0.67082039,
+  "creator": "hlc",
+  "sota": 0.753018568138702,
+  "sota_src": "board:CurrentBestPackings/3x33_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x34": {
+  "board_best": 0.7568348,
+  "lower": 0.67202151,
+  "creator": "jrr",
+  "sota": 0.7568347972536283,
+  "sota_src": "board:CurrentBestPackings/3x34_jrr.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x35": {
+  "board_best": 0.75932202,
+  "lower": 0.6731456,
+  "creator": "bmem",
+  "sota": 0.7593209345910232,
+  "sota_src": "pr/20:SubmittedPackings/3x35_bmea.txt",
+  "meadows": 0.7593209345910232,
+  "meadows_src": "meadows:3x35.txt"
+ },
+ "3x36": {
+  "board_best": 0.76088362,
+  "lower": 0.67419986,
+  "creator": "hlc",
+  "sota": 0.7608836169017945,
+  "sota_src": "board:CurrentBestPackings/3x36_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x37": {
+  "board_best": 0.76619123,
+  "lower": 0.6751906,
+  "creator": "hlc",
+  "sota": 0.7661912289868684,
+  "sota_src": "board:CurrentBestPackings/3x37_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x38": {
+  "board_best": 0.77189089,
+  "lower": 0.6761234,
+  "creator": "bmem",
+  "sota": 0.7718841532949353,
+  "sota_src": "pr/20:SubmittedPackings/3x38_bmea.txt",
+  "meadows": 0.7718841532949353,
+  "meadows_src": "meadows:3x38.txt"
+ },
+ "3x39": {
+  "board_best": 0.77507569,
+  "lower": 0.67974369,
+  "creator": "hlc",
+  "sota": 0.775075693776111,
+  "sota_src": "board:CurrentBestPackings/3x39_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x40": {
+  "board_best": 0.77729266,
+  "lower": 0.68377223,
+  "creator": "bmem",
+  "sota": 0.7771867013770689,
+  "sota_src": "pr/20:SubmittedPackings/3x40_bmea.txt",
+  "meadows": 0.7771867013770689,
+  "meadows_src": "meadows:3x40.txt"
+ },
+ "3x41": {
+  "board_best": 0.77848806,
+  "lower": 0.68765248,
+  "creator": "hlc",
+  "sota": 0.7784778326431422,
+  "sota_src": "pr/20:SubmittedPackings/3x41_bmea.txt",
+  "meadows": 0.7784778326431422,
+  "meadows_src": "meadows:3x41.txt"
+ },
+ "3x42": {
+  "board_best": 0.77853167,
+  "lower": 0.6913933,
+  "creator": "hlc",
+  "sota": 0.7785316667289043,
+  "sota_src": "board:CurrentBestPackings/3x42_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x43": {
+  "board_best": 0.78370816,
+  "lower": 0.69500286,
+  "creator": "hlc",
+  "sota": 0.7837081556484341,
+  "sota_src": "pr/1:Packings/3x43_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x44": {
+  "board_best": 0.78689372,
+  "lower": 0.69848866,
+  "creator": "hlc",
+  "sota": 0.7868937183549858,
+  "sota_src": "pr/1:Packings/3x44_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x45": {
+  "board_best": 0.78689437,
+  "lower": 0.7018576,
+  "creator": "JJ",
+  "sota": 0.7868943711287182,
+  "sota_src": "board:CurrentBestPackings/3x45_JJ.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "3x46": {
+  "board_best": 0.7943571,
+  "lower": 0.70511609,
+  "creator": "hlc",
+  "sota": 0.7942836704171089,
+  "sota_src": "pr/20:SubmittedPackings/3x46_bmea.txt",
+  "meadows": 0.7942836704171089,
+  "meadows_src": "meadows:3x46.txt"
+ },
+ "3x47": {
+  "board_best": 0.79684252,
+  "lower": 0.70827002,
+  "creator": "jrr",
+  "sota": 0.7968423175939635,
+  "sota_src": "pr/18:SubmittedPackings/3x47_owhs.txt",
+  "meadows": 0.7968423175940528,
+  "meadows_src": "meadows:3x47.txt"
+ },
+ "3x48": {
+  "board_best": 0.79933457,
+  "lower": 0.71132487,
+  "creator": "jrr",
+  "sota": 0.7989512023461741,
+  "sota_src": "pr/19:SubmittedPackings/3x48_ARC.txt",
+  "meadows": 0.7989720278577559,
+  "meadows_src": "meadows:3x48.txt"
+ },
+ "3x49": {
+  "board_best": 0.80155093,
+  "lower": 0.71428571,
+  "creator": "hlc",
+  "sota": 0.8014002929078317,
+  "sota_src": "pr/20:SubmittedPackings/3x49_bmea.txt",
+  "meadows": 0.8014002929078317,
+  "meadows_src": "meadows:3x49.txt"
+ },
+ "4x6": {
+  "board_best": 0.32732684,
+  "lower": 0.32278096,
+  "creator": "dgm",
+  "sota": 0.32732683535398954,
+  "sota_src": "board:CurrentBestPackings/4x6_dgm.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x7": {
+  "board_best": 0.35355339,
+  "lower": 0.35355339,
+  "creator": "etf",
+  "sota": 0.3535533905932742,
+  "sota_src": "board:CurrentBestPackings/4x7_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x8": {
+  "board_best": 0.37796447,
+  "lower": 0.37796447,
+  "creator": "etf",
+  "sota": 0.37796447300922786,
+  "sota_src": "board:CurrentBestPackings/4x8_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x9": {
+  "board_best": 0.40185012,
+  "lower": 0.39528471,
+  "creator": "hlc",
+  "sota": 0.4018501204262957,
+  "sota_src": "board:CurrentBestPackings/4x9_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x10": {
+  "board_best": 0.41077812,
+  "lower": 0.40824829,
+  "creator": "hlc",
+  "sota": 0.4107781152614987,
+  "sota_src": "board:CurrentBestPackings/4x10_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x11": {
+  "board_best": 0.42514727,
+  "lower": 0.41833001,
+  "creator": "bmem",
+  "sota": 0.42514703723865394,
+  "sota_src": "pr/18:SubmittedPackings/4x11_owhs.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x12": {
+  "board_best": 0.42774232,
+  "lower": 0.42640143,
+  "creator": "JJ",
+  "sota": 0.4277423199781708,
+  "sota_src": "board:CurrentBestPackings/4x12_JJ.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x13": {
+  "board_best": 0.4330127,
+  "lower": 0.4330127,
+  "creator": "etf",
+  "sota": 0.4330127018922202,
+  "sota_src": "board:CurrentBestPackings/4x13_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x14": {
+  "board_best": 0.4472136,
+  "lower": 0.43852901,
+  "creator": "AUTO",
+  "sota": 0.4472135954999582,
+  "sota_src": "board:CurrentBestPackings/4x14_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x15": {
+  "board_best": 0.4472136,
+  "lower": 0.44320263,
+  "creator": "AUTO",
+  "sota": 0.4472135954999584,
+  "sota_src": "board:CurrentBestPackings/4x15_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x16": {
+  "board_best": 0.4472136,
+  "lower": 0.4472136,
+  "creator": "etf",
+  "sota": 0.4472135954999582,
+  "sota_src": "board:CurrentBestPackings/4x16_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x17": {
+  "board_best": 0.5,
+  "lower": 0.5,
+  "creator": "AUTO",
+  "sota": 0.5,
+  "sota_src": "board:CurrentBestPackings/4x17_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x18": {
+  "board_best": 0.5,
+  "lower": 0.5,
+  "creator": "AUTO",
+  "sota": 0.5,
+  "sota_src": "board:CurrentBestPackings/4x18_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x19": {
+  "board_best": 0.5,
+  "lower": 0.5,
+  "creator": "AUTO",
+  "sota": 0.5,
+  "sota_src": "board:CurrentBestPackings/4x19_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x20": {
+  "board_best": 0.5,
+  "lower": 0.5,
+  "creator": "orth",
+  "sota": 0.5,
+  "sota_src": "board:CurrentBestPackings/4x20_orth.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x21": {
+  "board_best": 0.53721512,
+  "lower": 0.50874702,
+  "creator": "hlc",
+  "sota": 0.5372151220963531,
+  "sota_src": "pr/1:Packings/4x21_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x22": {
+  "board_best": 0.54543658,
+  "lower": 0.51639778,
+  "creator": "hlc",
+  "sota": 0.5454174502883781,
+  "sota_src": "pr/18:SubmittedPackings/4x22_owhs.txt",
+  "meadows": 0.5454174502884132,
+  "meadows_src": "meadows:4x22.txt"
+ },
+ "4x23": {
+  "board_best": 0.55046239,
+  "lower": 0.52314836,
+  "creator": "hlc",
+  "sota": 0.5504623911890739,
+  "sota_src": "board:CurrentBestPackings/4x23_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x24": {
+  "board_best": 0.55701604,
+  "lower": 0.52915026,
+  "creator": "hlc",
+  "sota": 0.557016040627436,
+  "sota_src": "pr/1:Packings/4x24_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x25": {
+  "board_best": 0.56649311,
+  "lower": 0.53452248,
+  "creator": "hlc",
+  "sota": 0.5664639832040053,
+  "sota_src": "pr/22:SubmittedPackings/4x25_lfrg.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x26": {
+  "board_best": 0.57142744,
+  "lower": 0.53935989,
+  "creator": "jrr",
+  "sota": 0.5713217314786557,
+  "sota_src": "pr/24:SubmittedPackings/4x26_kfr.txt",
+  "meadows": 0.571333296758528,
+  "meadows_src": "meadows:4x26.txt"
+ },
+ "4x27": {
+  "board_best": 0.57499638,
+  "lower": 0.54373907,
+  "creator": "hlc",
+  "sota": 0.5749963803786453,
+  "sota_src": "pr/1:Packings/4x27_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x28": {
+  "board_best": 0.57711826,
+  "lower": 0.54772256,
+  "creator": "jrr",
+  "sota": 0.5771170599259039,
+  "sota_src": "pr/20:SubmittedPackings/4x28_bmea.txt",
+  "meadows": 0.5771170599259039,
+  "meadows_src": "meadows:4x28.txt"
+ },
+ "4x29": {
+  "board_best": 0.57733882,
+  "lower": 0.55136195,
+  "creator": "hlc",
+  "sota": 0.577326297780224,
+  "sota_src": "pr/27:SubmittedPackings/4x29_kfr.txt",
+  "meadows": 0.5773298205869569,
+  "meadows_src": "meadows:4x29.txt"
+ },
+ "4x30": {
+  "board_best": 0.57735006,
+  "lower": 0.5547002,
+  "creator": "hlc",
+  "sota": 0.5773500577811629,
+  "sota_src": "pr/1:Packings/4x30_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x31": {
+  "board_best": 0.57735027,
+  "lower": 0.55777335,
+  "creator": "AUTO",
+  "sota": 0.5773502691896261,
+  "sota_src": "board:CurrentBestPackings/4x31_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x32": {
+  "board_best": 0.57735027,
+  "lower": 0.56061191,
+  "creator": "AUTO",
+  "sota": 0.5773502691896261,
+  "sota_src": "board:CurrentBestPackings/4x32_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x33": {
+  "board_best": 0.57735027,
+  "lower": 0.56324185,
+  "creator": "AUTO",
+  "sota": 0.5773502691896261,
+  "sota_src": "board:CurrentBestPackings/4x33_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x34": {
+  "board_best": 0.57735027,
+  "lower": 0.56568542,
+  "creator": "AUTO",
+  "sota": 0.5773502691896261,
+  "sota_src": "board:CurrentBestPackings/4x34_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x35": {
+  "board_best": 0.57735027,
+  "lower": 0.56796183,
+  "creator": "AUTO",
+  "sota": 0.5773502691896261,
+  "sota_src": "board:CurrentBestPackings/4x35_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x36": {
+  "board_best": 0.57735027,
+  "lower": 0.57008771,
+  "creator": "AUTO",
+  "sota": 0.5773502691896261,
+  "sota_src": "board:CurrentBestPackings/4x36_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x37": {
+  "board_best": 0.57735027,
+  "lower": 0.57207755,
+  "creator": "AUTO",
+  "sota": 0.5773502691896261,
+  "sota_src": "board:CurrentBestPackings/4x37_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x38": {
+  "board_best": 0.57735027,
+  "lower": 0.57394404,
+  "creator": "AUTO",
+  "sota": 0.5773502691896261,
+  "sota_src": "board:CurrentBestPackings/4x38_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x39": {
+  "board_best": 0.57735027,
+  "lower": 0.57569833,
+  "creator": "AUTO",
+  "sota": 0.5773502691896261,
+  "sota_src": "board:CurrentBestPackings/4x39_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x40": {
+  "board_best": 0.57735027,
+  "lower": 0.57735027,
+  "creator": "Lev",
+  "sota": 0.5773502691896262,
+  "sota_src": "board:CurrentBestPackings/4x40_Lev.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x41": {
+  "board_best": 0.62179172,
+  "lower": 0.57890857,
+  "creator": "jrr",
+  "sota": 0.6217917172588797,
+  "sota_src": "board:CurrentBestPackings/4x41_jrr.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x42": {
+  "board_best": 0.62416041,
+  "lower": 0.580381,
+  "creator": "hlc",
+  "sota": 0.624095639660924,
+  "sota_src": "science:4x42_lpcl.txt",
+  "meadows": 0.6241372717197143,
+  "meadows_src": "meadows:4x42.txt"
+ },
+ "4x43": {
+  "board_best": 0.62689046,
+  "lower": 0.58177447,
+  "creator": "hlc",
+  "sota": 0.6268900357376564,
+  "sota_src": "pr/18:SubmittedPackings/4x43_owhs.txt",
+  "meadows": 0.62689010269774,
+  "meadows_src": "meadows:4x43.txt"
+ },
+ "4x44": {
+  "board_best": 0.63028266,
+  "lower": 0.58309519,
+  "creator": "hlc",
+  "sota": 0.630282611277008,
+  "sota_src": "science:4x44_lpcl.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x45": {
+  "board_best": 0.63206547,
+  "lower": 0.58434871,
+  "creator": "bmem",
+  "sota": 0.6320599453862044,
+  "sota_src": "pr/22:SubmittedPackings/4x45_lfrg.txt",
+  "meadows": 0.6320648255005079,
+  "meadows_src": "meadows:4x45.txt"
+ },
+ "4x46": {
+  "board_best": 0.63583204,
+  "lower": 0.58554004,
+  "creator": "hlc",
+  "sota": 0.6358320412939462,
+  "sota_src": "pr/1:Packings/4x46_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x47": {
+  "board_best": 0.63981695,
+  "lower": 0.58667371,
+  "creator": "hlc",
+  "sota": 0.6398169499106009,
+  "sota_src": "board:CurrentBestPackings/4x47_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x48": {
+  "board_best": 0.64342772,
+  "lower": 0.58775381,
+  "creator": "hlc",
+  "sota": 0.6434255047600553,
+  "sota_src": "pr/13:SubmittedPackings/4x48_ral.txt",
+  "meadows": 0.6434256377183061,
+  "meadows_src": "meadows:4x48.txt"
+ },
+ "4x49": {
+  "board_best": 0.6463285,
+  "lower": 0.58878406,
+  "creator": "hlc",
+  "sota": 0.6463193275896449,
+  "sota_src": "science:4x49_lpcl.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "4x64": {
+  "board_best": 0.6871602,
+  "lower": 0.6,
+  "creator": "hlc",
+  "sota": 0.6858451926652548,
+  "sota_src": "pr/19:SubmittedPackings/4x64_ARC.txt",
+  "meadows": 0.6862170850746933,
+  "meadows_src": "meadows:4x64.txt"
+ },
+ "5x7": {
+  "board_best": 0.26635681,
+  "lower": 0.26447408,
+  "creator": "dgm",
+  "sota": 0.2663568127172826,
+  "sota_src": "board:CurrentBestPackings/5x7_dgm.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x8": {
+  "board_best": 0.29520808,
+  "lower": 0.29277002,
+  "creator": "hlc",
+  "sota": 0.29520807648703123,
+  "sota_src": "board:CurrentBestPackings/5x8_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x9": {
+  "board_best": 0.32011714,
+  "lower": 0.31622777,
+  "creator": "hlc",
+  "sota": 0.3201171445798156,
+  "sota_src": "board:CurrentBestPackings/5x9_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x10": {
+  "board_best": 0.33333333,
+  "lower": 0.33333333,
+  "creator": "etf",
+  "sota": 0.33333333333333354,
+  "sota_src": "board:CurrentBestPackings/5x10_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x11": {
+  "board_best": 0.34641016,
+  "lower": 0.34641016,
+  "creator": "etf",
+  "sota": 0.3464101615137764,
+  "sota_src": "board:CurrentBestPackings/5x11_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x12": {
+  "board_best": 0.35738925,
+  "lower": 0.35675303,
+  "creator": "hlc",
+  "sota": 0.3573892513198878,
+  "sota_src": "board:CurrentBestPackings/5x12_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x13": {
+  "board_best": 0.36760232,
+  "lower": 0.36514837,
+  "creator": "JJ",
+  "sota": 0.3676023223784953,
+  "sota_src": "board:CurrentBestPackings/5x13_JJ.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x14": {
+  "board_best": 0.37567476,
+  "lower": 0.3721042,
+  "creator": "hlc",
+  "sota": 0.37567475845825066,
+  "sota_src": "board:CurrentBestPackings/5x14_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x15": {
+  "board_best": 0.37993678,
+  "lower": 0.37796447,
+  "creator": "hlc",
+  "sota": 0.3799367828515092,
+  "sota_src": "board:CurrentBestPackings/5x15_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x16": {
+  "board_best": 0.38809284,
+  "lower": 0.38297084,
+  "creator": "hlc",
+  "sota": 0.38809284328809657,
+  "sota_src": "board:CurrentBestPackings/5x16_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x17": {
+  "board_best": 0.39353551,
+  "lower": 0.38729833,
+  "creator": "hlc",
+  "sota": 0.39353550943911847,
+  "sota_src": "board:CurrentBestPackings/5x17_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x18": {
+  "board_best": 0.39763025,
+  "lower": 0.39107694,
+  "creator": "dgm",
+  "sota": 0.3976302518550036,
+  "sota_src": "board:CurrentBestPackings/5x18_dgm.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x19": {
+  "board_best": 0.39763025,
+  "lower": 0.39440532,
+  "creator": "AUTO",
+  "sota": 0.39763025195312757,
+  "sota_src": "board:CurrentBestPackings/5x19_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x20": {
+  "board_best": 0.39763025,
+  "lower": 0.39735971,
+  "creator": "JJ",
+  "sota": 0.3976302518550033,
+  "sota_src": "board:CurrentBestPackings/5x20_JJ.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x21": {
+  "board_best": 0.4,
+  "lower": 0.4,
+  "creator": "etf",
+  "sota": 0.40000000000000085,
+  "sota_src": "board:CurrentBestPackings/5x21_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x22": {
+  "board_best": 0.40824829,
+  "lower": 0.40237391,
+  "creator": "AUTO",
+  "sota": 0.4082482904638641,
+  "sota_src": "board:CurrentBestPackings/5x22_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x23": {
+  "board_best": 0.40824829,
+  "lower": 0.40451992,
+  "creator": "AUTO",
+  "sota": 0.4082482904638641,
+  "sota_src": "board:CurrentBestPackings/5x23_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x24": {
+  "board_best": 0.40824829,
+  "lower": 0.40646942,
+  "creator": "AUTO",
+  "sota": 0.4082482904638641,
+  "sota_src": "board:CurrentBestPackings/5x24_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x25": {
+  "board_best": 0.40824829,
+  "lower": 0.40824829,
+  "creator": "etf",
+  "sota": 0.40824829046386407,
+  "sota_src": "board:CurrentBestPackings/5x25_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x26": {
+  "board_best": 0.4472136,
+  "lower": 0.4472136,
+  "creator": "AUTO",
+  "sota": 0.4472135954999601,
+  "sota_src": "board:CurrentBestPackings/5x26_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x27": {
+  "board_best": 0.4472136,
+  "lower": 0.4472136,
+  "creator": "AUTO",
+  "sota": 0.4472135954999601,
+  "sota_src": "board:CurrentBestPackings/5x27_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x28": {
+  "board_best": 0.4472136,
+  "lower": 0.4472136,
+  "creator": "AUTO",
+  "sota": 0.4472135954999601,
+  "sota_src": "board:CurrentBestPackings/5x28_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x29": {
+  "board_best": 0.4472136,
+  "lower": 0.4472136,
+  "creator": "AUTO",
+  "sota": 0.4472135954999601,
+  "sota_src": "board:CurrentBestPackings/5x29_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x30": {
+  "board_best": 0.4472136,
+  "lower": 0.4472136,
+  "creator": "orth",
+  "sota": 0.4472135954999601,
+  "sota_src": "board:CurrentBestPackings/5x30_orth.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x31": {
+  "board_best": 0.48159568,
+  "lower": 0.45291081,
+  "creator": "hlc",
+  "sota": 0.4815956774614981,
+  "sota_src": "pr/1:Packings/5x31_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x32": {
+  "board_best": 0.48688165,
+  "lower": 0.45812285,
+  "creator": "hlc",
+  "sota": 0.48681471998544895,
+  "sota_src": "pr/20:SubmittedPackings/5x32_bmea.txt",
+  "meadows": 0.48681471998544895,
+  "meadows_src": "meadows:5x32.txt"
+ },
+ "5x33": {
+  "board_best": 0.49101569,
+  "lower": 0.46291005,
+  "creator": "hlc",
+  "sota": 0.49090274339475903,
+  "sota_src": "science:5x33_lpcl.txt",
+  "meadows": 0.4909037936861862,
+  "meadows_src": "meadows:5x33.txt"
+ },
+ "5x34": {
+  "board_best": 0.49721217,
+  "lower": 0.46732302,
+  "creator": "jrr",
+  "sota": 0.49695253863025507,
+  "sota_src": "pr/22:SubmittedPackings/5x34_lfrg.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x35": {
+  "board_best": 0.4999889,
+  "lower": 0.47140452,
+  "creator": "AUTO",
+  "sota": 0.49850985094903816,
+  "sota_src": "science:5x35_lpcl.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x36": {
+  "board_best": 0.4999889,
+  "lower": 0.47519096,
+  "creator": "AUTO",
+  "sota": 0.4991989046847867,
+  "sota_src": "science:5x36_lpcl.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x37": {
+  "board_best": 0.4999889,
+  "lower": 0.47871355,
+  "creator": "AUTO",
+  "sota": 0.4994736814170724,
+  "sota_src": "pr/24:SubmittedPackings/5x37_kfr.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x38": {
+  "board_best": 0.4999889,
+  "lower": 0.4819992,
+  "creator": "jrr",
+  "sota": 0.4999780767482981,
+  "sota_src": "pr/22:SubmittedPackings/5x38_lfrg.txt",
+  "meadows": 0.4999809988399789,
+  "meadows_src": "meadows:5x38.txt"
+ },
+ "5x39": {
+  "board_best": 0.5,
+  "lower": 0.48507125,
+  "creator": "AUTO",
+  "sota": 0.5000000000000003,
+  "sota_src": "board:CurrentBestPackings/5x39_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x40": {
+  "board_best": 0.5,
+  "lower": 0.48795004,
+  "creator": "AUTO",
+  "sota": 0.5000000000000003,
+  "sota_src": "board:CurrentBestPackings/5x40_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x41": {
+  "board_best": 0.5,
+  "lower": 0.49065338,
+  "creator": "AUTO",
+  "sota": 0.5000000000000003,
+  "sota_src": "board:CurrentBestPackings/5x41_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x42": {
+  "board_best": 0.5,
+  "lower": 0.49319696,
+  "creator": "AUTO",
+  "sota": 0.5000000000000003,
+  "sota_src": "board:CurrentBestPackings/5x42_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x43": {
+  "board_best": 0.5,
+  "lower": 0.49559463,
+  "creator": "AUTO",
+  "sota": 0.5000000000000003,
+  "sota_src": "board:CurrentBestPackings/5x43_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x44": {
+  "board_best": 0.5,
+  "lower": 0.49785866,
+  "creator": "AUTO",
+  "sota": 0.5000000000000003,
+  "sota_src": "board:CurrentBestPackings/5x44_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x45": {
+  "board_best": 0.5,
+  "lower": 0.5,
+  "creator": "Lev",
+  "sota": 0.5000000000000002,
+  "sota_src": "board:CurrentBestPackings/5x45_Lev.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x46": {
+  "board_best": 0.52188522,
+  "lower": 0.50202841,
+  "creator": "jrr",
+  "sota": 0.5218852183808064,
+  "sota_src": "board:CurrentBestPackings/5x46_jrr.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x47": {
+  "board_best": 0.53660699,
+  "lower": 0.50395263,
+  "creator": "oai",
+  "sota": 0.5289906412843637,
+  "sota_src": "pr/14:SubmittedPackings/5x47_sol.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x48": {
+  "board_best": 0.5409714,
+  "lower": 0.50578054,
+  "creator": "hlc",
+  "sota": 0.5347052349736219,
+  "sota_src": "pr/30:SubmittedPackings/5x48_krf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x49": {
+  "board_best": 0.54164128,
+  "lower": 0.50751922,
+  "creator": "oai",
+  "sota": 0.54003193017731,
+  "sota_src": "pr/28:SubmittedPackings/5x49_krf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "5x50": {
+  "board_best": 0.5517303,
+  "lower": 0.50917508,
+  "creator": "hlc",
+  "sota": 0.5431055892337048,
+  "sota_src": "pr/21:SubmittedPackings/5x50_kfkr.txt",
+  "meadows": 0.546861547803961,
+  "meadows_src": "meadows:5x50.txt"
+ },
+ "5x85": {
+  "board_best": 0.57735027,
+  "lower": 0.54006172,
+  "creator": "BGMP",
+  "sota": 0.5773502691896264,
+  "sota_src": "board:CurrentBestPackings/5x85_BGMPV.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x8": {
+  "board_best": 0.22400924,
+  "lower": 0.22400924,
+  "creator": "B-C",
+  "sota": 0.22400923773979695,
+  "sota_src": "board:CurrentBestPackings/6x8_B-C.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x9": {
+  "board_best": 0.25,
+  "lower": 0.25,
+  "creator": "etf",
+  "sota": 0.25000000000000083,
+  "sota_src": "board:CurrentBestPackings/6x9_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x10": {
+  "board_best": 0.27220315,
+  "lower": 0.27216553,
+  "creator": "hlc",
+  "sota": 0.27220314987276706,
+  "sota_src": "board:CurrentBestPackings/6x10_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x11": {
+  "board_best": 0.28867513,
+  "lower": 0.28867513,
+  "creator": "etf",
+  "sota": 0.2886751345948136,
+  "sota_src": "board:CurrentBestPackings/6x11_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x12": {
+  "board_best": 0.30151134,
+  "lower": 0.30151134,
+  "creator": "etf",
+  "sota": 0.30151134457776435,
+  "sota_src": "board:CurrentBestPackings/6x12_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x13": {
+  "board_best": 0.31182456,
+  "lower": 0.31180478,
+  "creator": "hlc",
+  "sota": 0.3118245630726633,
+  "sota_src": "board:CurrentBestPackings/6x13_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x14": {
+  "board_best": 0.32031664,
+  "lower": 0.32025631,
+  "creator": "hlc",
+  "sota": 0.32031663780967795,
+  "sota_src": "board:CurrentBestPackings/6x14_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x15": {
+  "board_best": 0.32739651,
+  "lower": 0.32732684,
+  "creator": "hlc",
+  "sota": 0.3273904717173698,
+  "sota_src": "pr/18:SubmittedPackings/6x15_owhs.txt",
+  "meadows": 0.32739047171830893,
+  "meadows_src": "meadows:6x15.txt"
+ },
+ "6x16": {
+  "board_best": 0.33333333,
+  "lower": 0.33333333,
+  "creator": "etf",
+  "sota": 0.3333333333333334,
+  "sota_src": "board:CurrentBestPackings/6x16_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x17": {
+  "board_best": 0.33933198,
+  "lower": 0.3385016,
+  "creator": "jrr",
+  "sota": 0.3393319779794588,
+  "sota_src": "board:CurrentBestPackings/6x17_jrr.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x18": {
+  "board_best": 0.34498346,
+  "lower": 0.34299717,
+  "creator": "hlc",
+  "sota": 0.34313686230458834,
+  "sota_src": "pr/18:SubmittedPackings/6x18_owhs.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x19": {
+  "board_best": 0.34924778,
+  "lower": 0.34694433,
+  "creator": "bmem",
+  "sota": 0.34924736814806395,
+  "sota_src": "pr/14:SubmittedPackings/6x19_sol.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x20": {
+  "board_best": 0.35203544,
+  "lower": 0.35043832,
+  "creator": "bmem",
+  "sota": 0.3520350698800886,
+  "sota_src": "pr/18:SubmittedPackings/6x20_owhs.txt",
+  "meadows": 0.35203506988030064,
+  "meadows_src": "meadows:6x20.txt"
+ },
+ "6x21": {
+  "board_best": 0.35644714,
+  "lower": 0.35355339,
+  "creator": "hlc",
+  "sota": 0.3564471361812253,
+  "sota_src": "board:CurrentBestPackings/6x21_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x22": {
+  "board_best": 0.35955441,
+  "lower": 0.35634832,
+  "creator": "hlc",
+  "sota": 0.35955441265618604,
+  "sota_src": "board:CurrentBestPackings/6x22_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x23": {
+  "board_best": 0.36537169,
+  "lower": 0.35887028,
+  "creator": "hlc",
+  "sota": 0.36537169379972567,
+  "sota_src": "board:CurrentBestPackings/6x23_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x24": {
+  "board_best": 0.36998252,
+  "lower": 0.36115756,
+  "creator": "hlc",
+  "sota": 0.36960536763909324,
+  "sota_src": "pr/20:SubmittedPackings/6x24_bmea.txt",
+  "meadows": 0.36960536763909324,
+  "meadows_src": "meadows:6x24.txt"
+ },
+ "6x25": {
+  "board_best": 0.372678,
+  "lower": 0.36324158,
+  "creator": "AUTO",
+  "sota": 0.37267799624996595,
+  "sota_src": "board:CurrentBestPackings/6x25_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x26": {
+  "board_best": 0.372678,
+  "lower": 0.36514837,
+  "creator": "AUTO",
+  "sota": 0.37267799624996595,
+  "sota_src": "board:CurrentBestPackings/6x26_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x27": {
+  "board_best": 0.372678,
+  "lower": 0.36689969,
+  "creator": "AUTO",
+  "sota": 0.37267799624996595,
+  "sota_src": "board:CurrentBestPackings/6x27_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x28": {
+  "board_best": 0.372678,
+  "lower": 0.36851387,
+  "creator": "AUTO",
+  "sota": 0.37267799624996595,
+  "sota_src": "board:CurrentBestPackings/6x28_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x29": {
+  "board_best": 0.372678,
+  "lower": 0.37000643,
+  "creator": "AUTO",
+  "sota": 0.37267799624996595,
+  "sota_src": "board:CurrentBestPackings/6x29_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x30": {
+  "board_best": 0.372678,
+  "lower": 0.37139068,
+  "creator": "AUTO",
+  "sota": 0.37267799624996595,
+  "sota_src": "board:CurrentBestPackings/6x30_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x31": {
+  "board_best": 0.372678,
+  "lower": 0.372678,
+  "creator": "etf",
+  "sota": 0.37267799624996595,
+  "sota_src": "board:CurrentBestPackings/6x31_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x32": {
+  "board_best": 0.37796447,
+  "lower": 0.37387825,
+  "creator": "AUTO",
+  "sota": 0.3779644730092285,
+  "sota_src": "board:CurrentBestPackings/6x32_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x33": {
+  "board_best": 0.37796447,
+  "lower": 0.375,
+  "creator": "AUTO",
+  "sota": 0.3779644730092285,
+  "sota_src": "board:CurrentBestPackings/6x33_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x34": {
+  "board_best": 0.37796447,
+  "lower": 0.37605072,
+  "creator": "AUTO",
+  "sota": 0.3779644730092285,
+  "sota_src": "board:CurrentBestPackings/6x34_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x35": {
+  "board_best": 0.37796447,
+  "lower": 0.37703695,
+  "creator": "AUTO",
+  "sota": 0.3779644730092285,
+  "sota_src": "board:CurrentBestPackings/6x35_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x36": {
+  "board_best": 0.37796447,
+  "lower": 0.37796447,
+  "creator": "etf",
+  "sota": 0.3779644730092285,
+  "sota_src": "board:CurrentBestPackings/6x36_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x37": {
+  "board_best": 0.40824829,
+  "lower": 0.40824829,
+  "creator": "orth",
+  "sota": 0.40824829046386363,
+  "sota_src": "board:CurrentBestPackings/6x37_orth.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x38": {
+  "board_best": 0.41682055,
+  "lower": 0.40824829,
+  "creator": "hlc",
+  "sota": 0.41675039215819076,
+  "sota_src": "science:6x38_lpcl.txt",
+  "meadows": 0.4167504373839115,
+  "meadows_src": "meadows:6x38.txt"
+ },
+ "6x39": {
+  "board_best": 0.42274914,
+  "lower": 0.40824829,
+  "creator": "hlc",
+  "sota": 0.4215550659381709,
+  "sota_src": "pr/24:SubmittedPackings/6x39_kfr.txt",
+  "meadows": 0.4225355148674756,
+  "meadows_src": "meadows:6x39.txt"
+ },
+ "6x40": {
+  "board_best": 0.42511243,
+  "lower": 0.40824829,
+  "creator": "oai",
+  "sota": 0.4245422957272567,
+  "sota_src": "pr/14:SubmittedPackings/6x40_sol.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x41": {
+  "board_best": 0.43054987,
+  "lower": 0.40824829,
+  "creator": "oai",
+  "sota": 0.4292856905106029,
+  "sota_src": "pr/29:SubmittedPackings/6x41_krf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "6x42": {
+  "board_best": 0.43368892,
+  "lower": 0.40824829,
+  "creator": "oai",
+  "sota": 0.4311629053230762,
+  "sota_src": "pr/20:SubmittedPackings/6x42_bmea.txt",
+  "meadows": 0.4311629053230762,
+  "meadows_src": "meadows:6x42.txt"
+ },
+ "6x43": {
+  "board_best": 0.44190326,
+  "lower": 0.41217007,
+  "creator": "jrr",
+  "sota": 0.44051386925137703,
+  "sota_src": "pr/26:SubmittedPackings/6x43_kfr.txt",
+  "meadows": 0.4408753076149583,
+  "meadows_src": "meadows:6x43.txt"
+ },
+ "6x44": {
+  "board_best": 0.4464302,
+  "lower": 0.41585133,
+  "creator": "oai",
+  "sota": 0.445897110672901,
+  "sota_src": "pr/17:CurrentBestPackings/6x44_grai.txt",
+  "meadows": 0.4460997588984196,
+  "meadows_src": "meadows:6x44.txt"
+ },
+ "6x45": {
+  "board_best": 0.4513243,
+  "lower": 0.41931393,
+  "creator": "hlc",
+  "sota": 0.45034980850219497,
+  "sota_src": "science:6x45_lpcl.txt",
+  "meadows": 0.45120864596882765,
+  "meadows_src": "meadows:6x45.txt"
+ },
+ "6x46": {
+  "board_best": 0.45560317,
+  "lower": 0.42257713,
+  "creator": "jrr",
+  "sota": 0.45540758561854977,
+  "sota_src": "science:6x46_lpcl.txt",
+  "meadows": 0.455410437265653,
+  "meadows_src": "meadows:6x46.txt"
+ },
+ "6x47": {
+  "board_best": 0.45924802,
+  "lower": 0.42565792,
+  "creator": "jrr",
+  "sota": 0.45853134706547355,
+  "sota_src": "pr/24:SubmittedPackings/6x47_kfr.txt",
+  "meadows": 0.4590478477175001,
+  "meadows_src": "meadows:6x47.txt"
+ },
+ "6x48": {
+  "board_best": 0.46253866,
+  "lower": 0.42857143,
+  "creator": "jrr",
+  "sota": 0.4620495264023791,
+  "sota_src": "science:6x48_lpcl.txt",
+  "meadows": 0.4624655546965225,
+  "meadows_src": "meadows:6x48.txt"
+ },
+ "6x49": {
+  "board_best": 0.46590261,
+  "lower": 0.43133109,
+  "creator": "jrr",
+  "sota": 0.46566441355826055,
+  "sota_src": "pr/24:SubmittedPackings/6x49_kfr.txt",
+  "meadows": 0.4658862138544536,
+  "meadows_src": "meadows:6x49.txt"
+ },
+ "7x9": {
+  "board_best": 0.19601846,
+  "lower": 0.19428362,
+  "creator": "JJ",
+  "sota": 0.19601845682791585,
+  "sota_src": "board:CurrentBestPackings/7x9_JJ.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x10": {
+  "board_best": 0.22157245,
+  "lower": 0.2195122,
+  "creator": "hlc",
+  "sota": 0.22157244832779516,
+  "sota_src": "board:CurrentBestPackings/7x10_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x11": {
+  "board_best": 0.23931889,
+  "lower": 0.23904572,
+  "creator": "hlc",
+  "sota": 0.23931888989354277,
+  "sota_src": "board:CurrentBestPackings/7x11_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x12": {
+  "board_best": 0.25510428,
+  "lower": 0.2548236,
+  "creator": "hlc",
+  "sota": 0.2551042823089671,
+  "sota_src": "board:CurrentBestPackings/7x12_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x13": {
+  "board_best": 0.2672722,
+  "lower": 0.26726124,
+  "creator": "hlc",
+  "sota": 0.267272199657142,
+  "sota_src": "board:CurrentBestPackings/7x13_hlc.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x14": {
+  "board_best": 0.2773501,
+  "lower": 0.2773501,
+  "creator": "etf",
+  "sota": 0.2773500981126162,
+  "sota_src": "board:CurrentBestPackings/7x14_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x15": {
+  "board_best": 0.28571429,
+  "lower": 0.28571429,
+  "creator": "etf",
+  "sota": 0.2857142857142871,
+  "sota_src": "board:CurrentBestPackings/7x15_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x16": {
+  "board_best": 0.29278206,
+  "lower": 0.29277002,
+  "creator": "jrr",
+  "sota": 0.2927726127172443,
+  "sota_src": "pr/18:SubmittedPackings/7x16_owhs.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x17": {
+  "board_best": 0.29883989,
+  "lower": 0.29880715,
+  "creator": "jrr",
+  "sota": 0.2988283371374966,
+  "sota_src": "pr/24:SubmittedPackings/7x17_kfr.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x18": {
+  "board_best": 0.30417036,
+  "lower": 0.3040345,
+  "creator": "hlc",
+  "sota": 0.30409270837261704,
+  "sota_src": "pr/24:SubmittedPackings/7x18_kfr.txt",
+  "meadows": 0.3041427398292021,
+  "meadows_src": "meadows:7x18.txt"
+ },
+ "7x19": {
+  "board_best": 0.30884718,
+  "lower": 0.3086067,
+  "creator": "hlc",
+  "sota": 0.3087513301391313,
+  "sota_src": "pr/24:SubmittedPackings/7x19_kfr.txt",
+  "meadows": 0.3088364002013681,
+  "meadows_src": "meadows:7x19.txt"
+ },
+ "7x20": {
+  "board_best": 0.31334596,
+  "lower": 0.31264095,
+  "creator": "hlc",
+  "sota": 0.3130761407816107,
+  "sota_src": "pr/20:SubmittedPackings/7x20_bmea.txt",
+  "meadows": 0.3130761407816107,
+  "meadows_src": "meadows:7x20.txt"
+ },
+ "7x21": {
+  "board_best": 0.31729487,
+  "lower": 0.31622777,
+  "creator": "hlc",
+  "sota": 0.3172004862419989,
+  "sota_src": "pr/24:SubmittedPackings/7x21_kfr.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x22": {
+  "board_best": 0.32172806,
+  "lower": 0.31943828,
+  "creator": "hlc",
+  "sota": 0.32124708673035113,
+  "sota_src": "pr/24:SubmittedPackings/7x22_kfr.txt",
+  "meadows": 0.32167121771299984,
+  "meadows_src": "meadows:7x22.txt"
+ },
+ "7x23": {
+  "board_best": 0.32539307,
+  "lower": 0.32232919,
+  "creator": "hlc",
+  "sota": 0.3252839058845787,
+  "sota_src": "pr/24:SubmittedPackings/7x23_kfr.txt",
+  "meadows": 0.32534170374564647,
+  "meadows_src": "meadows:7x23.txt"
+ },
+ "7x24": {
+  "board_best": 0.32959971,
+  "lower": 0.32494624,
+  "creator": "hlc",
+  "sota": 0.32889059362112955,
+  "sota_src": "pr/25:SubmittedPackings/7x24_kfr.txt",
+  "meadows": 0.3293574687386767,
+  "meadows_src": "meadows:7x24.txt"
+ },
+ "7x25": {
+  "board_best": 0.33247138,
+  "lower": 0.32732684,
+  "creator": "hlc",
+  "sota": 0.3317489636427115,
+  "sota_src": "pr/24:SubmittedPackings/7x25_kfr.txt",
+  "meadows": 0.33206832825399357,
+  "meadows_src": "meadows:7x25.txt"
+ },
+ "7x26": {
+  "board_best": 0.33315439,
+  "lower": 0.32950179,
+  "creator": "hlc",
+  "sota": 0.33307180700961314,
+  "sota_src": "science:7x26_lpcl.txt",
+  "meadows": 0.3330718743753159,
+  "meadows_src": "meadows:7x26.txt"
+ },
+ "7x27": {
+  "board_best": 0.33331171,
+  "lower": 0.33149677,
+  "creator": "jrr",
+  "sota": 0.3333117118539388,
+  "sota_src": "board:CurrentBestPackings/7x27_jrr.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x28": {
+  "board_best": 0.33333333,
+  "lower": 0.33333333,
+  "creator": "etf",
+  "sota": 0.3333333333333334,
+  "sota_src": "board:CurrentBestPackings/7x28_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x29": {
+  "board_best": 0.34064551,
+  "lower": 0.3350297,
+  "creator": "oai",
+  "sota": 0.34054289311848035,
+  "sota_src": "pr/18:SubmittedPackings/7x29_owhs.txt",
+  "meadows": 0.34054289343810895,
+  "meadows_src": "meadows:7x29.txt"
+ },
+ "7x30": {
+  "board_best": 0.34639121,
+  "lower": 0.33660139,
+  "creator": "hlc",
+  "sota": 0.34452506789529114,
+  "sota_src": "pr/23:SubmittedPackings/7x30_agf.txt",
+  "meadows": 0.3452270454186595,
+  "meadows_src": "meadows:7x30.txt"
+ },
+ "7x31": {
+  "board_best": 0.3494156,
+  "lower": 0.3380617,
+  "creator": "jrr",
+  "sota": 0.34850896885158206,
+  "sota_src": "science:7x31_lpcl.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x32": {
+  "board_best": 0.35229897,
+  "lower": 0.33942212,
+  "creator": "jrr",
+  "sota": 0.35151861118592737,
+  "sota_src": "pr/24:SubmittedPackings/7x32_kfr.txt",
+  "meadows": 0.3522003805583704,
+  "meadows_src": "meadows:7x32.txt"
+ },
+ "7x33": {
+  "board_best": 0.35355339,
+  "lower": 0.34069257,
+  "creator": "AUTO",
+  "sota": 0.35355339059327473,
+  "sota_src": "board:CurrentBestPackings/7x33_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x34": {
+  "board_best": 0.35355339,
+  "lower": 0.34188173,
+  "creator": "AUTO",
+  "sota": 0.35355339059327473,
+  "sota_src": "board:CurrentBestPackings/7x34_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x35": {
+  "board_best": 0.35355339,
+  "lower": 0.34299717,
+  "creator": "AUTO",
+  "sota": 0.353553390593275,
+  "sota_src": "board:CurrentBestPackings/7x35_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x36": {
+  "board_best": 0.35355339,
+  "lower": 0.34404556,
+  "creator": "AUTO",
+  "sota": 0.353553390593275,
+  "sota_src": "board:CurrentBestPackings/7x36_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x37": {
+  "board_best": 0.35355339,
+  "lower": 0.34503278,
+  "creator": "AUTO",
+  "sota": 0.353553390593275,
+  "sota_src": "board:CurrentBestPackings/7x37_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x38": {
+  "board_best": 0.35355339,
+  "lower": 0.34596404,
+  "creator": "AUTO",
+  "sota": 0.353553390593275,
+  "sota_src": "board:CurrentBestPackings/7x38_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x39": {
+  "board_best": 0.35355339,
+  "lower": 0.34684399,
+  "creator": "AUTO",
+  "sota": 0.353553390593275,
+  "sota_src": "board:CurrentBestPackings/7x39_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x40": {
+  "board_best": 0.35355339,
+  "lower": 0.34767675,
+  "creator": "AUTO",
+  "sota": 0.3535533905932751,
+  "sota_src": "board:CurrentBestPackings/7x40_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x41": {
+  "board_best": 0.35355339,
+  "lower": 0.34846603,
+  "creator": "AUTO",
+  "sota": 0.3535533905932751,
+  "sota_src": "board:CurrentBestPackings/7x41_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x42": {
+  "board_best": 0.35355339,
+  "lower": 0.34921515,
+  "creator": "AUTO",
+  "sota": 0.3535533905932751,
+  "sota_src": "board:CurrentBestPackings/7x42_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x43": {
+  "board_best": 0.35355339,
+  "lower": 0.34992711,
+  "creator": "AUTO",
+  "sota": 0.3535533905932751,
+  "sota_src": "board:CurrentBestPackings/7x43_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x44": {
+  "board_best": 0.35355339,
+  "lower": 0.3506046,
+  "creator": "AUTO",
+  "sota": 0.3535533905932751,
+  "sota_src": "board:CurrentBestPackings/7x44_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x45": {
+  "board_best": 0.35355339,
+  "lower": 0.35125009,
+  "creator": "AUTO",
+  "sota": 0.3535533905932751,
+  "sota_src": "board:CurrentBestPackings/7x45_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x46": {
+  "board_best": 0.35355339,
+  "lower": 0.35186578,
+  "creator": "AUTO",
+  "sota": 0.3535533905932751,
+  "sota_src": "board:CurrentBestPackings/7x46_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x47": {
+  "board_best": 0.35355339,
+  "lower": 0.35245369,
+  "creator": "AUTO",
+  "sota": 0.3535533905932751,
+  "sota_src": "board:CurrentBestPackings/7x47_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x48": {
+  "board_best": 0.35355339,
+  "lower": 0.35301567,
+  "creator": "AUTO",
+  "sota": 0.3535533905932751,
+  "sota_src": "board:CurrentBestPackings/7x48_AUTO.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "7x49": {
+  "board_best": 0.35355339,
+  "lower": 0.35355339,
+  "creator": "etf",
+  "sota": 0.3535533905932751,
+  "sota_src": "board:CurrentBestPackings/7x49_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "8x15": {
+  "board_best": 0.25,
+  "lower": 0.25,
+  "creator": "etf",
+  "sota": 0.25000000000000083,
+  "sota_src": "board:CurrentBestPackings/8x15_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "8x16": {
+  "board_best": 0.25819889,
+  "lower": 0.25819889,
+  "creator": "etf",
+  "sota": 0.25819889059825224,
+  "sota_src": "board:CurrentBestPackings/8x16_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "8x57": {
+  "board_best": 0.33071891,
+  "lower": 0.33071891,
+  "creator": "etf",
+  "sota": 0.33071891388307495,
+  "sota_src": "board:CurrentBestPackings/8x57_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "8x64": {
+  "board_best": 0.33333333,
+  "lower": 0.33333333,
+  "creator": "etf",
+  "sota": 0.3333333333333348,
+  "sota_src": "board:CurrentBestPackings/8x64_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "9x13": {
+  "board_best": 0.19245009,
+  "lower": 0.19245009,
+  "creator": "etf",
+  "sota": 0.19245008972987623,
+  "sota_src": "board:CurrentBestPackings/9x13_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "9x19": {
+  "board_best": 0.248452,
+  "lower": 0.248452,
+  "creator": "etf",
+  "sota": 0.24845199749997773,
+  "sota_src": "board:CurrentBestPackings/9x19_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "9x37": {
+  "board_best": 0.29397237,
+  "lower": 0.29397237,
+  "creator": "etf",
+  "sota": 0.2939723678960668,
+  "sota_src": "board:CurrentBestPackings/9x37_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "9x73": {
+  "board_best": 0.31426968,
+  "lower": 0.31426968,
+  "creator": "etf",
+  "sota": 0.31426968052735577,
+  "sota_src": "board:CurrentBestPackings/9x73_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "9x81": {
+  "board_best": 0.31622777,
+  "lower": 0.31622777,
+  "creator": "etf",
+  "sota": 0.3162277660168395,
+  "sota_src": "board:CurrentBestPackings/9x81_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "10x12": {
+  "board_best": 0.13896315,
+  "lower": 0.13896315,
+  "creator": "B-C",
+  "sota": 0.1389631497990994,
+  "sota_src": "board:CurrentBestPackings/10x12_B-C.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "10x16": {
+  "board_best": 0.2,
+  "lower": 0.2,
+  "creator": "etf",
+  "sota": 0.20000000072469737,
+  "sota_src": "board:CurrentBestPackings/10x16_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "10x19": {
+  "board_best": 0.2236068,
+  "lower": 0.2236068,
+  "creator": "etf",
+  "sota": 0.22360679774998013,
+  "sota_src": "board:CurrentBestPackings/10x19_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "10x25": {
+  "board_best": 0.25,
+  "lower": 0.25,
+  "creator": "etf",
+  "sota": 0.25000000000000044,
+  "sota_src": "board:CurrentBestPackings/10x25_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "10x91": {
+  "board_best": 0.3,
+  "lower": 0.3,
+  "creator": "etf",
+  "sota": 0.30000000000000127,
+  "sota_src": "board:CurrentBestPackings/10x91_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "10x100": {
+  "board_best": 0.30151134,
+  "lower": 0.30151134,
+  "creator": "etf",
+  "sota": 0.30151134457776513,
+  "sota_src": "board:CurrentBestPackings/10x100_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "11x23": {
+  "board_best": 0.22268089,
+  "lower": 0.22268089,
+  "creator": "etf",
+  "sota": 0.22268088570756278,
+  "sota_src": "board:CurrentBestPackings/11x23_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "11x121": {
+  "board_best": 0.28867513,
+  "lower": 0.28867513,
+  "creator": "etf",
+  "sota": 0.2886751345948131,
+  "sota_src": "pr/4:SubmittedPackings/11x121_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "12x16": {
+  "board_best": 0.1490712,
+  "lower": 0.1490712,
+  "creator": "etf",
+  "sota": 0.14907119849998682,
+  "sota_src": "board:CurrentBestPackings/12x16_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "12x23": {
+  "board_best": 0.20412415,
+  "lower": 0.20412415,
+  "creator": "etf",
+  "sota": 0.20412414523193262,
+  "sota_src": "board:CurrentBestPackings/12x23_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "12x45": {
+  "board_best": 0.25,
+  "lower": 0.25,
+  "creator": "etf",
+  "sota": 0.25000000000000044,
+  "sota_src": "board:CurrentBestPackings/12x45_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "12x144": {
+  "board_best": 0.2773501,
+  "lower": 0.2773501,
+  "creator": "etf",
+  "sota": 0.2773500981126148,
+  "sota_src": "pr/4:SubmittedPackings/12x144_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "13x169": {
+  "board_best": 0.26726124,
+  "lower": 0.26726124,
+  "creator": "etf",
+  "sota": 0.2672612419124247,
+  "sota_src": "pr/4:SubmittedPackings/13x169_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "14x16": {
+  "board_best": 0.10072316,
+  "lower": 0.10072316,
+  "creator": "B-C",
+  "sota": 0.10072316063886101,
+  "sota_src": "board:CurrentBestPackings/14x16_B-C.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "14x196": {
+  "board_best": 0.25819889,
+  "lower": 0.25819889,
+  "creator": "etf",
+  "sota": 0.2581988897471614,
+  "sota_src": "pr/4:SubmittedPackings/14x196_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "15x18": {
+  "board_best": 0.11111111,
+  "lower": 0.11111111,
+  "creator": "B-C",
+  "sota": 0.11111111194189144,
+  "sota_src": "board:CurrentBestPackings/15x18_B-C.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "15x225": {
+  "board_best": 0.25,
+  "lower": 0.25,
+  "creator": "etf",
+  "sota": 0.2500000000000002,
+  "sota_src": "pr/4:SubmittedPackings/15x225_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "16x21": {
+  "board_best": 0.125,
+  "lower": 0.125,
+  "creator": "etf",
+  "sota": 0.12500000000000086,
+  "sota_src": "board:CurrentBestPackings/16x21_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "16x80": {
+  "board_best": 0.23462896,
+  "lower": 0.22501758,
+  "creator": "jrr",
+  "sota": 0.23462567748585428,
+  "sota_src": "pr/21:SubmittedPackings/16x80_kfkr.txt",
+  "meadows": 0.23462575406684688,
+  "meadows_src": "meadows:16x80.txt"
+ },
+ "16x256": {
+  "board_best": 0.24253563,
+  "lower": 0.24253563,
+  "creator": "etf",
+  "sota": 0.2425356250363332,
+  "sota_src": "pr/4:SubmittedPackings/16x256_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "18x20": {
+  "board_best": 0.07898736,
+  "lower": 0.07898736,
+  "creator": "B-C",
+  "sota": 0.07898735736780292,
+  "sota_src": "board:CurrentBestPackings/18x20_B-C.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "18x324": {
+  "board_best": 0.22941573,
+  "lower": 0.22941573,
+  "creator": "etf",
+  "sota": 0.229415733870562,
+  "sota_src": "pr/4:SubmittedPackings/18x324_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ },
+ "19x361": {
+  "board_best": 0.2236068,
+  "lower": 0.2236068,
+  "creator": "etf",
+  "sota": 0.2236067977499792,
+  "sota_src": "pr/4:SubmittedPackings/19x361_etf.txt",
+  "meadows": null,
+  "meadows_src": null
+ }
+}

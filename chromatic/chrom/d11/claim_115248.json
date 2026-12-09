@@ -1,0 +1,2 @@
+{ "colours": 115248, "n": 11, "lattice": "chrom/d11/lattice_115248.json", "base_lattice": "chrom/lattice_28812.json",
+  "base_covrad": "chrom/covrad/outL10_28812/L10_28812.covrad.json", "dcert": "chrom/d11/dcert_115248.json" }

@@ -1,0 +1,22 @@
+claim: /home/user/idea-loop/prestige-geo/chrom/d11/claim_115248.json
+root : /home/user/idea-loop/prestige-geo
+[PASS] S0 claim fields: n=11 colours=115248 files exist=True
+[PASS] S1a G11 symmetric: 
+[PASS] S1b G11 positive definite (exact LDL pivots): min pivot 3/8 (~0.375)
+[PASS] S1c leading block of G11 == base Gram: base symmetric=True
+[PASS] S1d t2 = Schur complement > 0: t2 = 19/40 (~0.475); equals last LDL pivot: True; c = G10^-1 g = [-1/60, -3/32, -11/160, -39/160, 9/160, -1/240, 131/480, -5/96, 23/60, 187/480]
+[PASS] S1e sub integer, |det sub| == colours: det sub = 115248, colours = 115248
+   info: sub = (base sub padded with 0) + (0,...,0,4): True
+[PASS] S2 base covrad gram == base Gram, n == 10: R2_upper = 24660631/15595200 (~1.581296232)
+   DELEGATED: validity/completeness of the 10-dim covrad certificate (vertices_file='bfs/vertices.txt') is NOT checked here; it is checked separately by chrom/verify2/verify_direct.py + chrom/verify2/complete_check2.py. R2_upper used: 24660631/15595200
+[PASS] S3a U11 = 4 R2_upper + t2 <= U: U11 = 26512561/3898800 (~6.800184929), U = 69/10 (~6.9), U - U11 = 389159/3898800 (~0.0998150713)
+[PASS] S3b Lw > U: Lw = 139/20 (~6.95), Lw - U = 1/20 (~0.05), Lw/U = 1.007246377
+[PASS] S3c cutoff >= (sqrt Lw + sqrt U)^2: cutoff = 28 (~28), (sqrt Lw+sqrt U)^2 ~ 27.69990975
+[PASS] S4 dcert n/gram/sub/index == lattice file / claim: gram=True sub=True n=True index=True
+[PASS] S5 every certificate valid and v in G11: 253 certificates, 0 invalid, 253 distinct +-v
+   min certified D^2 lower bound (2s)^2/(w.w) over valid certs: 7  (Lw = 6.95)
+[PASS] S6 completeness: every nonzero v in G11 with v.v < cutoff has a certificate (up to sign): reduction: python-flint LLL; 2815 search nodes; 506 vectors = 253 +-pairs; missing 0; certs for vectors outside the list 0 (harmless); duplicate certs 0
+   shortest nonzero vector of G11 found: v.v = 436970447/34560000 (~12.6438208)
+   margins: Lw - U = 0.05, Lw/U = 1.007246377, U - U11 = 0.0998151
+======================================================================
+OVERALL: PASS (given the delegated 10-dim covering-radius certificate check)

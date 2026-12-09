@@ -1,0 +1,83 @@
+# Improved bounds on three math problems, found by AI search and checked by machine
+
+Author: AUTHOR TBD. Contact: EMAIL TBD. Status: staging copy, not yet published. Plain-English summary: [SUMMARY.md](SUMMARY.md).
+
+Three problems, each with a stored certificate that a short program (or the Lean kernel) checks:
+1. **Van der Waerden numbers W(r,3)**: longest run 1..n that can be coloured with r colours with no three equally spaced numbers of one colour. Larger n is better.
+2. **Chromatic number of R^10**: colours needed so that no two points at distance 1 share a colour. Smaller is better. Computer-assisted proof.
+3. **Game of Sloanes**: n unit vectors in complex 6-space with the smallest possible largest overlap (coherence). Smaller is better.
+
+## Results
+
+| Problem | Previous best (source) | Ours | % change | How verified |
+|---|---|---|---|---|
+| W(11,3) > n | 1193 (Mouhib, GitHub reading of 5 Dec 2026; arXiv 2611.22205) | **1217** | +2.0% | 3 exact checkers; Lean kernel |
+| W(14,3) > n | 2461 (Roldan-Pensado, Raggi, Garibay; mraggi/sidon-ramsey-verification @ 6f26072) | **2717** | +10.4% | 3 exact checkers; Lean kernel |
+| W(15,3) > n | 2776 (same) | **4091** | +47.4% | 3 exact checkers; Lean kernel |
+| W(16,3) > n | 3237 (same) | **4113** | +27.1% | 3 exact checkers; Lean kernel |
+| W(17,3) > n | 3620 (Mouhib; the 2611.41715 paper has 3602) | **4222** | +16.6% | 3 exact checkers; Lean kernel |
+| W(23,3) > n | none published; 8328 follows from the 2776 record by the product rule | 12273 (product of our 15-colouring) | +47.4% vs 8328 | 3 exact checkers (no Lean file) |
+| W(24,3) > n | none published; 9711 follows from the 3237 record by the product rule | 12339 (product of our 16-colouring) | +27.1% vs 9711 | 3 exact checkers (no Lean file) |
+| chi(R^10) <= | 31213 (Pullagurla / Decomposition.ai, Zenodo 10.5281/zenodo.24524903, 2026-11-25, unrefereed); 45619 before that (Ivanov-Glushkova, arXiv 2609.20436) | **21609** | -30.8% vs 31213 (-52.6% vs 45619) | exact rational certificates; independent verifier; 12.2M-vertex list checked by adjacency closure (the list itself is not in this repo, see chromatic/) |
+| chi(R^10) <= | same | **28812** | -7.7% vs 31213 (-36.8% vs 45619) | exact rational certificates; independent verifier; lrs enumeration; adversarial review (reviews/review) |
+| Sloanes 6x48 coherence | 0.462049526402 (loopstudioapp/science results/004; board 0.462538661) | **0.440958551844 = sqrt(7)/6** | -4.56% | exact arithmetic in Z[zeta_42]; exact rational checker |
+| Sloanes 6x47 | 0.458531347065 (PR 24 of the official repository) | 0.440958551844 | -3.83% | same packing with vectors deleted; exact checker |
+| Sloanes 6x46 | 0.455407585619 (loopstudioapp/science) | 0.440958551844 | -3.17% | same |
+| Sloanes 6x45 | 0.450349808502 (loopstudioapp/science) | 0.440958551844 | -2.09% | same |
+| Sloanes 6x44 | 0.445897110673 (PR 17) | 0.440958551844 | -1.11% | same |
+| Sloanes 6x49 | 0.465664413558 (PR 24) | 0.462836072782 | -0.61% | exact checker |
+| Sloanes 6x41 | 0.429285690511 (PR 29) | 0.428957372233 | -0.08% | exact checker |
+
+Nine more Game of Sloanes cells (3x24, 3x34, 3x48, 6x19, 6x24, 6x39, 7x19, 7x21, 7x29) are in `sloanes/records/gos/`, with margins in `sloanes/gos/independent_check.md`.
+
+Notes on the table. Percent = (ours - previous) / previous. "Previous best" is the best value the authors of this repo could find on GitHub or Zenodo on 5-8 December 2026; arXiv was not reachable from the machines that ran the searches, and a newer value may exist. For r = 14 to 16 the convention of each cited value has not been confirmed. Nothing here has been submitted to any list, board or journal.
+
+Caveats stated by the underlying reports:
+- chi(R^10) <= 21609: the completeness check of the 12,210,822-vertex list compares vertices by 128-bit fingerprints and uses the same polyhedral library (PPL) as the enumeration. The second review (`reviews/review2/`) is unfinished: its REPORT.md is a mid-run status and CODECHECK.md still contains the text `FULL_RUN_PLACEHOLDER`. Treat 21609 as computer-assisted and not yet adversarially reviewed to the end. 28812 has a finished review (`reviews/review/REVIEW.md`, verdict HOLDS).
+- chi(R^10): the lattices proved are rational roundings of the offsets that Ivanov and Glushkova give as floating-point candidates; the construction idea is theirs.
+- Sloanes 6x48: the Gauss-sum construction belongs to a known family of codebooks; what is new is that this member beats every value found on the public board for this cell. A literature search for an earlier 48-vector packing with coherence sqrt(7)/6 was not completed.
+
+## How to verify
+
+Everything light, in one command (about 30 s, needs `python3` with numpy, mpmath, sympy; optional python-flint and Lean): `./verify_all.sh`. Output from the staging run: `VERIFY_LOG.txt`.
+
+One line per result (run from the repository root):
+
+| Result | Command |
+|---|---|
+| W(11,3) > 1217 | `python3 -I vdw/verify/vdw_verify.py vdw/records/W_11_3_n1217.txt` |
+| W(14,3) > 2717 | `python3 -I vdw/verify/vdw_verify.py vdw/records/W_14_3_n2717.txt` |
+| W(15,3) > 4091 | `python3 -I vdw/verify/vdw_verify.py vdw/records/W_15_3_n4091.txt` |
+| W(16,3) > 4113 | `python3 -I vdw/verify/vdw_verify.py vdw/records/W_16_3_n4113.txt` |
+| W(17,3) > 4222 | `python3 -I vdw/verify/vdw_verify.py vdw/records/W_17_3_n4222.txt` |
+| W(23,3) > 12273, W(24,3) > 12339 | `python3 -I vdw/verify/vdw_verify.py vdw/products/W_23_3_n12273_prod15.txt` and `.../W_24_3_n12339_prod16.txt` |
+| Each vdW file, second and third checker | `python3 -I vdw/verify/vdw_verify_indep.py FILE` and `python3 -I vdw/verify/vdw_check.py FILE` |
+| All five main vdW files in Lean | `cd lean && lake build` (Lean 4.24.0, core only, about 80 s; not run in the staging copy, no toolchain installed) |
+| chi(R^10) <= 28812 | `mkdir -p /tmp/c/prestige-geo && cp -R chromatic/chrom /tmp/c/prestige-geo/chrom && sed "s\|/home/user/idea-loop/prestige-geo/chrom\|/tmp/c/prestige-geo/chrom\|" chromatic/chrom/verify2/verify_all.py > /tmp/c/va.py && python3 -I /tmp/c/va.py` (prints `allok True`; check E, the PPL comparison, was never run; the script rewrites verify2/REPORT.md, hence the copy) |
+| chi(R^10) <= 21609, separation part | `cp reviews/review2/codecheck/sep_check.py /tmp/c/ && (cd /tmp/c && python3 -I sep_check.py)` (run after the 28812 command above, which creates /tmp/c/prestige-geo/chrom; needs python-flint) |
+| chi(R^10) <= 21609, full vertex list (heavy) | see `chromatic/README.md` (47 min on 4 cores, 1 GB file); not part of `verify_all.sh` |
+| Sloanes 6x48 = sqrt(7)/6, exact | `python3 -I sloanes/gos/indep/gauss48.py sloanes/records/gos/6x48_gauss_exact.txt` |
+| Sloanes, all 18 files, exact rational test | `python3 -I sloanes/gos/indep/exactcheck.py sloanes/records/gos sloanes/gos/sotafiles /tmp/ec.json` |
+| Sloanes 6x48, mpmath scorer | `python3 -I -W ignore sloanes/gos/score.py 6 48 sloanes/records/gos/6x48_0.440958551845.txt` |
+
+## Folder map
+
+| Folder | Contents |
+|---|---|
+| `vdw/` | colourings (`records/`, `products/`), previous-best witnesses (`previous/`), three checkers (`verify/`), construction scripts (`code/`), `REPORT_focus.md` |
+| `lean/` | Lean 4 proofs of the five main colourings |
+| `chromatic/` | chi(R^10) lattices, polytope data, dual certificates, verifiers, specification (`chrom/SPEC.md`) |
+| `sloanes/` | Game of Sloanes packings, scorers, exact checkers, previous-best files |
+| `reviews/` | two independent review reports with their code and logs |
+| `SUMMARY.md` | plain-English summary of the whole work (paper draft summary, from branch cloud-paper) |
+| `verify_all.sh`, `VERIFY_LOG.txt` | every light check, and its recorded output |
+
+Each folder has a README with the source branch and commit. Files were copied unchanged from the private working repository, with these exceptions: Python bytecode caches (`__pycache__`) are left out, and one personal name was removed from `vdw/REPORT_focus.md` (the only edited file). Paths written inside copied reports follow the working repository's layout (`prestige-geo/chrom/`, `prestige-combo/records/`), which maps to `chromatic/chrom/` and `vdw/records/` here.
+
+## AI use
+
+The search, the code, the certificates and the proofs in this repository were produced by AI agents (Anthropic Claude models) running as autonomous coding agents, directed by the author. The author set the goals, chose which targets to pursue and set the rules. Every claim is backed by a machine-checkable certificate: a colouring file, a lattice with exact rational certificates, or a packing file, each checked by programs written separately from the search code, and for the vdW colourings also by the Lean kernel. The rules the agents worked under: a script, not an agent, decides validity; a result counts only after two independently written exact checkers accept it; the strongest claims go to a separate agent told to break them. Failed attempts are logged in the reports. The human author remains responsible for the claims.
+
+## License
+
+Code: MIT (`LICENSE`). Data and certificates: CC-BY-4.0 (`LICENSE-data`).

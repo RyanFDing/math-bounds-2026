@@ -1,0 +1,7 @@
+worker 0: |S| = 1031456, mine 3000
+worker 0: 0/3000 vertices, 9 rays, missing 0, 0s
+{'worker': 0, 'nworkers': 1, 'vertices_checked': 3000, 'rays': 27210, 'neighbours_missing': 0, 'examples': [], 'seconds': 8.600000000000001}
+
+real	0m18.826s
+user	0m7.544s
+sys	0m0.315s

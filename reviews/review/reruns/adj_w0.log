@@ -1,0 +1,28 @@
+worker 0: |S| = 1031456, mine 515728
+worker 0: 0/515728 vertices, 9 rays, missing 0, 0s
+worker 0: 20000/515728 vertices, 186721 rays, missing 0, 31s
+worker 0: 40000/515728 vertices, 381067 rays, missing 0, 60s
+worker 0: 60000/515728 vertices, 593215 rays, missing 0, 89s
+worker 0: 80000/515728 vertices, 808363 rays, missing 0, 117s
+worker 0: 100000/515728 vertices, 1018630 rays, missing 0, 143s
+worker 0: 120000/515728 vertices, 1223035 rays, missing 0, 173s
+worker 0: 140000/515728 vertices, 1427828 rays, missing 0, 205s
+worker 0: 160000/515728 vertices, 1634633 rays, missing 0, 235s
+worker 0: 180000/515728 vertices, 1831863 rays, missing 0, 268s
+worker 0: 200000/515728 vertices, 2036582 rays, missing 0, 338s
+worker 0: 220000/515728 vertices, 2236238 rays, missing 0, 413s
+worker 0: 240000/515728 vertices, 2434183 rays, missing 0, 478s
+worker 0: 260000/515728 vertices, 2626586 rays, missing 0, 542s
+worker 0: 280000/515728 vertices, 2821901 rays, missing 0, 605s
+worker 0: 300000/515728 vertices, 3016201 rays, missing 0, 666s
+worker 0: 320000/515728 vertices, 3215401 rays, missing 0, 729s
+worker 0: 340000/515728 vertices, 3419668 rays, missing 0, 791s
+worker 0: 360000/515728 vertices, 3616940 rays, missing 0, 859s
+worker 0: 380000/515728 vertices, 3828379 rays, missing 0, 929s
+worker 0: 400000/515728 vertices, 4030431 rays, missing 0, 1005s
+worker 0: 420000/515728 vertices, 4233689 rays, missing 0, 1074s
+worker 0: 440000/515728 vertices, 4451648 rays, missing 0, 1142s
+worker 0: 460000/515728 vertices, 4662641 rays, missing 0, 1207s
+worker 0: 480000/515728 vertices, 4869954 rays, missing 0, 1269s
+worker 0: 500000/515728 vertices, 5062160 rays, missing 0, 1330s
+{'worker': 0, 'nworkers': 2, 'vertices_checked': 515728, 'rays': 5208378, 'neighbours_missing': 0, 'examples': [], 'seconds': 1376.7}

@@ -1,0 +1,13 @@
+{
+ "worker": 0,
+ "nworkers": 1,
+ "reps_checked": 2000,
+ "rays": 19456,
+ "nonsimple": 1176,
+ "missing": 0,
+ "examples": [],
+ "seconds": 8.9,
+ "pairs_ok": true,
+ "symH": true,
+ "drop_every": 0
+}

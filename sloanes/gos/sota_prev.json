@@ -1,0 +1,431 @@
+{
+ "6x40": {
+  "best": "0.424542295727257",
+  "source": "PR#14:SubmittedPackings/6x40_sol.txt",
+  "file": "/tmp/tmpuscze1zs/PR14_6x40_sol.txt",
+  "all": [
+   [
+    "0.424542295727257",
+    "PR#14:SubmittedPackings/6x40_sol.txt"
+   ],
+   [
+    "0.425112434831767",
+    "PR#10:CurrentBestPackings/6x40_oai.txt"
+   ],
+   [
+    "0.425112434831767",
+    "PR#11:CurrentBestPackings/6x40_oai.txt"
+   ],
+   [
+    "0.425112434831767",
+    "PR#12:CurrentBestPackings/6x40_oai.txt"
+   ],
+   [
+    "0.425112434831767",
+    "PR#13:CurrentBestPackings/6x40_oai.txt"
+   ],
+   [
+    "0.425112434831767",
+    "PR#14:CurrentBestPackings/6x40_oai.txt"
+   ],
+   [
+    "0.425112434831767",
+    "PR#15:CurrentBestPackings/6x40_oai.txt"
+   ],
+   [
+    "0.425112434831767",
+    "PR#16:CurrentBestPackings/6x40_oai.txt"
+   ]
+  ]
+ },
+ "6x41": {
+  "best": "0.429327051575775",
+  "source": "PR#14:SubmittedPackings/6x41_sol.txt",
+  "file": "/tmp/tmpuscze1zs/PR14_6x41_sol.txt",
+  "all": [
+   [
+    "0.429327051575775",
+    "PR#14:SubmittedPackings/6x41_sol.txt"
+   ],
+   [
+    "0.430549868986841",
+    "PR#10:CurrentBestPackings/6x41_oai.txt"
+   ],
+   [
+    "0.430549868986841",
+    "PR#11:CurrentBestPackings/6x41_oai.txt"
+   ],
+   [
+    "0.430549868986841",
+    "PR#12:CurrentBestPackings/6x41_oai.txt"
+   ],
+   [
+    "0.430549868986841",
+    "PR#13:CurrentBestPackings/6x41_oai.txt"
+   ],
+   [
+    "0.430549868986841",
+    "PR#14:CurrentBestPackings/6x41_oai.txt"
+   ],
+   [
+    "0.430549868986841",
+    "PR#15:CurrentBestPackings/6x41_oai.txt"
+   ],
+   [
+    "0.430549868986841",
+    "PR#16:CurrentBestPackings/6x41_oai.txt"
+   ]
+  ]
+ },
+ "6x42": {
+  "best": "0.431162905323076",
+  "source": "PR#20:SubmittedPackings/6x42_bmea.txt",
+  "file": "/tmp/tmpuscze1zs/PR20_6x42_bmea.txt",
+  "all": [
+   [
+    "0.431162905323076",
+    "PR#20:SubmittedPackings/6x42_bmea.txt"
+   ],
+   [
+    "0.433237785226028",
+    "PR#14:SubmittedPackings/6x42_sol.txt"
+   ],
+   [
+    "0.433688918464894",
+    "PR#10:CurrentBestPackings/6x42_oai.txt"
+   ],
+   [
+    "0.433688918464894",
+    "PR#11:CurrentBestPackings/6x42_oai.txt"
+   ],
+   [
+    "0.433688918464894",
+    "PR#12:CurrentBestPackings/6x42_oai.txt"
+   ],
+   [
+    "0.433688918464894",
+    "PR#13:CurrentBestPackings/6x42_oai.txt"
+   ],
+   [
+    "0.433688918464894",
+    "PR#14:CurrentBestPackings/6x42_oai.txt"
+   ],
+   [
+    "0.433688918464894",
+    "PR#15:CurrentBestPackings/6x42_oai.txt"
+   ]
+  ]
+ },
+ "6x43": {
+  "best": "0.44060413037129",
+  "source": "science:results/004-complex-line-packings/packings/6x43_lpcl.txt",
+  "file": "/tmp/geo-src/gos-live/science/results/004-complex-line-packings/packings/6x43_lpcl.txt",
+  "all": [
+   [
+    "0.44060413037129",
+    "science:results/004-complex-line-packings/packings/6x43_lpcl.txt"
+   ],
+   [
+    "0.44061585588389",
+    "PR#17:CurrentBestPackings/6x43_grai.txt"
+   ],
+   [
+    "0.440617545240282",
+    "PR#15:SubmittedPackings/6x43_djma.txt"
+   ],
+   [
+    "0.440875307614958",
+    "PR#20:SubmittedPackings/6x43_bmea.txt"
+   ],
+   [
+    "0.44189734101622",
+    "PR#14:SubmittedPackings/6x43_sol.txt"
+   ],
+   [
+    "0.441903258648474",
+    "PR#10:CurrentBestPackings/6x43_jrr.txt"
+   ],
+   [
+    "0.441903258648474",
+    "PR#11:CurrentBestPackings/6x43_jrr.txt"
+   ],
+   [
+    "0.441903258648474",
+    "PR#12:CurrentBestPackings/6x43_jrr.txt"
+   ]
+  ]
+ },
+ "6x44": {
+  "best": "0.445897110672901",
+  "source": "PR#17:CurrentBestPackings/6x44_grai.txt",
+  "file": "/tmp/tmpuscze1zs/PR17_6x44_grai.txt",
+  "all": [
+   [
+    "0.445897110672901",
+    "PR#17:CurrentBestPackings/6x44_grai.txt"
+   ],
+   [
+    "0.445899377229175",
+    "PR#15:SubmittedPackings/6x44_djma.txt"
+   ],
+   [
+    "0.446099758898419",
+    "PR#20:SubmittedPackings/6x44_bmea.txt"
+   ],
+   [
+    "0.446247636320231",
+    "PR#14:SubmittedPackings/6x44_sol.txt"
+   ],
+   [
+    "0.446430198680087",
+    "PR#10:CurrentBestPackings/6x44_oai.txt"
+   ],
+   [
+    "0.446430198680087",
+    "PR#11:CurrentBestPackings/6x44_oai.txt"
+   ],
+   [
+    "0.446430198680087",
+    "PR#12:CurrentBestPackings/6x44_oai.txt"
+   ],
+   [
+    "0.446430198680087",
+    "PR#13:CurrentBestPackings/6x44_oai.txt"
+   ]
+  ]
+ },
+ "6x45": {
+  "best": "0.450349808502195",
+  "source": "science:results/004-complex-line-packings/packings/6x45_lpcl.txt",
+  "file": "/tmp/geo-src/gos-live/science/results/004-complex-line-packings/packings/6x45_lpcl.txt",
+  "all": [
+   [
+    "0.450349808502195",
+    "science:results/004-complex-line-packings/packings/6x45_lpcl.txt"
+   ],
+   [
+    "0.451126609421111",
+    "PR#17:CurrentBestPackings/6x45_grai.txt"
+   ],
+   [
+    "0.451128407280193",
+    "PR#15:SubmittedPackings/6x45_djma.txt"
+   ],
+   [
+    "0.451157211487022",
+    "PR#14:SubmittedPackings/6x45_sol.txt"
+   ],
+   [
+    "0.451208645968828",
+    "PR#20:SubmittedPackings/6x45_bmea.txt"
+   ],
+   [
+    "0.451324295034729",
+    "PR#2:CurrentBestPackings/6x45_hlc.txt"
+   ],
+   [
+    "0.451324295034729",
+    "PR#2:SubmittedPackings/6x45_hlc.txt"
+   ],
+   [
+    "0.45132429503473",
+    "PR#10:CurrentBestPackings/6x45_hlc.txt"
+   ]
+  ]
+ },
+ "6x46": {
+  "best": "0.45540758561855",
+  "source": "science:results/004-complex-line-packings/packings/6x46_lpcl.txt",
+  "file": "/tmp/geo-src/gos-live/science/results/004-complex-line-packings/packings/6x46_lpcl.txt",
+  "all": [
+   [
+    "0.45540758561855",
+    "science:results/004-complex-line-packings/packings/6x46_lpcl.txt"
+   ],
+   [
+    "0.455410437265653",
+    "PR#20:SubmittedPackings/6x46_bmea.txt"
+   ],
+   [
+    "0.455603173231977",
+    "PR#10:CurrentBestPackings/6x46_jrr.txt"
+   ],
+   [
+    "0.455603173231977",
+    "PR#11:CurrentBestPackings/6x46_jrr.txt"
+   ],
+   [
+    "0.455603173231977",
+    "PR#12:CurrentBestPackings/6x46_jrr.txt"
+   ],
+   [
+    "0.455603173231977",
+    "PR#13:CurrentBestPackings/6x46_jrr.txt"
+   ],
+   [
+    "0.455603173231977",
+    "PR#14:CurrentBestPackings/6x46_jrr.txt"
+   ],
+   [
+    "0.455603173231977",
+    "PR#15:CurrentBestPackings/6x46_jrr.txt"
+   ]
+  ]
+ },
+ "6x47": {
+  "best": "0.459008212990366",
+  "source": "science:results/004-complex-line-packings/packings/6x47_lpcl.txt",
+  "file": "/tmp/geo-src/gos-live/science/results/004-complex-line-packings/packings/6x47_lpcl.txt",
+  "all": [
+   [
+    "0.459008212990366",
+    "science:results/004-complex-line-packings/packings/6x47_lpcl.txt"
+   ],
+   [
+    "0.4590478477175",
+    "PR#20:SubmittedPackings/6x47_bmea.txt"
+   ],
+   [
+    "0.459248021774565",
+    "PR#10:CurrentBestPackings/6x47_jrr.txt"
+   ],
+   [
+    "0.459248021774565",
+    "PR#11:CurrentBestPackings/6x47_jrr.txt"
+   ],
+   [
+    "0.459248021774565",
+    "PR#12:CurrentBestPackings/6x47_jrr.txt"
+   ],
+   [
+    "0.459248021774565",
+    "PR#13:CurrentBestPackings/6x47_jrr.txt"
+   ],
+   [
+    "0.459248021774565",
+    "PR#14:CurrentBestPackings/6x47_jrr.txt"
+   ],
+   [
+    "0.459248021774565",
+    "PR#15:CurrentBestPackings/6x47_jrr.txt"
+   ]
+  ]
+ },
+ "6x48": {
+  "best": "0.462049526402379",
+  "source": "science:results/004-complex-line-packings/packings/6x48_lpcl.txt",
+  "file": "/tmp/geo-src/gos-live/science/results/004-complex-line-packings/packings/6x48_lpcl.txt",
+  "all": [
+   [
+    "0.462049526402379",
+    "science:results/004-complex-line-packings/packings/6x48_lpcl.txt"
+   ],
+   [
+    "0.462465554696522",
+    "PR#20:SubmittedPackings/6x48_bmea.txt"
+   ],
+   [
+    "0.462538520370315",
+    "PR#18:SubmittedPackings/6x48_owhs.txt"
+   ],
+   [
+    "0.462538660882663",
+    "PR#10:CurrentBestPackings/6x48_jrr.txt"
+   ],
+   [
+    "0.462538660882663",
+    "PR#11:CurrentBestPackings/6x48_jrr.txt"
+   ],
+   [
+    "0.462538660882663",
+    "PR#12:CurrentBestPackings/6x48_jrr.txt"
+   ],
+   [
+    "0.462538660882663",
+    "PR#13:CurrentBestPackings/6x48_jrr.txt"
+   ],
+   [
+    "0.462538660882663",
+    "PR#14:CurrentBestPackings/6x48_jrr.txt"
+   ]
+  ]
+ },
+ "6x49": {
+  "best": "0.465679270309694",
+  "source": "science:results/004-complex-line-packings/packings/6x49_lpcl.txt",
+  "file": "/tmp/geo-src/gos-live/science/results/004-complex-line-packings/packings/6x49_lpcl.txt",
+  "all": [
+   [
+    "0.465679270309694",
+    "science:results/004-complex-line-packings/packings/6x49_lpcl.txt"
+   ],
+   [
+    "0.46574106832064",
+    "PR#21:SubmittedPackings/6x49_kfkr.txt"
+   ],
+   [
+    "0.465886213854454",
+    "PR#20:SubmittedPackings/6x49_bmea.txt"
+   ],
+   [
+    "0.465902606558104",
+    "PR#10:CurrentBestPackings/6x49_jrr.txt"
+   ],
+   [
+    "0.465902606558104",
+    "PR#11:CurrentBestPackings/6x49_jrr.txt"
+   ],
+   [
+    "0.465902606558104",
+    "PR#12:CurrentBestPackings/6x49_jrr.txt"
+   ],
+   [
+    "0.465902606558104",
+    "PR#13:CurrentBestPackings/6x49_jrr.txt"
+   ],
+   [
+    "0.465902606558104",
+    "PR#14:CurrentBestPackings/6x49_jrr.txt"
+   ]
+  ]
+ },
+ "5x47": {
+  "best": "0.528990641284364",
+  "source": "PR#14:SubmittedPackings/5x47_sol.txt",
+  "file": "/tmp/tmpuscze1zs/PR14_5x47_sol.txt",
+  "all": [
+   [
+    "0.528990641284364",
+    "PR#14:SubmittedPackings/5x47_sol.txt"
+   ],
+   [
+    "0.534569966962151",
+    "PR#17:CurrentBestPackings/5x47_grai.txt"
+   ],
+   [
+    "0.536606993011074",
+    "PR#10:CurrentBestPackings/5x47_oai.txt"
+   ],
+   [
+    "0.536606993011074",
+    "PR#11:CurrentBestPackings/5x47_oai.txt"
+   ],
+   [
+    "0.536606993011074",
+    "PR#12:CurrentBestPackings/5x47_oai.txt"
+   ],
+   [
+    "0.536606993011074",
+    "PR#13:CurrentBestPackings/5x47_oai.txt"
+   ],
+   [
+    "0.536606993011074",
+    "PR#14:CurrentBestPackings/5x47_oai.txt"
+   ],
+   [
+    "0.536606993011074",
+    "PR#15:CurrentBestPackings/5x47_oai.txt"
+   ]
+  ]
+ }
+}
