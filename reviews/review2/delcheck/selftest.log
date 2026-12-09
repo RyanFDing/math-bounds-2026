@@ -1,0 +1,7 @@
+cube3 (6, 6) expect 6
+cube4 (24, 22) expect 24
+cross4 (16, 8) expect 16*1=16
+octagon (28, 6) expect 28
+200 random polygons ok
+det ok
+enum_ball ok

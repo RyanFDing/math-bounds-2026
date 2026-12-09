@@ -1,0 +1,19 @@
+{
+ "extra_points_at_1.5r2_min_max": [
+  10,
+  30
+ ],
+ "perturbed_centre_detected_of_20": 20,
+ "dropped_vertex_volume_smaller": [
+  2,
+  2
+ ],
+ "smallest_orbit_contribution": 6,
+ "max_abs_coordinate_difference_within_a_cell": 4,
+ "hadamard_bound_normal_entry": 3814697265625,
+ "bound_on_B_entries_vs_int64": [
+  1525878906250000,
+  9223372036854775808
+ ],
+ "max_abs_short_vector_coordinate": 4
+}

@@ -1,0 +1,7 @@
+# 2026-12-08 22:5x PT. Canonical form: 'D c1..c10' (D>0, gcd 1), LC_ALL=C sort -u.
+# vor.s  = review2 Delaunay enumeration (delaunay/gen_vertices.py on big/del_L10/classes.pkl)
+# prod.s = producer BFS rerun under review2 (big/bfs/vertices.txt, bfs_vertices.py with W=2) via delaunay/canon.py
+12210822 lines each
+711ca235e65d67dea3bd505ae6fb1553235b3fce2d2e9cefe477737658a063a9  big/del_L10/vor.s
+711ca235e65d67dea3bd505ae6fb1553235b3fce2d2e9cefe477737658a063a9  big/del_L10/prod.s
+cmp: IDENTICAL_SETS

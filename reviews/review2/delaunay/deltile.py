@@ -11,11 +11,18 @@ Enumerates the Delaunay tiling of a lattice L (Gram G in lattice coordinates, la
 Every Delaunay cell has its centre at a vertex of Vor(0) after translating one of its points to 0, and conversely,
 so the Vor(0) vertices are exactly {c - s : s in D} over all cells D (mod translation) — no H (facet list) is used.
 Completeness certificates computed here:
-  (i)  closure: every facet of every cell found leads to a cell in the list (facet-adjacency graph of a tiling is connected);
-  (ii) volume identity: sum over cell classes mod L of n! vol(D) (lattice coordinates, exact integers) = n! = n! covol;
-       a missing class would make the sum fall short (each lattice simplex has normalised volume >= 1).
+  (i)  closure: the search terminates, i.e. every facet of every cell found leads (by this same flip code) to a cell in
+       the list; the facet-adjacency graph of a tiling is connected. Flip results are not stored, so (i) cannot be
+       rechecked from the output alone;
+  (ii) volume identity: sum over cell classes mod L of n! vol(D) (lattice coordinates, exact integers) = n! = n! covol.
+       Valid ONLY IF every listed cell is a genuine Delaunay cell (then the cells have disjoint interiors and a missing
+       class makes the sum fall short). Here the flip candidates are chosen with a float screen (margin 1e-7) and
+       emptiness is inductive, not rechecked; review2/delcheck/ rechecks emptiness and volumes of all cells exactly.
+Usage: deltile.py lattice.json OUT workers Nmax [symmetry.json]   (Nmax is required: squared radius of the short-vector list)
+Runs (review2): E8: `deltile.py .../covrad/out/E8.covrad.json ../big/del_E8 1 4.2`;
+  L9: `deltile.py .../covrad/outL9/lattice_L9.covrad.json ../big/del_L9 1 33/5`;
+  L10: `deltile.py ../../prestige-geo/chrom/lattice_21609.json ../big/del_L10 2 36/5 W_21609.json` (cwd review2/delaunay).
 Output: summary JSON (counts, exact max r^2, volume sum) and optionally the classes (pickle) for vertex-list comparison.
-Usage: deltile.py lattice.json OUT [workers] [Nmax]
 """
 import sys, json, time, pickle, random, itertools
 from fractions import Fraction as Fr

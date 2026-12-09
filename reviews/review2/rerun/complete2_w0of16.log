@@ -1,0 +1,9 @@
+pass1: 12210822 vertices hashed, 0 duplicate (reduced) entries, 21.8s
+progress idx=1599985 checked=100000 edges=1203441 missing=0 elapsed=83s
+progress idx=3199985 checked=200000 edges=2348594 missing=0 elapsed=173s
+progress idx=4799985 checked=300000 edges=3484239 missing=0 elapsed=288s
+progress idx=6399985 checked=400000 edges=4603314 missing=0 elapsed=378s
+progress idx=7999985 checked=500000 edges=5716098 missing=0 elapsed=465s
+progress idx=9599985 checked=600000 edges=6819142 missing=0 elapsed=556s
+progress idx=11199985 checked=700000 edges=7913814 missing=0 elapsed=643s
+{"covrad": "covrad/outL10_21609/L10_21609.covrad.json", "vertices_file": "/home/user/idea-loop/review2/big/bfs/vertices.txt", "start_line": 0, "worker": 0, "nworkers": 16, "n": 10, "nfacets": 1614, "list_size": 12210822, "duplicates_in_list": 0, "vertices_checked": 763177, "directed_edges_checked": 8595113, "endpoints_missing": 0, "infeasible_listed_points": 0, "non_vertex_or_nonpointed": 0, "unbounded_rays": 0, "fast_vertices": 763177, "slow_vertices": 0, "fast_edges": 8595113, "slow_edges": 0, "last_idx": 12210822, "hash": "2 x universal 64-bit multiply-sum + splitmix64 finaliser (128 bits)", "sec_pass1": 21.8, "sec_pass2": 701.1, "sec_per_vertex": 0.00092, "ok": true}

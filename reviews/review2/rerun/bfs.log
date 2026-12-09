@@ -12,3 +12,7 @@ level 11: expanded 2704745, new 2868699, total 8671187, rays 30533552, max tight
 level 12: expanded 2868699, new 2118067, total 10789254, rays 31914280, max tight 19, 5492s
 level 13: expanded 2118067, new 1076654, total 11865908, rays 23296759, max tight 19, 6599s
 level 14: expanded 1076654, new 311975, total 12177883, rays 11704979, max tight 18, 7121s
+level 15: expanded 311975, new 32366, total 12210249, rays 3330758, max tight 16, 7262s
+level 16: expanded 32366, new 573, total 12210822, rays 340148, max tight 14, 7281s
+level 17: expanded 573, new 0, total 12210822, rays 5886, max tight 12, 7281s
+DONE 12210822 vertices; R2 = 157285879/91411200 1.720641223394945

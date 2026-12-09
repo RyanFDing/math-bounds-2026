@@ -12,3 +12,11 @@ L10P
 
 *lrs:lrslib v.7.1 2021.6.2(64bit,lrsgmp.h,hybrid arithmetic) gmp v.6.3
 L10P
+
+*Totals: vertices=12210822 rays=0 bases=22629480 integer_vertices=0 
+*Dictionary Cache: max size= 50 misses= 95/22629479   Tree Depth= 63
+*23069.965u 37.178s 48296Kb 1 flts 0 swaps 72 blks-in 3418048 blks-out 
+
+real	392m31.687s
+user	384m29.967s
+sys	0m37.180s

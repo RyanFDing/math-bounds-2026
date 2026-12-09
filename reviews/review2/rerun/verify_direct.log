@@ -1,0 +1,15 @@
+PASS A1 G symmetric positive definite | n=10, symmetric=True, pivots>0=True
+PASS A2 |det sub| = index (lattice file and dcert) | |det sub|=21609, indices given=[21609, 21609]
+PASS A3 covrad gram == lattice gram, n equal | covrad n=10
+PASS B1 vertex file streamed | 12210822 vertices, 1614 facets, chunk=12391, object-int chunks (overflow fallback)=0, max D=91411200, max|c|=166067123, 523.4s
+PASS B2 every vertex satisfies every inequality (exact) | violating vertices=0
+PASS B4 tight rank = 10 at every vertex | 12210822/12210822; exact fallback on 4017; float-det method on (Hadamard 3.355e+07); tight min/max=10/19; non-simple=3891078
+PASS B5 max c^T G c over vertices <= R2_upper | max=157285879/91411200 (1.720641223) R2_upper=157285879/91411200; equal=True; #vertices attaining max=102
+PASS C0 dcert gram/sub equal lattice file | 
+PASS C1 U = 4*R2_upper; dcert U >= U | U=157285879/22852800 (6.882565); dcert U=69/10
+PASS C2 Lw > dcert U | Lw=139/20 (6.95), U=6.900000
+PASS C3 cutoff >= (sqrt Lw + sqrt U)^2 (exact) | cutoff=28; (sqrtLw+sqrtU)^2=27.699910
+PASS D0 exact enumeration of G-lattice vectors below cutoff | 378 nonzero vectors (189 up to sign), min |v|^2=13347/800 (16.6837), 0.1s
+PASS D1 every v has an entry | missing=0, extra=0, duplicates=0
+PASS D2 all certificates valid | 189/189 valid; failures=[]; min (2t)^2/(w^T G w)=7.0 (Lw=6.95)
+RESULT: ALL PASS (523.6s)

@@ -1,0 +1,32 @@
+{
+ "group": "order 6, all integer det +-1 isometries of G, closed, = <W,-I>",
+ "orbits": 176746,
+ "classes_mod_L": 1060476,
+ "vor0_vertices": 12210822,
+ "volume_sum": 3628800,
+ "n_factorial": 3628800,
+ "volume_identity": true,
+ "max_r2": "157285879/91411200",
+ "max_r2_float": 1.720641223394945,
+ "vertices_at_max_r2": 102,
+ "orbit_reps_at_max": 1,
+ "four_max_r2_le_36/5": true,
+ "simplex_cells_volume_rechecked_det": 109025,
+ "cells_by_size": {
+  "11": 109025,
+  "12": 49641,
+  "13": 14140,
+  "14": 3288,
+  "15": 434,
+  "16": 77,
+  "17": 6,
+  "18": 97,
+  "19": 32,
+  "20": 6
+ },
+ "all_points_cospherical_exact": true,
+ "keys_orbit_sizes_recomputed": true,
+ "short_vectors_36/5_nonzero": 8634,
+ "short_vectors_le_4maxr2_nonzero": 7362,
+ "seconds": 188.2
+}
