@@ -2,9 +2,9 @@
   "title": "Improved bounds for van der Waerden numbers W(r,3), the chromatic number of R^10 and Game of Sloanes packings: certificates and checkers",
   "upload_type": "software",
   "description": "Machine-checkable certificates and independent checkers for new bounds: W(r,3) > n for r = 11, 14, 15, 16, 17 (n = 1217, 2717, 4091, 4113, 4222) and product corollaries r = 23, 24, with Lean 4 proofs; chi(R^10) <= 28812 and chi(R^10) <= 21609 (computer-assisted, exact rational certificates); a 48-vector packing in C^6 with coherence sqrt(7)/6 and related packings. The search, code and proofs were produced by AI agents (Anthropic Claude models) directed by the author; every claim is backed by a certificate checked by separately written programs. The 21609 result has an unfinished adversarial review; see README.md.",
-  "creators": [{"name": "AUTHOR TBD"}],
+  "creators": [{"name": "Ding, Ryan"}],
   "license": "mit",
   "access_right": "open",
   "keywords": ["van der Waerden numbers", "chromatic number of R^n", "Hadwiger-Nelson", "complex line packings", "Game of Sloanes", "Lean 4", "computer-assisted proof", "AI-generated mathematics"],
-  "notes": "Data and certificates are CC-BY-4.0 (LICENSE-data); code is MIT (LICENSE). Contact: EMAIL TBD."
+  "notes": "Data and certificates are CC-BY-4.0 (LICENSE-data); code is MIT (LICENSE). Contact: GitHub issues."
 }

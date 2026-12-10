@@ -47,6 +47,11 @@ sed "s|/home/user/idea-loop/prestige-geo/chrom|$TMP/prestige-geo/chrom|" chromat
 grep -q 'allok True' "$TMP/va.log" && res PASS "chi(R^10) <= 28812: checks A-D (lattice, strip lemma, 1,031,456 vertices, 165 certificates)" \
   "check E (PPL comparison) never ran and is superseded by adjacency closure + lrs, see reviews/" || res FAIL "chi(R^10) <= 28812 verifier"
 
+# ---- 4b. chi(R^11) <= 115248 (UNREVIEWED): exact checker verify3 (needs gmpy2, python-flint; ~2 s)
+if (cd chromatic && $PY -I chrom/verify3/verify_claim11.py chrom/d11/claim_115248.json 2>&1 | grep -q '^OVERALL: PASS'); then
+  res PASS "chi(R^11) <= 115248 (UNREVIEWED; relies on the 28812 covering-radius certificate)" ""
+else res FAIL "chi(R^11) <= 115248" ""; fi
+
 # ---- 5. chi(R^10) <= 21609: dual certificates (needs python-flint), independent code from review2
 if $PY -c 'import flint' 2>/dev/null; then
   cp reviews/review2/codecheck/sep_check.py "$TMP/sep_check.py"   # reads prestige-geo/chrom/ in the temp copy made above

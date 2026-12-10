@@ -13,7 +13,7 @@ Source: branch `cloud-prestige-geo` of the private working repo, commit `99a1e8d
 | `chrom/verify/` | enumeration and adjacency-closure code and logs |
 | `chrom/verify2/` | independent verifier written from SPEC/FORMATS (`verify_all.py` for 28812, `verify_direct.py` and `complete_check2.py` for 21609) |
 | `chrom/build.py`, `chrom/dcert/make_dcert.py`, `chrom/covrad/covrad.py` | producer code |
-| `chrom/d11/`, `chrom/verify3/` | NOT requested for this release: an extra chi(R^11) <= 115248 result and its verifier, present because the source directory contains them. Delete before publishing if unwanted. |
+| `chrom/d11/`, `chrom/verify3/` | chi(R^11) <= 115248 and its exact verifier. Included but CURRENTLY UNREVIEWED: the checker passes, no independent review has been done yet. |
 
 ## What is proved, in four lines
 1. Colouring lemma: if diam(Vor(L)) < min over nonzero v in G of dist(V, V+v), then chi(R^10) <= [L:G].

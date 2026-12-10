@@ -3,9 +3,10 @@ message: "If you use this software or data, please cite it as below."
 title: "Improved bounds for van der Waerden numbers W(r,3), the chromatic number of R^10 and Game of Sloanes packings: certificates and checkers"
 type: software
 authors:
-  - name: "AUTHOR TBD"
+  - family-names: "Ding"
+    given-names: "Ryan"
 license: MIT
-version: "0.1.0-staging"
+version: "1.0.0"
 date-released: "2026-12-08"
 keywords:
   - van der Waerden numbers

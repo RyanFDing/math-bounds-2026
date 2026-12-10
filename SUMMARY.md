@@ -1,6 +1,6 @@
 # New bounds from automated search: the chromatic number of 10-dimensional space, and van der Waerden numbers
 
-*Draft summary (December 2026). Author: TBD. Every number comes from a file in this repository; `paper/main.tex` names the file next to each one.*
+*Draft summary (December 2026). Author: Ryan Ding. Every number comes from a file in this repository; `paper/main.tex` names the file next to each one.*
 
 ## The chromatic number of R^10 is at most 21609 (computer-assisted; independent review pending)
 **The question.** Colour every point of 10-dimensional space so that no two points at distance exactly 1 get the same colour. How few colours suffice?
