@@ -42,7 +42,7 @@ Caveats stated by the underlying reports:
 
 ## How to verify
 
-Everything light, in one command (about 30 s, needs `python3` with numpy, mpmath, sympy; optional python-flint and Lean): `./verify_all.sh`. Output from the staging run: `VERIFY_LOG.txt`.
+Everything light, in one command (about 30 s, first `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`, then `PY=.venv/bin/python ./verify_all.sh`; Lean optional). Output from the staging run: `VERIFY_LOG.txt`.
 
 One line per result (run from the repository root):
 
