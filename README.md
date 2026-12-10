@@ -1,6 +1,8 @@
 # Improved bounds on three math problems, found by AI search and checked by machine
 
-Author: Ryan Ding. Contact: open a GitHub issue on this repository. Plain-English summary: [SUMMARY.md](SUMMARY.md).
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25033718.svg)](https://doi.org/10.5281/zenodo.25033718)
+
+Author: Ryan Ding. Cite: DOI 10.5281/zenodo.25033718 (all versions). Contact: open a GitHub issue on this repository. Plain-English summary: [SUMMARY.md](SUMMARY.md).
 
 Three problems, each with a stored certificate that a short program (or the Lean kernel) checks:
 1. **Van der Waerden numbers W(r,3)**: longest run 1..n that can be coloured with r colours with no three equally spaced numbers of one colour. Larger n is better.
