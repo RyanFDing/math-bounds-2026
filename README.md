@@ -1,13 +1,14 @@
-# Improved bounds on three math problems, found by AI search and checked by machine
+# Improved bounds on four math problems, found by AI search and checked by machine
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25033718.svg)](https://doi.org/10.5281/zenodo.25033718)
 
 Author: Ryan Ding. Cite: DOI 10.5281/zenodo.25033718 (all versions). Contact: open a GitHub issue on this repository. Plain-English summary: [SUMMARY.md](SUMMARY.md).
 
-Three problems, each with a stored certificate that a short program (or the Lean kernel) checks:
+Four problems, each with a stored certificate that a short program (or the Lean kernel) checks:
 1. **Van der Waerden numbers W(r,3)**: longest run 1..n that can be coloured with r colours with no three equally spaced numbers of one colour. Larger n is better.
 2. **Chromatic number of R^n (n = 10, 11, 14)**: colours needed so that no two points at distance 1 share a colour. Smaller is better. Computer-assisted proof.
 3. **Game of Sloanes**: n unit vectors in complex 6-space with the smallest possible largest overlap (coherence). Smaller is better.
+4. **Covering designs C(v,k,t)**: fewest k-subsets of {1..v} covering every t-subset. Smaller is better. See the section below the results table.
 
 ## Results
 
@@ -42,6 +43,23 @@ Caveats stated by the underlying reports:
 - chi(R^14) <= 3720087: lattice = Coxeter-Todd lattice K12 with an Eisenstein (A2) layer, colour sublattice of index 7 * 3^12. The previous value 4251528 is taken from a citation; its Zenodo record was not fetched by the machines that ran the proof or the review. Spec errata found by review4 (all harmless to the proof): SPEC14 states the max non-deep hole r^2 as 56/27 (it is 52/25); the outer branches of phi in Lemma C are conservative; the exact closed form diam(V)^2 <= 53569/3600 replaces the partition estimate 14.8806.
 - Sloanes 6x48: the Gauss-sum construction belongs to a known family of codebooks; what is new is that this member beats every value found on the public board for this cell. A literature search for an earlier 48-vector packing with coherence sqrt(7)/6 was not completed.
 
+
+## Covering designs (smaller is better)
+
+C(v,k,t): fewest k-subsets of {1..v} such that every t-subset lies in at least one. Previous best = the live entry on coveringrepository.com (formerly the La Jolla Covering Repository), read 2026-12-11. These are not on that site: listing there needs its subscriber-only Windows validator. Found by removing one block from the published cover, repairing, and repeating. Checked by `coverings/verify_cover.py` (distinct blocks, block size, point range, every t-subset covered).
+
+| Instance | Previous best (live, dated) | Ours | File |
+|---|---|---|---|
+| C(36,16,5) | 182 (14/05/2024) | **178** | `coverings/records/C_36_16_5_b178.txt` |
+| C(40,12,3) | 66 (16/02/2026) | **65** | `coverings/records/C_40_12_3_b65.txt` |
+| C(42,21,5) | 87 (28/02/2026) | **86** | `coverings/records/C_42_21_5_b86.txt` |
+| C(72,10,3) | 561 (23/12/2025) | **560** | `coverings/records/C_72_10_3_b560.txt` |
+| C(80,24,3) | 66 (16/02/2026; listed as a multiple of the (40,12,3) cover) | **65** (doubling of our C(40,12,3)) | `coverings/records/C_80_24_3_b65.txt` |
+| C(84,25,3) | 66 (16/02/2026) | **65** | `coverings/records/C_84_25_3_b65.txt` |
+| C(96,22,3) | 134 (25/08/2025) | **132** | `coverings/records/C_96_22_3_b132.txt` |
+| C(97,22,3) | 140 (25/08/2025) | **139** | `coverings/records/C_97_22_3_b139.txt` |
+| C(99,21,3) | 156 (05/03/2025) | **155** | `coverings/records/C_99_21_3_b155.txt` |
+| C(99,23,3) | 131 (07/03/2025) | **130** | `coverings/records/C_99_23_3_b130.txt` |
 ## How to verify
 
 Everything light, in one command (about 30 s, first `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`, then `PY=.venv/bin/python ./verify_all.sh`; Lean optional). Output from the staging run: `VERIFY_LOG.txt`.
@@ -64,6 +82,7 @@ One line per result (run from the repository root):
 | chi(R^14) <= 3720087 (heavy) | `python3 -I chromatic/chi14/verify14/verify14.py chromatic/chi14/claim14.json` (about 30 min, < 1 GB; needs numpy, python-flint, PyNormaliz); not part of `verify_all.sh` |
 | Sloanes 6x48 = sqrt(7)/6, exact | `python3 -I sloanes/gos/indep/gauss48.py sloanes/records/gos/6x48_gauss_exact.txt` |
 | Sloanes, all 18 files, exact rational test | `python3 -I sloanes/gos/indep/exactcheck.py sloanes/records/gos sloanes/gos/sotafiles /tmp/ec.json` |
+| Covering designs, all 10 | `for f in coverings/records/C_*.txt; do python3 -I coverings/verify_cover.py $f $(basename $f .txt \| tr '_b' '  ' \| cut -d' ' -f2-); done` |
 | Sloanes 6x48, mpmath scorer | `python3 -I -W ignore sloanes/gos/score.py 6 48 sloanes/records/gos/6x48_0.440958551845.txt` |
 
 ## Folder map
@@ -74,6 +93,7 @@ One line per result (run from the repository root):
 | `lean/` | Lean 4 proofs of the five main colourings |
 | `chromatic/` | chi(R^10) and chi(R^11) lattices (`chrom/`), chi(R^14) record and verifier (`chi14/`), polytope data, dual certificates, verifiers, specification (`chrom/SPEC.md`) |
 | `sloanes/` | Game of Sloanes packings, scorers, exact checkers, previous-best files |
+| `coverings/` | 10 covering designs below the live records (`records/`), checker `verify_cover.py`, negative test (`tests/`) |
 | `reviews/` | four AI-run adversarial review reports with their code and logs |
 | `SUMMARY.md` | plain-English summary of the whole work (paper draft summary, from branch cloud-paper) |
 | `verify_all.sh`, `VERIFY_LOG.txt` | every light check, and its recorded output |

@@ -59,4 +59,12 @@ if $PY -c 'import flint' 2>/dev/null; then
   grep -q 'RESULT: ALL PASS' "$TMP/sc.log" && res PASS "chi(R^10) <= 21609: separation (189 exact dual certificates) + U, Lw, cutoff arithmetic" || res FAIL "chi(R^10) <= 21609 separation check"
 else res SKIP "chi(R^10) <= 21609 separation check" "needs python-flint: pip install python-flint"; fi
 res SKIP "chi(R^10) <= 21609 vertex list (12,210,822 vertices, 1 GB, not in repo)" "see chromatic/README.md for the commands"
+# ---- 6. Covering designs: every t-subset covered, block size, distinct blocks, size matches file name
+for f in coverings/records/C_*.txt; do
+  set -- $(basename "$f" .txt | tr '_b' '  ')
+  r=$($PY -I coverings/verify_cover.py "$f" "$2" "$3" "$4" "$5" 2>&1)
+  case $r in VALID*) res PASS "Cover C($2,$3,$4) = $5";; *) res FAIL "Cover C($2,$3,$4)" "$r";; esac
+done
+$PY -I coverings/verify_cover.py coverings/tests/C_40_12_3_missing_block.txt 40 12 3 >/dev/null 2>&1 && res FAIL "Cover negative control (bad file accepted)" || res PASS "Cover negative control (bad file rejected)"
+
 echo; echo "PASS=$NP FAIL=$NF SKIP=$NS"; [ $NF = 0 ]
