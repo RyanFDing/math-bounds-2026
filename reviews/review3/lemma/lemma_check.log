@@ -1,0 +1,11 @@
+G11 symmetric: True
+leading 10x10 block == G10: True
+G10 PD (LDL pivots > 0): True
+G11 PD: True  last LDL pivot = 19/40
+c = G10^-1 g = ['-1/60', '-3/32', '-11/160', '-39/160', '9/160', '-1/240', '131/480', '-5/96', '23/60', '187/480']
+file c_L10coords = ['-1/60', '-3/32', '-11/160', '-39/160', '9/160', '-1/240', '131/480', '-5/96', '23/60', '187/480']  equal: True
+t2 = q - g^T G10^-1 g = 19/40 (file t2: 19/40 )  t2>0: True  equals last LDL pivot: True
+Gram of laminated basis reproduces G11 exactly: True
+denominators of c: [32, 60, 96, 160, 240, 480]
+R2(L10) = 24660631/15595200 => U11 = 4 R2 + t2 = 26512561/3898800 ~ 6.800184928696009  <= U=69/10: True  slack 0.09981507130399098
+max R2(L10) allowed by U=69/10: 257/160 ~ 1.60625

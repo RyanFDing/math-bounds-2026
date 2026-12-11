@@ -1,0 +1,4 @@
+BFS orbits 1902716  expanded 11416296  distinct 11416296  (all orbits of size 6: True )
+lrs points 11416296  distinct 11416296
+IDENTICAL SETS: True
+sha256 of sorted canonical set (int64 rows [D,C]): 74d045c641caee9f3c13ff05b754f82932e7e70fb1e7ce65c6fb64d22ac73686

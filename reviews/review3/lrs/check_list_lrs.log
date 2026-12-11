@@ -1,0 +1,12 @@
+points 11416296 distinct 11416296 duplicates 0
+min slack value over all points and rows (must be >= 0): 0  points with < 10 tight rows: 0
+tight-count histogram: [(10, 7523676), (11, 2905962), (12, 844566), (13, 99936), (14, 26994), (15, 3354), (16, 8472), (17, 2796), (18, 540)]
+image W^0 * +1 : all present = True (missing 0)
+image W^0 * -1 : all present = True (missing 0)
+image W^1 * +1 : all present = True (missing 0)
+image W^1 * -1 : all present = True (missing 0)
+image W^2 * +1 : all present = True (missing 0)
+image W^2 * -1 : all present = True (missing 0)
+orbits 1902716 orbit sizes Counter({6: 1902716}) sum 11416296
+exact max x^T G x = 24660631/15595200 ~ 1.5812962321740023  attained at 306 points; 306 candidates within 1e-9
+VERTEX COUNT 11416296

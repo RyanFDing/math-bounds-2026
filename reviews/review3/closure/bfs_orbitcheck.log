@@ -1,0 +1,7 @@
+reps 1902716 distinct reps 1902716
+gcd all 1: True
+expanded 11416296 distinct 11416296 => all orbits size 6: True
+all 11416296 points in P (min slack): 0 ; max |C| 584290928 max D 280713600
+sha256 sorted set 74d045c641caee9f3c13ff05b754f82932e7e70fb1e7ce65c6fb64d22ac73686
+
+[exited with code 0]

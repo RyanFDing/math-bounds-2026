@@ -1,0 +1,38 @@
+CHECK1 symmetric True PD(minors) True PD(LDL) True G10 sym/PD True True leading block == G10 True
+  det G11 = 48737056617/6553600000  det G10 = 2565108243/163840000  ratio = 19/40
+  t2 = 19/40  c = ['-1/60', '-3/32', '-11/160', '-39/160', '9/160', '-1/240', '131/480', '-5/96', '23/60', '187/480']
+  file t2 = 19/40  file c = ['-1/60', '-3/32', '-11/160', '-39/160', '9/160', '-1/240', '131/480', '-5/96', '23/60', '187/480']
+CHECK2 dcert gram==lattice gram True (string-identical False ) sub identical True integer rows True
+  det sub11 = 115248  flint det = 115248  det sub10 = 28812  4*28812 = 115248  dcert index = 115248  lattice index = 115248
+  sub11 = (sub10 padded with 0) + (0,..,0,4): True
+CHECK3 U = 69/10 Lw = 139/20 cutoff = 28
+  Lw - U = 1/20 ; cutoff-Lw-U = 283/20 ; (cutoff-Lw-U)^2 - 4LwU = 3361/400 = 8.4025
+  results True True True ; (sqrtLw+sqrtU)^2 ~ 27.69990974699835
+  smallest integer cutoff allowed: 28
+CHECK4A own LLL done in 0.1s; reduced diag: [21.0, 21.0, 21.0, 21.0, 21.0, 21.0, 21.0, 21.0, 15.955, 15.955, 12.643820804398148]
+  method A (own LLL delta=99/100 + exact FP, 3313 nodes, 0.1s): 506 nonzero vectors with v.v < cutoff (strict)
+  vectors with v.v == cutoff exactly (need no cert): 0
+  method B (flint gram-LLL delta=0.75, reversed order, exact FP, 2517 nodes, 0.1s): 506 nonzero vectors with v.v < cutoff (strict)
+  method C: layers |k| <= 1 (16 k^2 t2 for k=kmax+1: 152/5 )
+  method C (layers, unreduced base sub, exact FP with centre, 4050 nodes, 0.1s): 506 vectors
+  A == B == C: True
+  layer counts (k: count): {-1: 88, 0: 330, 1: 88}
+  CHECK6a shortest nonzero sublattice norm = 436970447/34560000 ~ 12.643820804398148 count 2 e.g. (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4)
+  distinct norms (first 10): ['436970447/34560000', '550171007/34560000', '3191/200', '633599567/34560000', '725654447/34560000', '21', '726374447/34560000', '729467567/34560000', '735554447/34560000', '739079567/34560000']  max norm < cutoff: 966779567/34560000
+CHECK5 certificates
+  [real data] ok=True need=253 certs=253 bad=0 notsub=0 missing=0 extra=0 min_bound=7 ~ 7.000000
+  duplicates (up to sign): 0 ; all cert v have norm < cutoff: True ; #h per cert min/max: 1 6
+  5 smallest certified bounds: [('7', 7.0, [-6, -2, -3, -1, -2, -3, -1, -5, 0, 0, 0], '21'), ('7', 7.0, [-6, -2, -3, -1, -1, -5, -1, -5, 0, 0, 0], '21'), ('7', 7.0, [-6, -2, -3, -1, 1, -2, -1, -5, 0, 0, 0], '21'), ('7', 7.0, [-5, -4, -5, -4, 1, -2, 2, -4, 0, 0, 0], '21'), ('7', 7.0, [-5, -4, -3, -1, 1, -2, -1, -5, 0, 0, 0], '21')]
+  number of certs attaining the min bound: 120
+  horizontal (k=0) certs: 165  min bound among them 7
+CHECK6c negative controls
+  [drop cert 0] ok=False need=253 certs=252 bad=0 notsub=0 missing=1 extra=0 min_bound=7 ~ 7.000000
+  [perturb mu (tightest cert 133, mu0 /2)] ok=False need=253 certs=253 bad=1 notsub=0 missing=1 extra=0 min_bound=7 ~ 7.000000
+  [negate one mu] ok=False need=253 certs=253 bad=1 notsub=0 missing=1 extra=0 min_bound=7 ~ 7.000000
+  [perturb one h] ok=False need=253 certs=253 bad=1 notsub=0 missing=1 extra=0 min_bound=7 ~ 7.000000
+  [Lw := 7 + 1/100 (above min certified bound 7)] ok=False need=253 certs=253 bad=122 notsub=0 missing=122 extra=0 min_bound=1235557965581390192006691485897666927628874978947/175790716190125062135818808986885823170621440000 ~ 7.028573
+  [informational: Lw + 1/100 = 6.96 (<= 7, expected to pass)] ok=True need=253 certs=253 bad=0 notsub=0 missing=0 extra=0 min_bound=7 ~ 7.000000
+  [cutoff 29] ok=False need=313 certs=253 bad=0 notsub=0 missing=60 extra=0 min_bound=7 ~ 7.000000
+  [cutoff 27 (below allowed)] ok=False need=227 certs=253 bad=0 notsub=0 missing=0 extra=26 min_bound=7 ~ 7.000000
+  [cert v moved off sublattice] ok=False need=253 certs=253 bad=0 notsub=1 missing=1 extra=1 min_bound=7 ~ 7.000000
+VERDICT (separation + count): PASS  total 2.3s

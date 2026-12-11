@@ -1,0 +1,13 @@
+*mplrs:lrslib v.7.1 2021.6.2(hybrid arithmetic)6 processes
+*Input taken from L10P.ine
+*Output written to: L10P.ext
+*Starting depth of 2 maxcobases=2000 maxdepth=0 lmin=3 lmax=3 scale=100
+*Phase 1 time: 0 seconds.
+*Total number of jobs: 2523, L became empty 6 times, tree depth 56
+*Finished with 0 64-bit, 0 128-bit, 4 GMP workers
+*Totals: vertices=11416296 rays=0 bases=19873545 integer-vertices=0
+*Elapsed time: 12785 seconds.
+
+real	213m6.329s
+user	687m2.283s
+sys	81m46.110s

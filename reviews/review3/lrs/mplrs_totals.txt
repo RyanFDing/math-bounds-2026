@@ -1,0 +1,6 @@
+ 1   16529/17328   8557/12996   14483/12996   34681/51984 -25/51984   5923/51984 -10855/25992   21085/25992   224/361   697/2166 
+end
+*Total number of jobs: 2523, L became empty 6 times, tree depth 56
+*Finished with 0 64-bit, 0 128-bit, 4 GMP workers
+*Totals: vertices=11416296 rays=0 bases=19873545 integer-vertices=0
+*Elapsed time: 12785 seconds.

@@ -1,0 +1,15 @@
+{"orbits_done": 1, "edges": 10, "fallback": 0, "max_tight": 10, "nonvertex": 0, "levels": 1, "sec": 0, "orbits_seen": 11, "frontier": 10}
+{"orbits_done": 11, "edges": 142, "fallback": 0, "max_tight": 11, "nonvertex": 0, "levels": 2, "sec": 0, "orbits_seen": 86, "frontier": 75}
+{"orbits_done": 86, "edges": 1233, "fallback": 0, "max_tight": 14, "nonvertex": 0, "levels": 3, "sec": 0, "orbits_seen": 661, "frontier": 575}
+{"orbits_done": 661, "edges": 9077, "fallback": 0, "max_tight": 17, "nonvertex": 0, "levels": 4, "sec": 1, "orbits_seen": 3644, "frontier": 2983}
+{"orbits_done": 3644, "edges": 47659, "fallback": 0, "max_tight": 17, "nonvertex": 0, "levels": 5, "sec": 5, "orbits_seen": 15774, "frontier": 12130}
+{"orbits_done": 15774, "edges": 200082, "fallback": 0, "max_tight": 17, "nonvertex": 0, "levels": 6, "sec": 19, "orbits_seen": 59382, "frontier": 43608}
+{"orbits_done": 59382, "edges": 719886, "fallback": 0, "max_tight": 18, "nonvertex": 0, "levels": 7, "sec": 67, "orbits_seen": 185664, "frontier": 126282}
+{"orbits_done": 185664, "edges": 2148355, "fallback": 0, "max_tight": 18, "nonvertex": 0, "levels": 8, "sec": 200, "orbits_seen": 458820, "frontier": 273156}
+{"orbits_done": 458820, "edges": 5198986, "fallback": 0, "max_tight": 18, "nonvertex": 0, "levels": 9, "sec": 486, "orbits_seen": 920467, "frontier": 461647}
+{"orbits_done": 920467, "edges": 10297103, "fallback": 0, "max_tight": 18, "nonvertex": 0, "levels": 10, "sec": 971, "orbits_seen": 1488955, "frontier": 568488}
+{"orbits_done": 1488955, "edges": 16449448, "fallback": 0, "max_tight": 18, "nonvertex": 0, "levels": 11, "sec": 1566, "orbits_seen": 1853751, "frontier": 364796}
+{"orbits_done": 1853751, "edges": 20291441, "fallback": 0, "max_tight": 18, "nonvertex": 0, "levels": 12, "sec": 1953, "orbits_seen": 1902540, "frontier": 48789}
+{"orbits_done": 1902540, "edges": 20790259, "fallback": 0, "max_tight": 18, "nonvertex": 0, "levels": 13, "sec": 2011, "orbits_seen": 1902716, "frontier": 176}
+{"orbits_done": 1902716, "edges": 20792028, "fallback": 0, "max_tight": 18, "nonvertex": 0, "levels": 14, "sec": 2011, "orbits_seen": 1902716, "frontier": 0}
+{"orbits_done": 1902716, "edges": 20792028, "fallback": 0, "max_tight": 18, "nonvertex": 0, "levels": 14, "sec": 2011, "orbits_seen": 1902716, "frontier": 0, "orbits": 1902716, "vertices": 11416296, "R2_exact": "24660631/15595200", "R2_float": 1.5812962321740023, "orbits_at_max": 51, "done": true}
