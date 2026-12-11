@@ -6,7 +6,7 @@ Author: Ryan Ding. Cite: DOI 10.5281/zenodo.25033718 (all versions). Contact: op
 
 Three problems, each with a stored certificate that a short program (or the Lean kernel) checks:
 1. **Van der Waerden numbers W(r,3)**: longest run 1..n that can be coloured with r colours with no three equally spaced numbers of one colour. Larger n is better.
-2. **Chromatic number of R^10**: colours needed so that no two points at distance 1 share a colour. Smaller is better. Computer-assisted proof.
+2. **Chromatic number of R^n (n = 10, 11, 14)**: colours needed so that no two points at distance 1 share a colour. Smaller is better. Computer-assisted proof.
 3. **Game of Sloanes**: n unit vectors in complex 6-space with the smallest possible largest overlap (coherence). Smaller is better.
 
 ## Results
@@ -23,6 +23,7 @@ Three problems, each with a stored certificate that a short program (or the Lean
 | chi(R^10) <= | 31213 (Pullagurla / Decomposition.ai, Zenodo 10.5281/zenodo.24524903, 2026-11-25, unrefereed); 45619 before that (Ivanov-Glushkova, arXiv 2609.20436) | **21609** | -30.8% vs 31213 (-52.6% vs 45619) | exact rational certificates; independent verifier; 12.2M-vertex list checked by adjacency closure (the list itself is not in this repo, see chromatic/) |
 | chi(R^10) <= | same | **28812** | -7.7% vs 31213 (-36.8% vs 45619) | exact rational certificates; independent verifier; lrs enumeration; adversarial review (reviews/review) |
 | chi(R^11) <= **(UNREVIEWED)** | 137781 (Pullagurla / Decomposition.ai, Zenodo 10.5281/zenodo.24533701, unrefereed) | **115248** | -16.4% vs 137781 | exact checker (chromatic/chrom/verify3) passes; AI-run adversarial review HOLDS (reviews/review3: own BFS + mplrs, identical 11,416,296-vertex sets); no outside human check yet; builds on the 28812 lattice |
+| chi(R^14) <= **(unverified)** | 4251528 = 8 * 3^12 (Pullagurla / Decomposition.ai, Zenodo 10.5281/zenodo.24533701, unrefereed; cited, record not fetched) | **3720087 = 7 * 3^12** | -12.5% vs 4251528 | exact rational certificates; independent verifier (chromatic/chi14/verify14, 5 checks PASS, 17/17 negative tests rejected); AI-run adversarial review HOLDS (reviews/review4: own code, K12 hole structure proved 3 ways); exact bound diam(V)^2 <= 53569/3600 < 149/10; no outside human check yet |
 | Sloanes 6x48 coherence | 0.462049526402 (loopstudioapp/science results/004; board 0.462538661) | **0.440958551844 = sqrt(7)/6** | -4.56% | exact arithmetic in Z[zeta_42]; exact rational checker |
 | Sloanes 6x47 | 0.458531347065 (PR 24 of the official repository) | 0.440958551844 | -3.83% | same packing with vectors deleted; exact checker |
 | Sloanes 6x46 | 0.455407585619 (loopstudioapp/science) | 0.440958551844 | -3.17% | same |
@@ -36,8 +37,9 @@ Nine more Game of Sloanes cells (3x24, 3x34, 3x48, 6x19, 6x24, 6x39, 7x19, 7x21,
 Notes on the table. Percent = (ours - previous) / previous. "Previous best" is the best value the authors of this repo could find on GitHub or Zenodo on 5-8 December 2026; arXiv was not reachable from the machines that ran the searches, and a newer value may exist. For r = 14 to 16 the convention of each cited value has not been confirmed. Nothing here has been submitted to any list, board or journal.
 
 Caveats stated by the underlying reports:
-- chi(R^10) <= 21609: the completeness check of the 12,210,822-vertex list compares vertices by 128-bit fingerprints and uses the same polyhedral library (PPL) as the enumeration. The second review (`reviews/review2/`) is unfinished: its REPORT.md is a mid-run status and CODECHECK.md still contains the text `FULL_RUN_PLACEHOLDER`. Treat 21609 as computer-assisted and not yet adversarially reviewed to the end. 28812 has a finished review (`reviews/review/REVIEW.md`, verdict HOLDS).
+- chi(R^10) <= 21609: the completeness check of the 12,210,822-vertex list compares vertices by 128-bit fingerprints and uses the same polyhedral library (PPL) as the enumeration. The second review (`reviews/review2/REVIEW.md`) is finished, verdict HOLDS: three independent enumerations give the same 12,210,822 vertices. All reviews so far were run by AI agents; no outside human check yet. 28812 has a finished review (`reviews/review/REVIEW.md`, verdict HOLDS).
 - chi(R^10): the lattices proved are rational roundings of the offsets that Ivanov and Glushkova give as floating-point candidates; the construction idea is theirs.
+- chi(R^14) <= 3720087: lattice = Coxeter-Todd lattice K12 with an Eisenstein (A2) layer, colour sublattice of index 7 * 3^12. The previous value 4251528 is taken from a citation; its Zenodo record was not fetched by the machines that ran the proof or the review. Spec errata found by review4 (all harmless to the proof): SPEC14 states the max non-deep hole r^2 as 56/27 (it is 52/25); the outer branches of phi in Lemma C are conservative; the exact closed form diam(V)^2 <= 53569/3600 replaces the partition estimate 14.8806.
 - Sloanes 6x48: the Gauss-sum construction belongs to a known family of codebooks; what is new is that this member beats every value found on the public board for this cell. A literature search for an earlier 48-vector packing with coherence sqrt(7)/6 was not completed.
 
 ## How to verify
@@ -59,6 +61,7 @@ One line per result (run from the repository root):
 | chi(R^10) <= 28812 | `mkdir -p /tmp/c/prestige-geo && cp -R chromatic/chrom /tmp/c/prestige-geo/chrom && sed "s\|/home/user/idea-loop/prestige-geo/chrom\|/tmp/c/prestige-geo/chrom\|" chromatic/chrom/verify2/verify_all.py > /tmp/c/va.py && python3 -I /tmp/c/va.py` (prints `allok True`; check E, the PPL comparison, was never run; the script rewrites verify2/REPORT.md, hence the copy) |
 | chi(R^10) <= 21609, separation part | `cp reviews/review2/codecheck/sep_check.py /tmp/c/ && (cd /tmp/c && python3 -I sep_check.py)` (run after the 28812 command above, which creates /tmp/c/prestige-geo/chrom; needs python-flint) |
 | chi(R^10) <= 21609, full vertex list (heavy) | see `chromatic/README.md` (47 min on 4 cores, 1 GB file); not part of `verify_all.sh` |
+| chi(R^14) <= 3720087 (heavy) | `python3 -I chromatic/chi14/verify14/verify14.py chromatic/chi14/claim14.json` (about 30 min, < 1 GB; needs numpy, python-flint, PyNormaliz); not part of `verify_all.sh` |
 | Sloanes 6x48 = sqrt(7)/6, exact | `python3 -I sloanes/gos/indep/gauss48.py sloanes/records/gos/6x48_gauss_exact.txt` |
 | Sloanes, all 18 files, exact rational test | `python3 -I sloanes/gos/indep/exactcheck.py sloanes/records/gos sloanes/gos/sotafiles /tmp/ec.json` |
 | Sloanes 6x48, mpmath scorer | `python3 -I -W ignore sloanes/gos/score.py 6 48 sloanes/records/gos/6x48_0.440958551845.txt` |
@@ -69,9 +72,9 @@ One line per result (run from the repository root):
 |---|---|
 | `vdw/` | colourings (`records/`, `products/`), previous-best witnesses (`previous/`), three checkers (`verify/`), construction scripts (`code/`), `REPORT_focus.md` |
 | `lean/` | Lean 4 proofs of the five main colourings |
-| `chromatic/` | chi(R^10) lattices, polytope data, dual certificates, verifiers, specification (`chrom/SPEC.md`) |
+| `chromatic/` | chi(R^10) and chi(R^11) lattices (`chrom/`), chi(R^14) record and verifier (`chi14/`), polytope data, dual certificates, verifiers, specification (`chrom/SPEC.md`) |
 | `sloanes/` | Game of Sloanes packings, scorers, exact checkers, previous-best files |
-| `reviews/` | two independent review reports with their code and logs |
+| `reviews/` | four AI-run adversarial review reports with their code and logs |
 | `SUMMARY.md` | plain-English summary of the whole work (paper draft summary, from branch cloud-paper) |
 | `verify_all.sh`, `VERIFY_LOG.txt` | every light check, and its recorded output |
 

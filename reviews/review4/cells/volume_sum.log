@@ -1,0 +1,6 @@
+simplex volumes histogram {3: 326592, 5: 108864}
+sum simplices 1524096  deep 252 x 1894104  shallow 224 x 729  total 479001600  12! = 479001600  EQUAL
+all isometries unimodular
+lrs: cells with output 476  deep equal 252 /252  shallow equal 224 /224  others {}
+    252 facets=18774
+    224 facets=729

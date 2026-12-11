@@ -1,0 +1,69 @@
+[    0.0s] verify14: claim = /home/user/idea-loop/r12/records/chi14/claim14.json, checks = [0, 1, 2, 3, 4], vol = both
+[    0.0s] 0.0 claim14: n = 14, colours = 3720087, U_used/Lw/cutoff = dcert values PASS  
+[    0.0s] 1.0 lattice n = 14, gram 14x14                             PASS  
+[    0.0s] 1.1 gram symmetric (exact)                                 PASS  
+[    0.0s] 1.2 gram positive definite (exact LDL pivots > 0)          PASS  
+[    0.0s] 1.3 leading 12x12 block == k12_holes gram                  PASS  
+[    0.0s] 1.4 Schur complement = tau2[[1,-1/2],[-1/2,1]], tau2 > 0   PASS  tau2 = 73/20
+[    0.0s] 1.5 tau2 equals lattice14.tau2 and claim14.tau2            PASS  lattice 73/20 claim 73/20
+[    0.0s] 1.6 sub: 14 integer rows of length 14                      PASS  
+[    0.0s] 1.7 |det sub| = colours = 3720087                          PASS  |det sub| = 3720087, claim 3720087, lattice 3720087
+[    0.0s] 1.8 (info) lattice14 c13, c14 equal G12^-1 G[0..11][l]     PASS  
+[    0.0s] 2.0 K12 gram 12x12 integral symmetric                      PASS  
+[    0.0s] 2.1 det K12 gram = 729                                     PASS  det = 729
+[    0.0s]   enumerator K12: ||G - R^T R||_F <= 1.61e-15, lam_min >= 0.09923, max induced error 8.11e-14 (margin 1e-06) OK
+[    0.2s] 2.2 (sanity) K12 min norm = 4                              PASS  min 4, #norm-4 vectors 756
+[    0.2s] 2.3 Hadamard bounds for modular determinants < p/2 (lifts exact) PASS  det bound 5.455e+04, cofactor bound 3.341e+04, p/2 = 1073741823
+[    0.2s]   type deep: 252 centres, r2 = 8/3, den = 3
+[    0.2s]   enumerator K12 (r2=8/3): ||G - R^T R||_F <= 1.61e-15, lam_min >= 0.09923, max induced error 5.95e-14 (margin 1e-06) OK
+[    0.2s] 2.4 [deep] no lattice point strictly inside any sphere (i) PASS  252 centres, 0 violations (first: [])
+[    0.2s] 2.5 [deep] point counts at r2                              PASS  distribution {81: 252}
+[    0.2s]     simplex-type volume so far 0 (0 13-point cells, 0.0s)
+[    0.2s]   type shallow: 224 centres, r2 = 2, den = 3
+[    0.2s]   enumerator K12 (r2=2): ||G - R^T R||_F <= 1.61e-15, lam_min >= 0.09923, max induced error 4.86e-14 (margin 1e-06) OK
+[    0.2s] 2.4 [shallow] no lattice point strictly inside any sphere (i) PASS  224 centres, 0 violations (first: [])
+[    0.2s] 2.5 [shallow] point counts at r2                           PASS  distribution {18: 224}
+[    0.2s]     simplex-type volume so far 0 (0 13-point cells, 0.0s)
+[    0.2s] 2.4 [simplex] centres file k12_simplex9.txt.xz present     NOT RUN  file missing
+[    0.2s] 2.5c non-simplex cells affinely span R^12 (ii)             PASS  476 of 476
+[  117.7s]     own triangulation deep#0: 81 points, vol 1894104, 1590621 simplices (cone check 1894104)
+[  236.9s]     own triangulation deep#72: 81 points, vol 1894104, 1590378 simplices (cone check 1894104)
+[  359.4s]     own triangulation shallow#0: 18 points, vol 729, 243 simplices (cone check 729)
+[  359.5s]   own volumes: 3 triangulations, 473 cells via verified affine |det|=1 bijections (359.3s)
+[  677.2s]     normaliz 50 / 476 (317.7s)
+[  990.9s]     normaliz 100 / 476 (631.4s)
+[ 1290.6s]     normaliz 150 / 476 (931.0s)
+[ 1585.7s]     normaliz 200 / 476 (1226.1s)
+[ 1885.8s]     normaliz 250 / 476 (1526.2s)
+[ 1897.3s]     normaliz 300 / 476 (1537.7s)
+[ 1897.4s]     normaliz 350 / 476 (1537.8s)
+[ 1897.5s]     normaliz 400 / 476 (1538.0s)
+[ 1897.6s]     normaliz 450 / 476 (1538.1s)
+[ 1897.7s]   normaliz volumes done (1538.2s)
+[ 1897.7s] 2.6 non-simplex cell volumes (both) agree                  PASS  deep: 252 cells x 81 pts x vol 1894104; shallow: 224 cells x 18 pts x vol 729
+[ 1897.7s] 2.7 centres pairwise distinct modulo K12 (all listed types) NOT RUN  476 centres, 0 duplicates (partial: a centres file is missing)
+[ 1897.7s] 2.8 sum of normalised volumes = 12! = 479001600            NOT RUN  partial sum without missing file = 477477504
+[ 1897.7s]   Rd2 = 8/3 (types ['deep']), Rs2 = 56/27
+[ 1897.7s] 2.9 every deep centre (r2 = Rd2 = 8/3) lies in K12* (G12 z integral) PASS  
+[ 1897.7s] 3.0 c_(b13+b14) = c13 + c14 (exact)                        PASS  
+[ 1897.7s]   enumerator K12* (Gram G12^-1): ||G - R^T R||_F <= 1.29e-15, lam_min >= 0.06852, max induced error 5.32e-14 (margin 1e-06) OK
+[ 1898.0s]   b13      dist(c,K12*)^2 = 2351/3600 (~0.653056), 1361 candidates; delta0 = 3156713/3906250; Bnd <= 8918053885383597814529647234616719018840483/2610683441162109375000000000000000000000000 (~3.415984)
+[ 1898.0s]   b14      dist(c,K12*)^2 = 2351/3600 (~0.653056), 183 candidates; delta0 = 3156713/3906250; Bnd <= 8918053885383597814529647234616719018840483/2610683441162109375000000000000000000000000 (~3.415984)
+[ 1898.2s]   b13+b14  dist(c,K12*)^2 = 2351/3600 (~0.653056), 610 candidates; delta0 = 3156713/3906250; Bnd <= 8918053885383597814529647234616719018840483/2610683441162109375000000000000000000000000 (~3.415984)
+[ 1898.2s] 3.1 U0 = 4(max_l Bnd + tau2/12) <= dcert U                 PASS  U0 = 9712136765403739416092147234616719018840483/652670860290527343750000000000000000000000 ~ 14.880604, U = 149/10
+[ 1898.2s] 3.2 Lw > U                                                 PASS  Lw = 77/5
+[ 1898.2s] 3.3 cutoff >= (sqrt Lw + sqrt U)^2 (exact)                 PASS  cutoff 61, (sqrtLw+sqrtU)^2 ~ 60.595874
+[ 1898.2s] 4.0 dcert n = 14, gram == lattice gram, sub == lattice sub PASS  n True gram True sub True
+[ 1898.2s] 4.1 dcert index = |det sub|                                PASS  index 3720087
+[ 1898.7s] 4.2 every certificate valid (mu>=0, h integral, v in Gamma\{0}, t>0, (2t)^2>=Lw w.w) PASS  2637 certs, 0 invalid  (0.5s)
+[ 1898.7s]   enumerator Gamma14: ||G - R^T R||_F <= 1.22e-14, lam_min >= 0.8851, max induced error 8.52e-13 (margin 1e-06) OK
+[ 1898.8s] 4.3 completeness: certificate for v or -v for all nonzero v in Gamma, v.v < cutoff PASS  5274 vectors enumerated (2637 up to sign), 0 missing
+
+====================================================================================================
+CHECK 0 claim file                                         PASS
+CHECK 1 lattice14 (Gram, Schur complement, sub, colours)   PASS
+CHECK 2 K12 Delaunay certificate (Lemma B)                 NOT RUN
+CHECK 3 diameter bound (Lemmas C, D)                       PASS
+CHECK 4 separation certificate (FORMATS part 2)            PASS
+OVERALL: INCOMPLETE (no failures; some checks not run)   (1898.8s)
+rc=2

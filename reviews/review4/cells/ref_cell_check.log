@@ -1,0 +1,4 @@
+cell 252 vertices 18 facets 729 sizes {12: 729} ridge multiplicities {2: 4374} simplices 729 own normalised volume 729 time 0s
+lrs *Volume=3/1971200 -> normalised 729
+cell 0 vertices 81 facets 18774 sizes {30: 270, 12: 17064, 18: 1440} ridge multiplicities {2: 267624} simplices 2557530 own normalised volume 1894104 time 1145s
+lrs *Volume=2923/739200 -> normalised 1894104

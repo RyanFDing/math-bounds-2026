@@ -1,0 +1,9 @@
+exact vs float enumeration agree on 20 random centres
+perturbed deep centre: #inside = 27  nP = 0
+negative tests behave as required
+orbit r2 8/3 size 252 checked 252 (n_inside, nP, rank, interior, in_dual, normvol if simplex): {(0, 81, 12, True, True, None): 252}
+orbit r2 52/25 size 108864 checked 300 (n_inside, nP, rank, interior, in_dual, normvol if simplex): {(0, 13, 12, True, False, Fraction(5, 1)): 300}
+orbit r2 56/27 size 326592 checked 300 (n_inside, nP, rank, interior, in_dual, normvol if simplex): {(0, 13, 12, False, False, Fraction(3, 1)): 300}
+orbit r2 2 size 224 checked 224 (n_inside, nP, rank, interior, in_dual, normvol if simplex): {(0, 18, 12, True, True, None): 224}
+r2 8/3 : orbit == {cosets with min norm r2}: True 252 252
+r2 2 : orbit == {cosets with min norm r2}: True 224 224

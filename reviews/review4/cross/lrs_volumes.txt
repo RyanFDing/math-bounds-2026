@@ -1,0 +1,13 @@
+# lrs volume runs (lattice coordinates; normalised volume = 12! * Volume)
+## orb0.ext
+*lrs:lrslib v.7.1 2021.6.2(64bit,lrslong.h,hybrid arithmetic)
+*lrs:lrslib v.7.1 2021.6.2(128bit,lrslong.h,hybrid arithmetic)
+*Volume=2923/739200 
+*Totals: facets=18774 bases=1596601
+*lrs:lrslib v.7.1 2021.6.2(128bit,lrslong.h,hybrid arithmetic)
+## orb3.ext
+*lrs:lrslib v.7.1 2021.6.2(64bit,lrslong.h,hybrid arithmetic)
+*lrs:lrslib v.7.1 2021.6.2(128bit,lrslong.h,hybrid arithmetic)
+*Volume=3/1971200 
+*Totals: facets=729 bases=243
+*lrs:lrslib v.7.1 2021.6.2(128bit,lrslong.h,hybrid arithmetic)

@@ -1,0 +1,16 @@
+01_gram_perturbed | OVERALL: FAIL   (0.0s) | 1.2,1.3,1.4,1.5,1.8,OVERALL:
+02_wrong_colours | OVERALL: FAIL   (0.0s) | 0.0,1.7,OVERALL:
+03_sub_row_changed | OVERALL: FAIL   (1.3s) | 1.7,4.1,4.2,4.3,OVERALL:
+04_cert_removed | OVERALL: FAIL   (1.4s) | 4.3,OVERALL:
+05_mu_negative | OVERALL: FAIL   (1.4s) | 4.2,4.3,OVERALL:
+06_centre_moved | OVERALL: FAIL   (365.4s) | 2.4,2.5b,OVERALL:
+07_centre_duplicated | OVERALL: FAIL   (369.4s) | 2.7,OVERALL:
+08_shallow_centre_removed | OVERALL: INCOMPLETE (no failures; some checks not run)   (35 | 
+09_Lw_below_U | OVERALL: FAIL   (1.3s) | 3.2,OVERALL:
+10_cutoff_too_small | OVERALL: FAIL   (1.3s) | 3.3,OVERALL:
+11_tau2_changed | OVERALL: FAIL   (0.7s) | 1.5,OVERALL:
+12_deep_centre_outside_dual | OVERALL: FAIL   (358.9s) | 2.4,2.5b,2.9,OVERALL:
+13_cert_v_not_in_Gamma | OVERALL: FAIL   (1.3s) | 4.2,4.3,OVERALL:
+14_U_below_U0 | OVERALL: FAIL   (0.7s) | 3.1,OVERALL:
+15_layer_gram_changed | OVERALL: FAIL   (0.8s) | 1.4,1.5,OVERALL:
+16_deep_r2_wrong | OVERALL: FAIL   (0.4s) | 2.5b,OVERALL:

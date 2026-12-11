@@ -1,0 +1,5 @@
+|K12*/K12| = 729
+coset min norms (min norm: #cosets): {'0': 1, '4/3': 252, '2': 224, '8/3': 252}
+#minimal vectors per coset by min norm: {'0': [1], '4/3': [3], '8/3': [81], '2': [18]}
+dist^2 = 2 : (|P_z|, rank, z in int conv P_z, #inside) -> {(18, 12, True, 0): 224}
+dist^2 = 8/3 : (|P_z|, rank, z in int conv P_z, #inside) -> {(81, 12, True, 0): 252}

@@ -1,0 +1,3 @@
+07_centre_duplicated | checks 0,1,2 | rc 1 | OVERALL: FAIL   (369.4s) | expected: 2.7 distinct mod K12 (and 2.8) | failed: 2.7 centres pairwise distinct modulo K12 (all listed types);OVERALL: FAIL   (369.4s)
+12_deep_centre_outside_dual | checks 0,1,2 | rc 1 | OVERALL: FAIL   (358.9s) | expected: 2.9 deep in K12* (and 2.4) | failed: 2.4 [deep] no lattice point strictly inside any sphere (i) F;2.5b [deep] cells with < 13 points or zero simplex det (do n;2.9 every deep centre (r2 = Rd2 = 8/3) lies in K12* (G12 z i;OVERALL: FAIL   (358.9s)
+16_deep_r2_wrong | checks 0,1,2 | rc 1 | OVERALL: FAIL   (0.4s) | expected: 2.4 (point counts / no exact points) | failed: 2.5b [deep] cells with < 13 points or zero simplex det (do n;OVERALL: FAIL   (0.4s)

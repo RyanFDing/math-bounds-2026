@@ -1,0 +1,4 @@
+K12* vectors with 0 < norm <= 4/3: 756 norms: ['4/3']
+b13 min 2351/3600 0.6530555555555555 #minimisers 1 #pts<=1 57 nodes 194993 next 2651/3600
+b14 min 2351/3600 0.6530555555555555 #minimisers 1 #pts<=1 57 nodes 250864 next 2651/3600
+b13+b14 min 2351/3600 0.6530555555555555 #minimisers 1 #pts<=1 57 nodes 668613 next 2651/3600

@@ -1,0 +1,8 @@
+# enum.c summary: idx type nlt neq rank absdet minQ nvisit -> tally (type nlt neq rank absdet minQ)
+    252 0 0 81 12 0 24
+    224 1 0 18 12 0 18
+ 326592 2 0 13 12 3 168
+ 108864 3 0 13 12 5 468
+b00dd3564344872fd9f7f59533dac9420e06d0e209243287b56975905e9b60fe  all.out
+f04d541da758c6390b072a7f377dfe1ae67b6a9bd4002ba4d718429349670a82  all.bin
+75dd9334346c4b98617b3c9e42759ab699aca1924ab85a9e6d4e0cf883d205df  centres.txt

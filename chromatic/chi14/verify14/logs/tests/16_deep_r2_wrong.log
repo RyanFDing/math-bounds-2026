@@ -1,0 +1,77 @@
+[    0.0s] verify14: claim = /home/user/idea-loop/r12/verify14/tests/16_deep_r2_wrong/claim14.json, checks = [0, 1, 2], vol = own
+[    0.0s] 0.0 claim14: n = 14, colours = 3720087, U_used/Lw/cutoff = dcert values PASS  
+[    0.0s] 1.0 lattice n = 14, gram 14x14                             PASS  
+[    0.0s] 1.1 gram symmetric (exact)                                 PASS  
+[    0.0s] 1.2 gram positive definite (exact LDL pivots > 0)          PASS  
+[    0.0s] 1.3 leading 12x12 block == k12_holes gram                  PASS  
+[    0.0s] 1.4 Schur complement = tau2[[1,-1/2],[-1/2,1]], tau2 > 0   PASS  tau2 = 73/20
+[    0.0s] 1.5 tau2 equals lattice14.tau2 and claim14.tau2            PASS  lattice 73/20 claim 73/20
+[    0.0s] 1.6 sub: 14 integer rows of length 14                      PASS  
+[    0.0s] 1.7 |det sub| = colours = 3720087                          PASS  |det sub| = 3720087, claim 3720087, lattice 3720087
+[    0.0s] 1.8 (info) lattice14 c13, c14 equal G12^-1 G[0..11][l]     PASS  
+[    0.0s] 2.0 K12 gram 12x12 integral symmetric                      PASS  
+[    0.0s] 2.1 det K12 gram = 729                                     PASS  det = 729
+[    0.0s]   enumerator K12: ||G - R^T R||_F <= 1.61e-15, lam_min >= 0.09923, max induced error 8.11e-14 (margin 1e-06) OK
+[    0.2s] 2.2 (sanity) K12 min norm = 4                              PASS  min 4, #norm-4 vectors 756
+[    0.2s] 2.3 Hadamard bounds for modular determinants < p/2 (lifts exact) PASS  det bound 3.704e+04, cofactor bound 2.342e+04, p/2 = 1073741823
+[    0.2s]   type deep: 252 centres, r2 = 5/2, den = 3
+[    0.2s]   enumerator K12 (r2=5/2): ||G - R^T R||_F <= 1.61e-15, lam_min >= 0.09923, max induced error 5.68e-14 (margin 1e-06) OK
+[    0.2s] 2.4 [deep] no lattice point strictly inside any sphere (i) PASS  252 centres, 0 violations (first: [])
+[    0.2s] 2.5 [deep] point counts at r2                              PASS  distribution {0: 252}
+[    0.2s] 2.5b [deep] cells with < 13 points or zero simplex det (do not span) FAIL  252
+[    0.2s]     simplex-type volume so far 0 (0 13-point cells, 0.0s)
+[    0.2s]   type shallow: 224 centres, r2 = 2, den = 3
+[    0.2s]   enumerator K12 (r2=2): ||G - R^T R||_F <= 1.61e-15, lam_min >= 0.09923, max induced error 4.86e-14 (margin 1e-06) OK
+[    0.2s] 2.4 [shallow] no lattice point strictly inside any sphere (i) PASS  224 centres, 0 violations (first: [])
+[    0.2s] 2.5 [shallow] point counts at r2                           PASS  distribution {18: 224}
+[    0.2s]     simplex-type volume so far 0 (0 13-point cells, 0.0s)
+[    0.8s]   type simplex_den9: 326592 centres, r2 = 56/27, den = 9
+[    0.8s]   enumerator K12 (r2=56/27): ||G - R^T R||_F <= 1.61e-15, lam_min >= 0.09923, max induced error 4.98e-14 (margin 1e-06) OK
+[    1.1s]     simplex_den9: 20000 / 326592 centres done (0.3s)
+[    1.4s]     simplex_den9: 40000 / 326592 centres done (0.6s)
+[    1.6s]     simplex_den9: 60000 / 326592 centres done (0.8s)
+[    1.8s]     simplex_den9: 80000 / 326592 centres done (1.1s)
+[    2.1s]     simplex_den9: 100000 / 326592 centres done (1.3s)
+[    2.3s]     simplex_den9: 120000 / 326592 centres done (1.6s)
+[    2.6s]     simplex_den9: 140000 / 326592 centres done (1.8s)
+[    2.8s]     simplex_den9: 160000 / 326592 centres done (2.0s)
+[    3.0s]     simplex_den9: 180000 / 326592 centres done (2.3s)
+[    3.3s]     simplex_den9: 200000 / 326592 centres done (2.5s)
+[    3.5s]     simplex_den9: 220000 / 326592 centres done (2.7s)
+[    3.7s]     simplex_den9: 240000 / 326592 centres done (2.9s)
+[    3.9s]     simplex_den9: 260000 / 326592 centres done (3.2s)
+[    4.1s]     simplex_den9: 280000 / 326592 centres done (3.4s)
+[    4.4s]     simplex_den9: 300000 / 326592 centres done (3.6s)
+[    4.6s]     simplex_den9: 320000 / 326592 centres done (3.8s)
+[    4.6s]     simplex_den9: 326592 / 326592 centres done (3.9s)
+[    4.6s] 2.4 [simplex_den9] no lattice point strictly inside any sphere (i) PASS  326592 centres, 0 violations (first: [])
+[    4.6s] 2.5 [simplex_den9] point counts at r2                      PASS  distribution {13: 326592}
+[    4.6s]     simplex-type volume so far 979776 (326592 13-point cells, 3.9s)
+[    4.9s]   type simplex_den15: 108864 centres, r2 = 52/25, den = 15
+[    4.9s]   enumerator K12 (r2=52/25): ||G - R^T R||_F <= 1.61e-15, lam_min >= 0.09923, max induced error 4.99e-14 (margin 1e-06) OK
+[    5.1s]     simplex_den15: 20000 / 108864 centres done (0.2s)
+[    5.4s]     simplex_den15: 40000 / 108864 centres done (0.5s)
+[    5.6s]     simplex_den15: 60000 / 108864 centres done (0.7s)
+[    5.8s]     simplex_den15: 80000 / 108864 centres done (0.9s)
+[    6.0s]     simplex_den15: 100000 / 108864 centres done (1.1s)
+[    6.1s]     simplex_den15: 108864 / 108864 centres done (1.2s)
+[    6.1s] 2.4 [simplex_den15] no lattice point strictly inside any sphere (i) PASS  108864 centres, 0 violations (first: [])
+[    6.1s] 2.5 [simplex_den15] point counts at r2                     PASS  distribution {13: 108864}
+[    6.1s]     simplex-type volume so far 1524096 (108864 13-point cells, 1.2s)
+[    6.2s] 2.5c non-simplex cells affinely span R^12 (ii)             PASS  224 of 224
+[    6.2s]     own triangulation shallow#0: 18 points, vol 729, 243 simplices (cone check 729)
+[    6.3s]   own volumes: 1 triangulations, 223 cells via verified affine |det|=1 bijections (0.1s)
+[    6.3s] 2.6 non-simplex cell volumes (own) agree                   PASS  shallow: 224 cells x 18 pts x vol 729
+[    6.9s] 2.7 centres pairwise distinct modulo K12 (all listed types) PASS  435932 centres, 0 duplicates
+[    6.9s] 2.8 sum of normalised volumes = 12! = 479001600            FAIL  sum = 1687392 (12! - sum = 477314208)
+[    6.9s]   Rd2 = 5/2 (types ['deep']), Rs2 = 52/25
+[    6.9s] 2.9 every deep centre (r2 = Rd2 = 5/2) lies in K12* (G12 z integral) PASS  
+
+====================================================================================================
+CHECK 0 claim file                                         PASS
+CHECK 1 lattice14 (Gram, Schur complement, sub, colours)   PASS
+CHECK 2 K12 Delaunay certificate (Lemma B)                 FAIL
+failed sub-checks:
+    2.5b [deep] cells with < 13 points or zero simplex det (do not span) -- 252
+    2.8 sum of normalised volumes = 12! = 479001600 -- sum = 1687392 (12! - sum = 477314208)
+OVERALL: FAIL   (6.9s)

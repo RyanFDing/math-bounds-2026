@@ -1,0 +1,11 @@
+simplex-cell facets 5660928
+deep cells 252 facets 4731048 (simplicial per cell 17064, other 1710)
+shallow cells 224 facets 163296 (simplicial per cell 729, other 0)
+total simplicial facets 10124352
+simplicial facet classes 5062176 multiplicity histogram {2: 5062176}
+non-simplicial facet classes 215460 multiplicity histogram {2: 215460}
+FACE-TO-FACE PASS
+
+real	1m49.922s
+user	0m53.661s
+sys	0m19.940s

@@ -1,0 +1,12 @@
+{
+ "colours": 3720087,
+ "n": 14,
+ "lattice": "lattice14.json",
+ "dcert": "dcert14.json",
+ "k12_holes": "k12_holes.json",
+ "gram12_note": "gram12 = leading 12x12 block of lattice14.json gram; must equal k12_holes.json gram",
+ "tau2": "73/20",
+ "U_used": "149/10",
+ "Lw": "77/5",
+ "cutoff": "61"
+}

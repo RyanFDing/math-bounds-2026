@@ -1,0 +1,10 @@
+producer type deep r2 8/3 den 3 rows 252
+producer type shallow r2 2 den 3 rows 224
+producer type simplex_den9 r2 56/27 den 9 rows 326592
+producer type simplex_den15 r2 52/25 den 15 rows 108864
+search classes: listed with same r2: 615  defects: 0
+orbit r2 8/3 size 252 not in producer list with same r2: 0
+orbit r2 52/25 size 108864 not in producer list with same r2: 0
+orbit r2 56/27 size 326592 not in producer list with same r2: 0
+orbit r2 2 size 224 not in producer list with same r2: 0
+producer centres total 435932 ; producer centres not in my orbits: 0

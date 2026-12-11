@@ -1,0 +1,6 @@
+orbit 0 r2 8/3 den 3 size 252 nP 81 normvol 1894104 t 37.9
+orbit 1 r2 52/25 den 15 size 108864 nP 13 normvol 5 t 38.6
+orbit 2 r2 56/27 den 9 size 326592 nP 13 normvol 3 t 40.9
+orbit 3 r2 2 den 3 size 224 nP 18 normvol 729 t 40.9
+found classes per orbit: {0: 252, 1: 64, 2: 77, 3: 222}
+sum |orbit| * normvol = 479001600  12! = 479001600  equal: True

@@ -1,0 +1,28 @@
+[    0.0s] verify14: claim = /home/user/idea-loop/r12/verify14/tests/11_tau2_changed/claim14.json, checks = [0, 1, 3], vol = own
+[    0.0s] 0.0 claim14: n = 14, colours = 3720087, U_used/Lw/cutoff = dcert values PASS  
+[    0.0s] 1.0 lattice n = 14, gram 14x14                             PASS  
+[    0.0s] 1.1 gram symmetric (exact)                                 PASS  
+[    0.0s] 1.2 gram positive definite (exact LDL pivots > 0)          PASS  
+[    0.0s] 1.3 leading 12x12 block == k12_holes gram                  PASS  
+[    0.0s] 1.4 Schur complement = tau2[[1,-1/2],[-1/2,1]], tau2 > 0   PASS  tau2 = 73/20
+[    0.0s] 1.5 tau2 equals lattice14.tau2 and claim14.tau2            FAIL  lattice 37/10 claim 37/10
+[    0.0s] 1.6 sub: 14 integer rows of length 14                      PASS  
+[    0.0s] 1.7 |det sub| = colours = 3720087                          PASS  |det sub| = 3720087, claim 3720087, lattice 3720087
+[    0.0s] 1.8 (info) lattice14 c13, c14 equal G12^-1 G[0..11][l]     PASS  
+[    0.0s]   (check 2 skipped: using declared Rd2 = 8/3, Rs2 = 52/25)
+[    0.0s] 3.0 c_(b13+b14) = c13 + c14 (exact)                        PASS  
+[    0.0s]   enumerator K12* (Gram G12^-1): ||G - R^T R||_F <= 1.29e-15, lam_min >= 0.06852, max induced error 5.32e-14 (margin 1e-06) OK
+[    0.5s]   b13      dist(c,K12*)^2 = 2351/3600 (~0.653056), 1361 candidates; delta0 = 3156713/3906250; Bnd <= 8918053885383597814529647234616719018840483/2610683441162109375000000000000000000000000 (~3.415984)
+[    0.5s]   b14      dist(c,K12*)^2 = 2351/3600 (~0.653056), 183 candidates; delta0 = 3156713/3906250; Bnd <= 8918053885383597814529647234616719018840483/2610683441162109375000000000000000000000000 (~3.415984)
+[    0.7s]   b13+b14  dist(c,K12*)^2 = 2351/3600 (~0.653056), 610 candidates; delta0 = 3156713/3906250; Bnd <= 8918053885383597814529647234616719018840483/2610683441162109375000000000000000000000000 (~3.415984)
+[    0.7s] 3.1 U0 = 4(max_l Bnd + tau2/12) <= dcert U                 PASS  U0 = 9712136765403739416092147234616719018840483/652670860290527343750000000000000000000000 ~ 14.880604, U = 149/10
+[    0.7s] 3.2 Lw > U                                                 PASS  Lw = 77/5
+[    0.7s] 3.3 cutoff >= (sqrt Lw + sqrt U)^2 (exact)                 PASS  cutoff 61, (sqrtLw+sqrtU)^2 ~ 60.595874
+
+====================================================================================================
+CHECK 0 claim file                                         PASS
+CHECK 1 lattice14 (Gram, Schur complement, sub, colours)   PASS
+CHECK 3 diameter bound (Lemmas C, D)                       PASS
+failed sub-checks:
+    1.5 tau2 equals lattice14.tau2 and claim14.tau2 -- lattice 37/10 claim 37/10
+OVERALL: FAIL   (0.7s)

@@ -1,0 +1,52 @@
+[    0.0s] verify14: claim = /home/user/idea-loop/r12/records/chi14/claim14.json, checks = [2], vol = both
+[    0.0s] 1.0 lattice n = 14, gram 14x14                             PASS  
+[    0.0s] 1.1 gram symmetric (exact)                                 PASS  
+[    0.0s] 1.2 gram positive definite (exact LDL pivots > 0)          PASS  
+[    0.0s] 1.3 leading 12x12 block == k12_holes gram                  PASS  
+[    0.0s] 1.4 Schur complement = tau2[[1,-1/2],[-1/2,1]], tau2 > 0   PASS  tau2 = 73/20
+[    0.0s] 1.5 tau2 equals lattice14.tau2 and claim14.tau2            PASS  lattice 73/20 claim 73/20
+[    0.0s] 1.6 sub: 14 integer rows of length 14                      PASS  
+[    0.0s] 1.7 |det sub| = colours = 3720087                          PASS  |det sub| = 3720087, claim 3720087, lattice 3720087
+[    0.0s] 1.8 (info) lattice14 c13, c14 equal G12^-1 G[0..11][l]     PASS  
+[    0.0s] 2.0 K12 gram 12x12 integral symmetric                      PASS  
+[    0.0s] 2.1 det K12 gram = 729                                     PASS  det = 729
+[    0.0s]   enumerator K12: ||G - R^T R||_F <= 1.61e-15, lam_min >= 0.09923, max induced error 8.11e-14 (margin 1e-06) OK
+[    0.2s] 2.2 (sanity) K12 min norm = 4                              PASS  min 4, #norm-4 vectors 756
+[    0.3s] 2.3 Hadamard bounds for modular determinants < p/2 (lifts exact) PASS  det bound 5.455e+04, cofactor bound 3.341e+04, p/2 = 1073741823
+[    0.3s]   type deep: 252 centres, r2 = 8/3, den = 3
+[    0.3s]   enumerator K12 (r2=8/3): ||G - R^T R||_F <= 1.61e-15, lam_min >= 0.09923, max induced error 5.95e-14 (margin 1e-06) OK
+[    1.4s] 2.4 [deep] no lattice point strictly inside any sphere (i) PASS  252 centres, 0 violations (first: [])
+[    1.4s] 2.5 [deep] point counts at r2                              PASS  distribution {81: 252}
+[    1.4s]     simplex-type volume so far 0 (0 13-point cells, 1.1s)
+[    1.4s]   type shallow: 224 centres, r2 = 2, den = 3
+[    1.4s]   enumerator K12 (r2=2): ||G - R^T R||_F <= 1.61e-15, lam_min >= 0.09923, max induced error 4.86e-14 (margin 1e-06) OK
+[    1.4s] 2.4 [shallow] no lattice point strictly inside any sphere (i) PASS  224 centres, 0 violations (first: [])
+[    1.4s] 2.5 [shallow] point counts at r2                           PASS  distribution {18: 224}
+[    1.4s]     simplex-type volume so far 0 (0 13-point cells, 0.0s)
+[    1.4s] 2.4 [simplex] centres file k12_simplex9.txt.xz present     NOT RUN  file missing
+[    1.4s] 2.5c non-simplex cells affinely span R^12 (ii)             PASS  476 of 476
+[  118.7s]     own triangulation deep#0: 81 points, vol 1894104, 1590621 simplices (cone check 1894104)
+[  238.2s]     own triangulation deep#72: 81 points, vol 1894104, 1590378 simplices (cone check 1894104)
+[  347.9s]     own triangulation shallow#0: 18 points, vol 729, 243 simplices (cone check 729)
+[  348.0s]   own volumes: 3 triangulations, 473 cells via verified affine |det|=1 bijections (346.6s)
+[  649.7s]     normaliz 50 / 476 (301.7s)
+[  950.7s]     normaliz 100 / 476 (602.7s)
+[ 1248.3s]     normaliz 150 / 476 (900.3s)
+[ 1555.6s]     normaliz 200 / 476 (1207.6s)
+[ 1889.2s]     normaliz 250 / 476 (1541.2s)
+[ 1902.1s]     normaliz 300 / 476 (1554.1s)
+[ 1902.2s]     normaliz 350 / 476 (1554.2s)
+[ 1902.4s]     normaliz 400 / 476 (1554.4s)
+[ 1902.6s]     normaliz 450 / 476 (1554.6s)
+[ 1902.7s]   normaliz volumes done (1554.7s)
+[ 1902.7s] 2.6 non-simplex cell volumes (both) agree                  PASS  deep: 252 cells x 81 pts x vol 1894104; shallow: 224 cells x 18 pts x vol 729
+[ 1902.7s] 2.7 centres pairwise distinct modulo K12 (all listed types) FAIL  476 centres, 0 duplicates (simplex file missing)
+[ 1902.7s] 2.8 sum of normalised volumes = 12! = 479001600            NOT RUN  partial sum without missing file = 477477504
+[ 1902.7s]   Rd2 = 8/3 (types ['deep']), Rs2 = 56/27
+[ 1902.7s] 2.9 every deep centre (r2 = Rd2 = 8/3) lies in K12* (G12 z integral) PASS  
+
+====================================================================================================
+CHECK 2 K12 Delaunay certificate (Lemma B)                 NOT RUN
+failed sub-checks:
+    2.7 centres pairwise distinct modulo K12 (all listed types) -- 476 centres, 0 duplicates (simplex file missing)
+OVERALL: FAIL   (1902.7s)
