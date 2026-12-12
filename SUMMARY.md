@@ -19,21 +19,23 @@ The 28,812 proof replaces the 10-dimensional cell with a 9-dimensional one throu
 ## Van der Waerden numbers W(r,3)
 **The question.** What is the longest stretch 1, 2, ..., n that can be coloured with r colours so that no three equally spaced numbers (like 5, 9, 13) all get the same colour?
 
-**What we found.** Explicit colourings longer than the best published ones we know. (For r = 14 to 16 the previous values come from the authors' data repository, and the convention of each cited value is still to be confirmed. For r = 23 and 24 nothing is published, so we compare with what the same product rule gives from the published colourings.)
+**What we found.** Explicit colourings for r = 11 to 17, 23 and 24, verified by us and by two outside groups. Correction (2026-12-12): other groups found long colourings in the same weeks, so only two of these are records: r = 15 (4091, one more than A. Lodha's 4090) and r = 24 (12339). r = 14 ties S. Schubr's 2717; the others are below the best known values.
 
-| colours r | our length | previous best (see note) | gain |
+| colours r | our length | best known, read 2026-12-12 | status |
 |---|---|---|---|
-| 11 | 1217 | 1193 | +2.0% |
-| 14 | 2717 | 2461 | +10.4% |
-| 15 | **4091** | 2776 | **+47.4%** |
-| 16 | 4113 | 3237 | +27.1% |
-| 17 | 4222 | 3620 | +16.6% |
-| 23 | 12273 | 8328 (implied by the published 15-colour record) | +47.4% |
-| 24 | 12339 | 9711 (implied by the published 16-colour record) | +27.1% |
+| 11 | 1217 | 1298 (Lodha) | below |
+| 14 | 2717 | 2717 (Schubr) | tie |
+| 15 | **4091** | 4090 (Lodha) | **record, +1** |
+| 16 | 4113 | 4137 (Lodha) | below |
+| 17 | 4222 | 4271 (Lodha) | below |
+| 23 | 12273 | 12275 (Schubr) | below |
+| 24 | **12339** | 9750 (Schubr) | **record** |
+
+Sources: Lodha, Zenodo 10.5281/zenodo.25082920; Schubr, Zenodo 10.5281/zenodo.25103543; IRSI tables (irsi.ai/tables.html) list W(11,3) > 1292.
 
 **How.** Colour the numbers mod 2045 = 5 × 409 so that the colouring is unchanged when you multiply by 1486, which shrinks 2045 unknowns to 65. A search then finds a 15-colouring with no bad triple, and writing it out twice gives length 4090. For 16 and 17 colours, the pattern continues past 4090 and one or two extra colours are used to break the only bad triples that remain. This is close in spirit to the classical cyclic constructions (Rabung; the "cyclic zipper" of Herwig, Heule, van Lambalgen and van Maaren). What is new, as far as we know (a check of the older literature is still open), is the many colours, the composite modulus with free orbit colours, and the spare-colour extension. A simple counting argument shows that this particular symmetric cell cannot work with 14 colours.
 
-**Checked by.** The repository's checker programs, a checker written by a separate agent (for r ≤ 15), and the Lean 4 theorem prover for r = 11 to 17. The r = 23 and 24 colourings follow from the 15- and 16-colour ones by a simple product rule and were checked by scripts only. The kernel-checked theorem states that no three equally spaced positions share a colour. The proofs use no `native_decide` and no extra axioms, and the whole build takes under 2 minutes.
+**Checked by.** Two outside groups (Younes Mouhib; Roldán-Pensado, Raggi and Garibay), each with their own code, found the colourings valid. Also: the repository's checker programs, a checker written by a separate agent (for r ≤ 15), and the Lean 4 theorem prover for r = 11 to 17. The r = 23 and 24 colourings follow from the 15- and 16-colour ones by a simple product rule and were checked by scripts only. The kernel-checked theorem states that no three equally spaced positions share a colour. The proofs use no `native_decide` and no extra axioms, and the whole build takes under 2 minutes.
 
 ## A small bonus: 48 lines in C^6
 48 unit vectors in 6-dimensional complex space whose pairwise overlaps are all at most √7/6 ≈ 0.44096. They come from Gauss sums over the field with 7 elements plus the standard basis, and they have a symmetry group of order 252. The best value in the public "Game of Sloanes" table was 0.46254, and the best one we found anywhere was 0.46205. The construction belongs to a known family of character-sum codebooks; what is new is only that this member beats every value we found for this cell. Nothing has been submitted to the table yet.

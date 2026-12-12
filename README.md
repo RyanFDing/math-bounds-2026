@@ -14,13 +14,13 @@ Four problems, each with a stored certificate that a short program (or the Lean 
 
 | Problem | Previous best (source) | Ours | % change | How verified |
 |---|---|---|---|---|
-| W(11,3) > n | 1193 (Mouhib, GitHub reading of 5 Dec 2026; arXiv 2611.22205) | **1217** | +2.0% | 3 exact checkers; Lean kernel |
-| W(14,3) > n | 2461 (Roldan-Pensado, Raggi, Garibay; mraggi/sidon-ramsey-verification @ 6f26072) | **2717** | +10.4% | 3 exact checkers; Lean kernel |
-| W(15,3) > n | 2776 (same) | **4091** | +47.4% | 3 exact checkers; Lean kernel |
-| W(16,3) > n | 3237 (same) | **4113** | +27.1% | 3 exact checkers; Lean kernel |
-| W(17,3) > n | 3620 (Mouhib; the 2611.41715 paper has 3602) | **4222** | +16.6% | 3 exact checkers; Lean kernel |
-| W(23,3) > n | none published; 8328 follows from the 2776 record by the product rule | 12273 (product of our 15-colouring) | +47.4% vs 8328 | 3 exact checkers (no Lean file) |
-| W(24,3) > n | none published; 9711 follows from the 3237 record by the product rule | 12339 (product of our 16-colouring) | +27.1% vs 9711 | 3 exact checkers (no Lean file) |
+| W(11,3) > n | 1298 (A. Lodha, Zenodo 10.5281/zenodo.25082920, 2026-12-11); IRSI lists 1292 (irsi.ai/tables.html) | 1217 | below best known | 3 exact checkers; Lean kernel; outside checks (see below) |
+| W(14,3) > n | 2717 (S. Schubr, Zenodo 10.5281/zenodo.25103543; first posted 2026-12-03) | 2717 | ties best known | 3 exact checkers; Lean kernel; outside checks |
+| W(15,3) > n | 4090 (A. Lodha, Zenodo 10.5281/zenodo.25082920, posted hours before ours) | **4091** | **best known, +1** | 3 exact checkers; Lean kernel; outside checks |
+| W(16,3) > n | 4137 (A. Lodha, same record) | 4113 | below best known | 3 exact checkers; Lean kernel; outside checks |
+| W(17,3) > n | 4271 (A. Lodha, same record) | 4222 | below best known | 3 exact checkers; Lean kernel; outside checks |
+| W(23,3) > n | 12275 (S. Schubr, Zenodo 10.5281/zenodo.25103543) | 12273 (product of our 15-colouring) | below best known | 3 exact checkers (no Lean file) |
+| W(24,3) > n | 9750 (S. Schubr, same record) | **12339** (product of our 16-colouring) | **best known we are aware of, +26.6%** | 3 exact checkers (no Lean file) |
 | chi(R^10) <= | 31213 (Pullagurla / Decomposition.ai, Zenodo 10.5281/zenodo.24524903, 2026-11-25, unrefereed); 45619 before that (Ivanov-Glushkova, arXiv 2609.20436) | **21609** | -30.8% vs 31213 (-52.6% vs 45619) | exact rational certificates; independent verifier; 12.2M-vertex list checked by adjacency closure (the list itself is not in this repo, see chromatic/) |
 | chi(R^10) <= | same | **28812** | -7.7% vs 31213 (-36.8% vs 45619) | exact rational certificates; independent verifier; lrs enumeration; adversarial review (reviews/review) |
 | chi(R^11) <= **(UNREVIEWED)** | 137781 (Pullagurla / Decomposition.ai, Zenodo 10.5281/zenodo.24533701, unrefereed) | **115248** | -16.4% vs 137781 | exact checker (chromatic/chrom/verify3) passes; AI-run adversarial review HOLDS (reviews/review3: own BFS + mplrs, identical 11,416,296-vertex sets); no outside human check yet; builds on the 28812 lattice |
@@ -34,6 +34,10 @@ Four problems, each with a stored certificate that a short program (or the Lean 
 | Sloanes 6x41 | 0.429285690511 (PR 29) | 0.428957372233 | -0.08% | exact checker |
 
 Nine more Game of Sloanes cells (3x24, 3x34, 3x48, 6x19, 6x24, 6x39, 7x19, 7x21, 7x29) are in `sloanes/records/gos/`, with margins in `sloanes/gos/independent_check.md`.
+
+**W(r,3) correction, 2026-12-12.** An earlier version of this table compared against out-of-date values and called all seven W(r,3) bounds records. Thanks to Edgardo Roldán-Pensado, Miguel Raggi and Tania Garibay, who pointed this out; the table above now uses the best values we know of (read 2026-12-12). Several other groups (Lodha, Schubr, Horton; see arXiv:2611.41715v2) found long W(r,3) colourings in the same weeks. Our records here are W(15,3) > 4091 and W(24,3) > 12339.
+
+**Outside verification.** Younes Mouhib checked all 26 colouring files at commit ff75331 (including 11, 14, 15, 16 and 17 colours) with his own verifiers (repository hj-vdw-reproducibility) and found them valid. Roldán-Pensado, Raggi and Garibay checked the five main colourings (r = 11, 14, 15, 16, 17) on 2026-12-10 with two brute-force checkers of their own and found all five valid. These are the first checks by people outside this project; they cover the W(r,3) colourings only.
 
 Notes on the table. Percent = (ours - previous) / previous. "Previous best" is the best value the authors of this repo could find on GitHub or Zenodo on 5-8 December 2026; arXiv was not reachable from the machines that ran the searches, and a newer value may exist. For r = 14 to 16 the convention of each cited value has not been confirmed. Nothing here has been submitted to any list, board or journal.
 
