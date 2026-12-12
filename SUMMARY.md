@@ -19,7 +19,7 @@ The 28,812 proof replaces the 10-dimensional cell with a 9-dimensional one throu
 ## Van der Waerden numbers W(r,3)
 **The question.** What is the longest stretch 1, 2, ..., n that can be coloured with r colours so that no three equally spaced numbers (like 5, 9, 13) all get the same colour?
 
-**What we found.** Explicit colourings for r = 11 to 17, 23 and 24, verified by us and by two outside groups. Correction (2026-12-12): other groups found long colourings in the same weeks, so only two of these are records: r = 15 (4091, one more than A. Lodha's 4090) and r = 24 (12339). r = 14 ties S. Schubr's 2717; the others are below the best known values.
+**What we found.** Explicit colourings for r = 11 to 17, 23 and 24, verified by us and by two outside groups. Correction (2026-12-12): other groups found long colourings in the same weeks, so only one of these is a record: r = 15 (4091, one more than A. Lodha's 4090). r = 24 is not: the product rule applied to Lodha's 4137 gives 12411. r = 14 ties S. Schubr's 2717; the others are below the best known values.
 
 | colours r | our length | best known, read 2026-12-12 | status |
 |---|---|---|---|
@@ -29,7 +29,7 @@ The 28,812 proof replaces the 10-dimensional cell with a 9-dimensional one throu
 | 16 | 4113 | 4137 (Lodha) | below |
 | 17 | 4222 | 4271 (Lodha) | below |
 | 23 | 12273 | 12275 (Schubr) | below |
-| 24 | **12339** | 9750 (Schubr) | **record** |
+| 24 | 12339 | 12411 (implied by Lodha's 4137; Schubr posted 9750) | below |
 
 Sources: Lodha, Zenodo 10.5281/zenodo.25082920; Schubr, Zenodo 10.5281/zenodo.25103543; IRSI tables (irsi.ai/tables.html) list W(11,3) > 1292.
 
