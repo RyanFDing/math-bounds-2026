@@ -1,5 +1,7 @@
 # vdw: van der Waerden colourings, W(r,3) > n
 
+**Correction, 2026-12-12.** The earlier claims that these colourings beat the best known values, and that W(23,3) and W(24,3) had no published values, no longer hold. Other groups (Lodha, Schubr, Horton; see arXiv:2611.41715v2) posted long W(r,3) colourings in the same weeks. Only W(15,3) > 4091 is the best known value (one more than Lodha's 4090); W(14,3) > 2717 ties Schubr's 2717; r = 11, 16, 17, 23 and 24 are below the best known values (see the table in the top-level `README.md`). The "previous best" values in this folder (`previous/`, the Caveats below) and all comparisons in `REPORT_focus.md` are out of date.
+
 A witness for W(r,3) > n is a colouring of 1..n with r colours with no monochromatic 3-term arithmetic progression a, a+d, a+2d (d >= 1).
 File format: line 1 `n r 3 3 ... 3`, line 2 the colours of 1..n, one character each (0-9, a-z).
 
@@ -27,4 +29,4 @@ A cyclic 15-colouring of Z_2045 = Z_5 x Z_409, constant on the orbits of the ord
 `python3 -I verify/vdw_verify.py records/W_15_3_n4091.txt` prints `VALID: witness for w(15; 3,...,3) >= 4092`, which is W(15,3) > 4091. Run the same file through `verify/vdw_verify_indep.py` and `verify/vdw_check.py`.
 
 ## Caveats
-"Previous best" is the best value found on GitHub on 2026-12-05 (the verification repo was re-cloned at 6f26072, 28 Nov 2026). The W(11,3) 1193 and W(17,3) 3620 values are the 5 Dec readings of the Mouhib GitHub data and were not re-fetched. W(23,3), W(24,3): no published values; the comparison numbers 8328 and 9711 are three times the previous 15- and 16-colour records (the same product rule).
+"Previous best" is the best value found on GitHub on 2026-12-05 (the verification repo was re-cloned at 6f26072, 28 Nov 2026). The W(11,3) 1193 and W(17,3) 3620 values are the 5 Dec readings of the Mouhib GitHub data and were not re-fetched. W(23,3), W(24,3): the comparison numbers 8328 and 9711 used at the time (three times the then-known 15- and 16-colour values, by the same product rule) are out of date. Best values known on 2026-12-12: W(23,3) > 12275 (Schubr, Zenodo 10.5281/zenodo.25103543) and W(24,3) > 12411 (the product rule applied to Lodha's W(16,3) > 4137, stated in Schubr v11); both are above ours.
