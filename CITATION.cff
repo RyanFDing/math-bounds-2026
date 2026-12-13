@@ -15,4 +15,4 @@ keywords:
   - complex line packings
   - Lean 4
   - computer-assisted proof
-abstract: "Machine-checkable certificates and independent checkers for W(r,3) colourings for r = 11, 14, 15, 16, 17, 23, 24 (of which only W(15,3) > 4091 is the best known value, as of 2026-12-12), the upper bounds chi(R^10) <= 28812 and <= 21609, and a 48-vector packing in C^6 with coherence sqrt(7)/6. Search, code and proofs were produced by AI agents (Anthropic Claude models) directed by the author."
+abstract: "Machine-checkable certificates and independent checkers for W(r,3) colourings for r = 11, 14, 15, 16, 17, 23, 24 (of which W(15,3) > 4091, W(16,3) > 4156, W(17,3) > 4282, W(23,3) > 12291 and W(24,3) > 12468 are the best known values, as of 2026-12-13), the upper bounds chi(R^10) <= 28812 and <= 21609, and a 48-vector packing in C^6 with coherence sqrt(7)/6. Search, code and proofs were produced by AI agents (Anthropic Claude models) directed by the author."

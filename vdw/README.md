@@ -1,5 +1,7 @@
 # vdw: van der Waerden colourings, W(r,3) > n
 
+**New records, 2026-12-13.** `records/W_16_3_n4156.txt`, `records/W_17_3_n4282.txt`, `records/W_23_3_n12291.txt` and `products/W_24_3_n12468_prod16.txt` beat the best known values (Lodha 4137, 4271; Schubr 12275; 3 x 4137 = 12411). They come from a full-sequence local search with weighted progressions; code, run log and checks are in `code/vdw16/`. The correction below is kept as history; its statement that only r = 15 is best known is superseded.
+
 **Correction, 2026-12-12.** The earlier claims that these colourings beat the best known values, and that W(23,3) and W(24,3) had no published values, no longer hold. Other groups (Lodha, Schubr, Horton; see arXiv:2611.41715v2) posted long W(r,3) colourings in the same weeks. Only W(15,3) > 4091 is the best known value (one more than Lodha's 4090); W(14,3) > 2717 ties Schubr's 2717; r = 11, 16, 17, 23 and 24 are below the best known values (see the table in the top-level `README.md`). The "previous best" values in this folder (`previous/`, the Caveats below) and all comparisons in `REPORT_focus.md` are out of date.
 
 A witness for W(r,3) > n is a colouring of 1..n with r colours with no monochromatic 3-term arithmetic progression a, a+d, a+2d (d >= 1).

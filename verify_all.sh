@@ -11,7 +11,8 @@ res() { # status name detail
 
 # ---- 1. van der Waerden: three independent checkers per colouring
 for f in vdw/records/W_11_3_n1217 vdw/records/W_14_3_n2717 vdw/records/W_15_3_n4091 vdw/records/W_16_3_n4113 \
-         vdw/records/W_17_3_n4222 vdw/products/W_23_3_n12273_prod15 vdw/products/W_24_3_n12339_prod16; do
+         vdw/records/W_17_3_n4222 vdw/products/W_23_3_n12273_prod15 vdw/products/W_24_3_n12339_prod16 \
+         vdw/records/W_16_3_n4156 vdw/records/W_17_3_n4282 vdw/records/W_23_3_n12291 vdw/products/W_24_3_n12468_prod16; do
   t=$(basename "$f"); ok=1
   $PY -I vdw/verify/vdw_verify.py "$f.txt" 2>&1 | grep -q '^VALID' || ok=0
   $PY -I vdw/verify/vdw_verify_indep.py "$f.txt" 2>&1 | grep -q '^VALID' || ok=0
