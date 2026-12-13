@@ -1,0 +1,7 @@
+orbits 176746 classes_mod_L 1060476 vor0_vertices 12210822 volume_sum 3628800 = 10! max_r2 157285879/91411200 cells_by_size {11: 109025, 12: 49641, 13: 14140, 14: 3288, 15: 434, 16: 77, 17: 6, 18: 97, 19: 32, 20: 6}
+equidistance check: done
+PASS
+
+real	7m59.548s
+user	7m58.558s
+sys	0m0.323s

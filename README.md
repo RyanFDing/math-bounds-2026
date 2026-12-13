@@ -42,7 +42,7 @@ Nine more Game of Sloanes cells (3x24, 3x34, 3x48, 6x19, 6x24, 6x39, 7x19, 7x21,
 Notes on the table. Percent = (ours - previous) / previous. "Previous best" is the best value the authors of this repo could find on GitHub or Zenodo on 5-8 December 2026; arXiv was not reachable from the machines that ran the searches, and a newer value may exist. For r = 14 to 16 the convention of each cited value has not been confirmed. Nothing here has been submitted to any list, board or journal.
 
 Caveats stated by the underlying reports:
-- chi(R^10) <= 21609: the completeness check of the 12,210,822-vertex list compares vertices by 128-bit fingerprints and uses the same polyhedral library (PPL) as the enumeration. The second review (`reviews/review2/REVIEW.md`) is finished, verdict HOLDS: three independent enumerations give the same 12,210,822 vertices. All reviews so far were run by AI agents; no outside human check yet. 28812 has a finished review (`reviews/review/REVIEW.md`, verdict HOLDS).
+- chi(R^10) <= 21609: the completeness check of the 12,210,822-vertex list compares vertices by 128-bit fingerprints and uses the same polyhedral library (PPL) as the enumeration. The second review (`reviews/review2/REVIEW.md`) is finished, verdict HOLDS: three independent enumerations give the same 12,210,822 vertices. Its Delaunay cell list (176,746 orbits) was regenerated on a clean machine on 2026-12-12 and is published as plain text with its sha256 in `reviews/review2/delaunay_cells/`. All reviews so far were run by AI agents; no outside human check yet. 28812 has a finished review (`reviews/review/REVIEW.md`, verdict HOLDS).
 - chi(R^10): the lattices proved are rational roundings of the offsets that Ivanov and Glushkova give as floating-point candidates; the construction idea is theirs.
 - chi(R^14) <= 3720087: lattice = Coxeter-Todd lattice K12 with an Eisenstein (A2) layer, colour sublattice of index 7 * 3^12. The previous value 4251528 is taken from a citation; its Zenodo record was not fetched by the machines that ran the proof or the review. Spec errata found by review4 (all harmless to the proof): SPEC14 states the max non-deep hole r^2 as 56/27 (it is 52/25); the outer branches of phi in Lemma C are conservative; the exact closed form diam(V)^2 <= 53569/3600 replaces the partition estimate 14.8806.
 - Sloanes 6x48: the Gauss-sum construction belongs to a known family of codebooks; what is new is that this member beats every value found on the public board for this cell. A literature search for an earlier 48-vector packing with coherence sqrt(7)/6 was not completed.
@@ -66,7 +66,7 @@ C(v,k,t): fewest k-subsets of {1..v} such that every t-subset lies in at least o
 | C(99,23,3) | 131 (07/03/2025) | **130** | `coverings/records/C_99_23_3_b130.txt` |
 ## How to verify
 
-Everything light, in one command (about 30 s, first `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`, then `PY=.venv/bin/python ./verify_all.sh`; Lean optional). Output from the staging run: `VERIFY_LOG.txt`.
+Everything light, in one command (about 30 s, first `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`, then `PY=.venv/bin/python ./verify_all.sh`; Lean optional). Output from the staging run: `VERIFY_LOG.txt`. A clean cloud machine (fresh venv, 2026-12-12) gave 26 PASS, 0 FAIL, 2 SKIP: `reviews/review2/delaunay_cells/verify_all.log`.
 
 One line per result (run from the repository root):
 
