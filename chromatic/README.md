@@ -13,7 +13,7 @@ Source: branch `cloud-prestige-geo` of the private working repo, commit `99a1e8d
 | `chrom/verify/` | enumeration and adjacency-closure code and logs |
 | `chrom/verify2/` | independent verifier written from SPEC/FORMATS (`verify_all.py` for 28812, `verify_direct.py` and `complete_check2.py` for 21609) |
 | `chrom/build.py`, `chrom/dcert/make_dcert.py`, `chrom/covrad/covrad.py` | producer code |
-| `chrom/d11/`, `chrom/verify3/` | chi(R^11) <= 115248 and its exact verifier. Included but CURRENTLY UNREVIEWED: the checker passes, no independent review has been done yet. |
+| `chrom/d11/`, `chrom/verify3/` | chi(R^11) <= 115248 and its exact verifier. The checker passes and an AI-run adversarial review (`../reviews/review3/`) holds; no human review yet. |
 
 ## What is proved, in four lines
 1. Colouring lemma: if diam(Vor(L)) < min over nonzero v in G of dist(V, V+v), then chi(R^10) <= [L:G].
@@ -27,4 +27,4 @@ Source: branch `cloud-prestige-geo` of the private working repo, commit `99a1e8d
 - 21609 full vertex list (heavy, not run in staging). The 12,210,822-vertex file is 1.0 GB and is not in the repository (sha256 `9b2f1816cad827d6346b3b9de69136cd845b72f72eaf7e3ceb836dd39a07c2bd`). Regenerate with `python3 chrom/verify/bfs_vertices.py chrom/covrad/outL10_21609/L10_21609.facets.json OUT 4` (47 min on 4 cores per the source report; needs PPL bindings), then check with `python3 chrom/verify2/verify_direct.py chrom/lattice_21609.json chrom/covrad/outL10_21609/L10_21609.covrad.json OUT/vertices.txt chrom/dcert/dcert_21609.json` and `chrom/verify2/complete_check2.py`. Do not run this on a 16 GB laptop alongside other jobs.
 
 ## Caveats
-See the top-level README. In short: the 21609 completeness check uses 128-bit fingerprints and the same library as the producer; its adversarial review is unfinished (`../reviews/review2/`); 28812 has a finished review. The source README names a Normaliz out-of-memory failure on the 21609 cell (14 GB) and says no human-written paper proof and no formalisation exist yet.
+See the top-level README. In short: the 21609 completeness check uses 128-bit fingerprints and the same library as the producer; its AI-run adversarial review is finished, verdict HOLDS (`../reviews/review2/`), as are those of 28812, 11 and 14; no human has reviewed any of them yet. The source README names a Normaliz out-of-memory failure on the 21609 cell (14 GB) and says no human-written paper proof and no formalisation exist yet.
