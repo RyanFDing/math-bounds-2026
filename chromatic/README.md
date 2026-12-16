@@ -15,6 +15,10 @@ Source: branch `cloud-prestige-geo` of the private working repo, commit `99a1e8d
 | `chrom/build.py`, `chrom/dcert/make_dcert.py`, `chrom/covrad/covrad.py` | producer code |
 | `chrom/d11/`, `chrom/verify3/` | chi(R^11) <= 115248 and its exact verifier. The checker passes and an AI-run adversarial review (`../reviews/review3/`) holds; no human review yet. |
 
+<!-- R11-VERTICES (drop if archive not ready) -->
+The chi(R^11) vertex list (11,416,296 vertices, canonical sha256 `74d045c641caee9f3c13ff05b754f82932e7e70fb1e7ce65c6fb64d22ac73686`) is archived in `R11_vertices/`.
+<!-- /R11-VERTICES -->
+
 ## What is proved, in four lines
 1. Colouring lemma: if diam(Vor(L)) < min over nonzero v in G of dist(V, V+v), then chi(R^10) <= [L:G].
 2. 21609: R(L10)^2 = 157285879/91411200 exactly, from a list of 12,210,822 polytope vertices found by exact breadth-first search; hence diam^2 <= 69/10 (= U). Then 189 exact dual certificates give D(v)^2 >= 7 > Lw = 139/20 > U for every short v in G10, and 28 >= (sqrt Lw + sqrt U)^2 covers the rest.
